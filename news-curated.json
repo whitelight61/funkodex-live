@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T13:36:11.592Z",
+  "updatedAt": "2026-11-29T13:33:28.033Z",
   "items": [
     {
       "id": "c98a916f995d",
@@ -34,6 +34,23 @@
       "verified_by": [
         "https://funko.com/pop-amagi/97003.html",
         "https://funko.com/pop-rago/97001.html"
+      ],
+      "origin": "web"
+    },
+    {
+      "id": "dee0f5c0cc4f",
+      "title": "Bluey joins Funko's Bitty Pop! line with Chef and Dress-Up 4-packs, singles and a Heeler House Bitty Box playset",
+      "url": "https://www.bsckids.com/2026/11/bluey-goes-funko-bring-home-a-little-bit-of-the-heeler-familys-world/",
+      "source": "BSCkids",
+      "publishedAt": "2026-11-25T17:00:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "summary": "Bluey comes to Funko's Bitty Pop! collection: Bitty Pop! singles (display case of 24), a Bluey Chef 4-pack, a Bluey Dress-Up 4-pack, and the Bitty Box Bluey's House playset, an acrylic Pop!-box-shaped case that opens to rooms of the Heeler house and includes Bitty Bluey and Bingo, listed as coming soon at $24.99 on Funko.com.",
+      "verified_by": [
+        "https://funko.com/bitty-pop-bitty-box-blueys-house/96269.html"
       ],
       "origin": "web"
     },
