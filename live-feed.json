@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T13:23:26.198Z",
+  "fetchedAt": "2026-11-29T13:34:16.312Z",
   "news": [
     {
       "id": "c98a916f995d",
@@ -24,6 +24,18 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/457eb896eaab4ec5.jpg"
+    },
+    {
+      "id": "dee0f5c0cc4f",
+      "title": "Bluey joins Funko's Bitty Pop! line with Chef and Dress-Up 4-packs, singles and a Heeler House Bitty Box playset",
+      "url": "https://www.bsckids.com/2026/11/bluey-goes-funko-bring-home-a-little-bit-of-the-heeler-familys-world/",
+      "source": "BSCkids",
+      "publishedAt": "2026-11-25T17:00:00.000Z",
+      "image": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "cover": null
     },
     {
       "id": "1d1ec8e7734f",
@@ -288,18 +300,6 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/16a25a0abfca14fe.jpg"
-    },
-    {
-      "id": "07ada5fe0a2f",
-      "title": "Plastic Empire opens pre-orders for an exclusive glow-in-the-dark Doc Brown & Einstein Pop!",
-      "url": "https://pop-figures.com/news/back-to-the-future-this-pop-knows-exactly-what-10-04-means-1024",
-      "source": "Pop-Figures",
-      "publishedAt": "2026-11-13T11:10:00.000Z",
-      "image": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/29e9daff1cd52877.jpg"
     }
   ],
   "drops": [
@@ -422,18 +422,6 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/c20c4733773526e4.jpg"
-    },
-    {
-      "id": "07ada5fe0a2f",
-      "title": "Plastic Empire opens pre-orders for an exclusive glow-in-the-dark Doc Brown & Einstein Pop!",
-      "url": "https://pop-figures.com/news/back-to-the-future-this-pop-knows-exactly-what-10-04-means-1024",
-      "source": "Pop-Figures",
-      "publishedAt": "2026-11-13T11:10:00.000Z",
-      "image": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/29e9daff1cd52877.jpg"
     }
   ],
   "moves": [
