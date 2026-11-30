@@ -1,6 +1,42 @@
 {
-  "fetchedAt": "2026-11-30T13:26:14.138Z",
+  "fetchedAt": "2026-11-30T13:35:53.899Z",
   "news": [
+    {
+      "id": "43ea97f13774",
+      "title": "Funko Shop drops three One Piece exclusives: Momonosuke (Dragon Form) #2574, Demon Fleur #2572 and a Premium Luffy with Momonosuke #2573",
+      "url": "https://www.funkopop.cl/post/funko-pop-one-piece-momonosuke-demonio-fleur-luffy-chile-2026",
+      "source": "Funko Pop Chile",
+      "publishedAt": "2026-11-29T17:00:00.000Z",
+      "image": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "7fd1d4264912",
+      "title": "Star Wars Rides Mystery Minis put Luke, Leia, Vader, Chewbacca, Boba Fett and Han in their vehicles at $7.99 a box",
+      "url": "https://www.funkopop.cl/post/funko-star-wars-rides-mystery-minis-tie-fighter-chile-2026",
+      "source": "Funko Pop Chile",
+      "publishedAt": "2026-11-29T17:00:00.000Z",
+      "image": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "e571164a6a78",
+      "title": "Disney's Lilo & Scratch short gets a Pop!: Stitch and Scratch #1881",
+      "url": "https://funkopop.cl/post/funko-pop-stitch-and-scratch-1881-lilo-y-scratch-chile-2026",
+      "source": "Funko Pop Chile",
+      "publishedAt": "2026-11-27T17:00:00.000Z",
+      "image": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "c98a916f995d",
       "title": "Fast & Furious returns to Pop! Rides with Dom's '70 Charger and '87 Buick Grand National and Letty's '66 Stingray, #163–#165",
@@ -264,42 +300,6 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/c20c4733773526e4.jpg"
-    },
-    {
-      "id": "aea0ac2d9fd6",
-      "title": "Funko and Loungefly kick off a Black Friday sale with up to 70% off through Nov. 29",
-      "url": "https://collectors-junkies.com/black-friday-bei-funko-und-loungefly-mit-bis-zu-70-rabatt/",
-      "source": "Collectors-Junkies",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "image": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/c5fcb72deb0d926a.jpg"
-    },
-    {
-      "id": "44dc93d3a981",
-      "title": "Funko slots new Infinity Saga Pops of Tony Stark, Steve Rogers and Bucky between its Avengers: Doomsday waves",
-      "url": "https://pop-figures.com/news/marvel-these-pops-of-the-past-were-numbered-with-doomsday-1026",
-      "source": "POP! Figures",
-      "publishedAt": "2026-11-14T17:00:00.000Z",
-      "image": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/9d08e06f80678891.jpg"
-    },
-    {
-      "id": "1dcaf3b6f3ab",
-      "title": "Funko's next Hazbin Hotel wave brings Adam, Vox, Husk, Niffty and Emily",
-      "url": "https://www.blog-multimediashop.be/2026/11/14/%f0%9f%94%a5%f0%9f%8f%a8-bienvenue-en-enfer-la-nouvelle-vague-funko-pop-hazbin-hotel-debarque-en-fevrier-%f0%9f%98%88%f0%9f%93%ba/",
-      "source": "Multimedia Shop",
-      "publishedAt": "2026-11-13T17:00:00.000Z",
-      "image": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/16a25a0abfca14fe.jpg"
     }
   ],
   "drops": [
