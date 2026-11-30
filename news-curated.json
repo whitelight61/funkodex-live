@@ -1,6 +1,58 @@
 {
-  "updatedAt": "2026-11-29T13:33:28.033Z",
+  "updatedAt": "2026-11-30T13:34:55.235Z",
   "items": [
+    {
+      "id": "43ea97f13774",
+      "title": "Funko Shop drops three One Piece exclusives: Momonosuke (Dragon Form) #2574, Demon Fleur #2572 and a Premium Luffy with Momonosuke #2573",
+      "url": "https://www.funkopop.cl/post/funko-pop-one-piece-momonosuke-demonio-fleur-luffy-chile-2026",
+      "source": "Funko Pop Chile",
+      "publishedAt": "2026-11-29T17:00:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "summary": "Three One Piece retail exclusives went live on Funko Shop on Nov. 27: Pop! Momonosuke (Dragon Form) #2574 ($14.99), Pop! Demon Fleur #2572 ($14.99) and Pop! Premium Monkey D. Luffy with Momonosuke #2573 ($19.99), shown as low stock.",
+      "verified_by": [
+        "https://funko.com/pop-momonosuke-dragon-form/94857.html"
+      ],
+      "origin": "web"
+    },
+    {
+      "id": "7fd1d4264912",
+      "title": "Star Wars Rides Mystery Minis put Luke, Leia, Vader, Chewbacca, Boba Fett and Han in their vehicles at $7.99 a box",
+      "url": "https://www.funkopop.cl/post/funko-star-wars-rides-mystery-minis-tie-fighter-chile-2026",
+      "source": "Funko Pop Chile",
+      "publishedAt": "2026-11-29T17:00:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "summary": "Funko's Star Wars Rides Mystery Minis are blind-box bobbleheads up to 3 in tall: Luke with X-Wing, Leia with Speeder Bike, Darth Vader with TIE Fighter, Chewbacca with AT-ST, Boba Fett with Slave One and Han Solo with Millennium Falcon, $7.99 each, listed as coming soon on Funko.com, alongside a Bitty Pop! Ride Darth Vader with TIE Fighter.",
+      "verified_by": [
+        "https://funko.com/star-wars-rides-mystery-minis/95899.html",
+        "https://funko.com/bitty-pop-ride-darth-vader-with-tie-fighter/96861.html"
+      ],
+      "origin": "web"
+    },
+    {
+      "id": "e571164a6a78",
+      "title": "Disney's Lilo & Scratch short gets a Pop!: Stitch and Scratch #1881",
+      "url": "https://funkopop.cl/post/funko-pop-stitch-and-scratch-1881-lilo-y-scratch-chile-2026",
+      "source": "Funko Pop Chile",
+      "publishedAt": "2026-11-27T17:00:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "summary": "Funko lists Pop! Stitch and Scratch, box #1881, about 4.9 in tall at $14.99 and coming soon, based on Disney's short film Lilo & Scratch, which plays in theaters ahead of Hexed.",
+      "verified_by": [
+        "https://funko.com/pop-stitch-and-scratch/100026.html"
+      ],
+      "origin": "web"
+    },
     {
       "id": "c98a916f995d",
       "title": "Fast & Furious returns to Pop! Rides with Dom's '70 Charger and '87 Buick Grand National and Letty's '66 Stingray, #163–#165",
