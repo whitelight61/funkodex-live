@@ -1,6 +1,30 @@
 {
-  "fetchedAt": "2026-12-01T13:12:58.238Z",
+  "fetchedAt": "2026-12-01T13:32:24.732Z",
   "news": [
+    {
+      "id": "d41143a81089",
+      "title": "Harry Potter POP! Mystery blind boxes arrive: six characters with a 1-in-72 Draco Malfoy chase, $14.99 a box",
+      "url": "https://x.com/OriginalFunko/status/2127460553576857923",
+      "source": "@OriginalFunko",
+      "publishedAt": "2026-11-30T17:51:36.000Z",
+      "image": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "8903f4313041",
+      "title": "Funko's December wave: Weapon X Wolverine with a 1-in-6 chase, Weapon H, Doctor Doom, Sulley with Boo and Jack Skellington",
+      "url": "https://www.everyeye.it/notizie/funko-pop-novit-dicembre-2026-marvel-disney-harry-potter-daft-punk-911814.html",
+      "source": "Everyeye.it",
+      "publishedAt": "2026-11-30T09:07:00.000Z",
+      "image": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "43ea97f13774",
       "title": "Funko Shop drops three One Piece exclusives: Momonosuke (Dragon Form) #2574, Demon Fleur #2572 and a Premium Luffy with Momonosuke #2573",
@@ -24,6 +48,18 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/0015a1dc96e24ef5.jpg"
+    },
+    {
+      "id": "35eef689e6af",
+      "title": "Funko brings seven Event Edition Pop! exclusives to Manga Barcelona, Dec. 5–8, at a bigger 84 m² stand with Juguettos",
+      "url": "https://areajugones.sport.es/anime/funko-anuncia-7-figuras-exclusivas-para-manga-barcelona-2026-dragon-ball-one-piece-y-spy-x-family-son-protagonistas/",
+      "source": "Areajugones",
+      "publishedAt": "2026-11-29T15:00:00.000Z",
+      "image": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "cover": null
     },
     {
       "id": "e571164a6a78",
@@ -264,42 +300,6 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/c15e42ebd5f7f6d5.jpg"
-    },
-    {
-      "id": "ba280d0a9e12",
-      "title": "Step Brothers and Talladega Nights Pops open for pre-order: Brennan, Dale, Ricky Bobby & Cal, and Jean Girard",
-      "url": "https://toynewsi.com/274-67459",
-      "source": "ToyNewsI",
-      "publishedAt": "2026-11-19T17:00:00.000Z",
-      "image": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/90049491fd07f2bf.jpg"
-    },
-    {
-      "id": "292758cd3dc1",
-      "title": "Entertainment Earth opens pre-orders for an exclusive Prisoner Bon Clay One Piece Pop!",
-      "url": "https://plastiqnews.com/pre-order-alert-funko-one-piece-prisoner-bon-clay-funko-pop-vinyl-figure-entertainment-earth-exclusive/",
-      "source": "Plastiq News",
-      "publishedAt": "2026-11-19T06:00:00.000Z",
-      "image": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/e571cf577226350e.jpg"
-    },
-    {
-      "id": "f3955a821800",
-      "title": "French judo champion Teddy Riner gets a Funko.com-exclusive Pop! #98",
-      "url": "https://pop-figures.com/news/teddy-riner-this-pop-took-on-a-new-meaning-on-november-9-1029",
-      "source": "Pop-Figures",
-      "publishedAt": "2026-11-18T17:00:00.000Z",
-      "image": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/c20c4733773526e4.jpg"
     }
   ],
   "drops": [
@@ -398,30 +398,6 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/c15e42ebd5f7f6d5.jpg"
-    },
-    {
-      "id": "ba280d0a9e12",
-      "title": "Step Brothers and Talladega Nights Pops open for pre-order: Brennan, Dale, Ricky Bobby & Cal, and Jean Girard",
-      "url": "https://toynewsi.com/274-67459",
-      "source": "ToyNewsI",
-      "publishedAt": "2026-11-19T17:00:00.000Z",
-      "image": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/90049491fd07f2bf.jpg"
-    },
-    {
-      "id": "f3955a821800",
-      "title": "French judo champion Teddy Riner gets a Funko.com-exclusive Pop! #98",
-      "url": "https://pop-figures.com/news/teddy-riner-this-pop-took-on-a-new-meaning-on-november-9-1029",
-      "source": "Pop-Figures",
-      "publishedAt": "2026-11-18T17:00:00.000Z",
-      "image": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/c20c4733773526e4.jpg"
     }
   ],
   "moves": [
