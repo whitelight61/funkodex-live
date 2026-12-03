@@ -1,6 +1,45 @@
 {
-  "updatedAt": "2026-12-02T13:40:30.536Z",
+  "updatedAt": "2026-12-03T13:42:24.769Z",
   "items": [
+    {
+      "id": "7728f83fb81d",
+      "title": "Kinder Joy launches a Harry Potter Funko collectible line in the U.S. with five new designs, plus a Golden Toy hunt and a Cursed Child trip sweepstakes",
+      "url": "https://www.fb101.com/kinder-joy-harry-potter-funko-collection-golden-toy-hunt-302955653",
+      "source": "Food & Beverage Magazine",
+      "publishedAt": "2026-12-02T21:38:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "summary": "Marking 25 years of Harry Potter and the Sorcerer's Stone, Kinder Joy's new Funko collectible collection is in U.S. stores now. New designs are Harry, Hermione, Ron, Luna Lovegood and Professor Trelawney, alongside returning characters like Draco, Hagrid and Cedric. Some specially marked eggs hold a Golden Toy and entry code; the sweepstakes runs through April 30, 2027, with a grand prize trip for four to New York to see Harry Potter and the Cursed Child on Broadway.",
+      "verified_by": [
+        "https://www.prnewswire.com/news-releases/kinder-joy-celebrates-25-years-of-harry-potter-with-new-harry-potter-inspired-funko-collectible-collection-golden-toy-hunt-and-spellbinding-sweepstakes-302955653.html",
+        "https://www.kinder.com/us/en/xp/harry-potter-golden-toys/",
+        "https://aguamenti.news/kinder-joy-harry-potter-golden-toy-sweepstakes/"
+      ],
+      "origin": "web"
+    },
+    {
+      "id": "73355dbb681f",
+      "title": "Funko opens pre-orders for Ghostbusters Bitty Pop!: two $14.99 4-packs with a 1-in-6 glow Slimer chase, a $5.99 Ecto-1 ride and a $7.99 Firehouse set",
+      "url": "https://ghostbustersnews.com/2026/12/02/funkos-ghostbusters-bitty-pop-collection-now-available-for-pre-order/",
+      "source": "Ghostbusters News",
+      "publishedAt": "2026-12-02T20:01:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "summary": "Funko's Ghostbusters Bitty Pop! collection is up for pre-order. Two 4-packs at $14.99 each cover all four original Ghostbusters plus Stay Puft, the Library Ghost, Gozer and a Terror Dog; the Venkman, Winston, Stay Puft and Library Ghost pack has a 1-in-6 chance of a glow-in-the-dark Slimer chase. A Bitty Pop! Rides Slimer with the Ecto-1 is $5.99 and a Bitty Pop! Towns Stay Puft with the Firehouse is $7.99.",
+      "verified_by": [
+        "https://funko.com/bitty-pop-ghostbusters-4-pack-series-1/96274.html",
+        "https://funko.com/bitty-pop-rides-slimer-and-ecto-1/96276.html",
+        "https://funko.com/bitty-pop-towns-stay-puft-and-firehouse/96277.html",
+        "https://ghostbustersnews.com/2026/12/02/first-look-at-funkos-ghostbusters-bitty-pop-collection/"
+      ],
+      "origin": "web"
+    },
     {
       "id": "ae801784c98a",
       "title": "Funko and artist Hebru Brantley drop a Legendary Flyboy & Lil Mama Pop! 2-pack: 1,200 pieces, $59.99, online Dec. 8",
