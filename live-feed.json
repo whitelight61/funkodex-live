@@ -1,6 +1,30 @@
 {
-  "fetchedAt": "2026-12-03T13:18:37.430Z",
+  "fetchedAt": "2026-12-03T13:43:21.351Z",
   "news": [
+    {
+      "id": "7728f83fb81d",
+      "title": "Kinder Joy launches a Harry Potter Funko collectible line in the U.S. with five new designs, plus a Golden Toy hunt and a Cursed Child trip sweepstakes",
+      "url": "https://www.fb101.com/kinder-joy-harry-potter-funko-collection-golden-toy-hunt-302955653",
+      "source": "Food & Beverage Magazine",
+      "publishedAt": "2026-12-02T21:38:00.000Z",
+      "image": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "73355dbb681f",
+      "title": "Funko opens pre-orders for Ghostbusters Bitty Pop!: two $14.99 4-packs with a 1-in-6 glow Slimer chase, a $5.99 Ecto-1 ride and a $7.99 Firehouse set",
+      "url": "https://ghostbustersnews.com/2026/12/02/funkos-ghostbusters-bitty-pop-collection-now-available-for-pre-order/",
+      "source": "Ghostbusters News",
+      "publishedAt": "2026-12-02T20:01:00.000Z",
+      "image": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "ae801784c98a",
       "title": "Funko and artist Hebru Brantley drop a Legendary Flyboy & Lil Mama Pop! 2-pack: 1,200 pieces, $59.99, online Dec. 8",
@@ -276,30 +300,6 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/8df55d97965823cb.jpg"
-    },
-    {
-      "id": "ed988067e955",
-      "title": "Funko unveils Avengers: Doomsday Thor and Dune: Part Three Pops, including a Paul Atreides with Sandworm Pop! Moment",
-      "url": "https://licensing.biz/funko-celebrates-2026s-biggest-film-releases/",
-      "source": "Licensing.biz",
-      "publishedAt": "2026-11-20T06:00:00.000Z",
-      "image": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/2d9a8e002257905c.jpg"
-    },
-    {
-      "id": "bb9ce6bb539f",
-      "title": "Amazon-exclusive Avengers: Doomsday Mystique Pop!, limited to 5,000, drops Nov. 25 at noon ET for $19.99",
-      "url": "https://evoretro.ca/blogs/news/funko-pop-mystique-avengers-doomsday-exclusive-guide",
-      "source": "EVORETRO",
-      "publishedAt": "2026-11-19T17:00:00.000Z",
-      "image": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/6311e0eb017d994a.jpg"
     }
   ],
   "drops": [
@@ -362,30 +362,6 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/2a85a830dbe677dc.jpg"
-    },
-    {
-      "id": "ed988067e955",
-      "title": "Funko unveils Avengers: Doomsday Thor and Dune: Part Three Pops, including a Paul Atreides with Sandworm Pop! Moment",
-      "url": "https://licensing.biz/funko-celebrates-2026s-biggest-film-releases/",
-      "source": "Licensing.biz",
-      "publishedAt": "2026-11-20T06:00:00.000Z",
-      "image": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/2d9a8e002257905c.jpg"
-    },
-    {
-      "id": "bb9ce6bb539f",
-      "title": "Amazon-exclusive Avengers: Doomsday Mystique Pop!, limited to 5,000, drops Nov. 25 at noon ET for $19.99",
-      "url": "https://evoretro.ca/blogs/news/funko-pop-mystique-avengers-doomsday-exclusive-guide",
-      "source": "EVORETRO",
-      "publishedAt": "2026-11-19T17:00:00.000Z",
-      "image": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/6311e0eb017d994a.jpg"
     }
   ],
   "moves": [
