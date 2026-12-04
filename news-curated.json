@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-03T13:42:24.769Z",
+  "updatedAt": "2026-12-04T13:37:59.834Z",
   "items": [
+    {
+      "id": "d778d0a1c4dc",
+      "title": "Five Nights at Freddy's heads to Bitty Pop!: a $19.99 Bitty Bot Glamrock Freddy with Gregory and a $24.99 Freddy Fazbear's Pizza Bitty Box",
+      "url": "https://www.funkopop.cl/post/funko-bitty-pop-five-nights-at-freddys-glamrock-freddy-bitty-box-chile-2026",
+      "source": "Funko Pop Chile",
+      "publishedAt": "2026-12-03T15:00:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "summary": "Funko's Bitty Bot Glamrock Freddy is a 5.1-inch vinyl Freddy that holds a removable Bitty Pop! Gregory, $19.99. The Bitty Box Freddy Fazbear's Pizza is a Pop!-box-shaped acrylic case that opens into the pizzeria and includes Bitty Freddy Fazbear and Chica, $24.99. Pre-orders opened December 2.",
+      "verified_by": [
+        "https://funko.com/bitty-pop-bitty-bot-glamrock-freddy-with-gregory/96279.html",
+        "https://funko.com/bitty-pop-bitty-box-freddy-fazbears-pizza/96280.html"
+      ],
+      "origin": "web"
+    },
     {
       "id": "7728f83fb81d",
       "title": "Kinder Joy launches a Harry Potter Funko collectible line in the U.S. with five new designs, plus a Golden Toy hunt and a Cursed Child trip sweepstakes",
@@ -37,6 +55,25 @@
         "https://funko.com/bitty-pop-rides-slimer-and-ecto-1/96276.html",
         "https://funko.com/bitty-pop-towns-stay-puft-and-firehouse/96277.html",
         "https://ghostbustersnews.com/2026/12/02/first-look-at-funkos-ghostbusters-bitty-pop-collection/"
+      ],
+      "origin": "web"
+    },
+    {
+      "id": "14f4288bc7af",
+      "title": "Elden Ring gets its first Funko Pop! wave: Malenia, Radahn, Ranni, Blaidd and Alexander the Warrior Jar",
+      "url": "https://www.thegamer.com/elden-ring-funko-pops-malenia-radahn-ranni/",
+      "source": "TheGamer",
+      "publishedAt": "2026-12-02T11:00:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "summary": "Funko's first Elden Ring Pop! wave has five figures: bosses Malenia and Radahn, plus Ranni, Blaidd and Alexander the Warrior Jar. Sales opened December 2 at Amazon and Entertainment Earth.",
+      "verified_by": [
+        "https://www.funkopop.cl/post/funko-pop-elden-ring-malenia-radahn-ranni-chile-2026",
+        "https://news.pressf.com/article/20261202_elden_ring_poluchit_pyat_figurok_funko_pop_2_dekabrya",
+        "https://mysterycollective.com/products/elden-ring-malenia-funko-pop-vinyl-figure"
       ],
       "origin": "web"
     },
