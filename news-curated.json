@@ -1,6 +1,59 @@
 {
-  "updatedAt": "2026-12-04T13:37:59.834Z",
+  "updatedAt": "2026-12-05T13:33:28.937Z",
   "items": [
+    {
+      "id": "3cffb80740bf",
+      "title": "Funko expands Disney x Formula 1 with Mickey Bitty Pops: a $7.99 Bitty Pop! Helmet set alongside the Mickey Mouse with F1 Car Pop! Ride #162",
+      "url": "https://themainstreetmouse.com/2026/12/04/funko-disney-formula-1-mickey-mouse-collection/",
+      "source": "The Main Street Mouse",
+      "publishedAt": "2026-12-04T19:00:29.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "summary": "Disney x Formula 1 Funko collection: Mickey Mouse in a red, yellow and white racing helmet; Pop! Ride Mickey with black F1 car #162; Bitty Pop! Helmet Mickey Mouse with display F1 helmet ($7.99); Bitty Pop! Ride Mickey with F1 car.",
+      "verified_by": [
+        "https://funko.com/bitty-pop-helmet-mickey-mouse-formula-1-helmet/97424.html",
+        "https://x.com/OriginalFunko/status/2128927436851011658"
+      ],
+      "origin": "web"
+    },
+    {
+      "id": "e4d4196873ed",
+      "title": "Funko reveals its Star Wars 50th Anniversary Pop! wave: a $34.99 Leia and Luke Pop! Moment based on the A New Hope poster, a new Han Solo, and Nightmare Vader and Maul at Entertainment Earth",
+      "url": "https://nordic.ign.com/funko-pop/116400/funko-unveils-star-wars-50th-anniversary-pop-figures-featuring-classic-characters",
+      "source": "IGN",
+      "publishedAt": "2026-12-04T17:01:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "summary": "Star Wars 50th Anniversary Funko Pop! line: Pop! Moment of Princess Leia and Luke Skywalker inspired by the A New Hope poster ($34.99), new Han Solo with blaster, Entertainment Earth Nightmare edition Darth Vader and Darth Maul in red and black, Walmart blueprint Stormtrooper; $14.99 singles, early 2027.",
+      "verified_by": [
+        "https://funko.com/pop-moment-princess-leia-and-luke-skywalker-50th-anniversary/95982.html",
+        "https://x.com/OriginalFunko/status/2128897369290764697"
+      ],
+      "origin": "web"
+    },
+    {
+      "id": "88769e33c3cf",
+      "title": "Rilakkuma and Korilakkuma get flocked bunny-outfit Pops, #2626 and #2627, at $14.99",
+      "url": "https://pop-figures.com/news/rilakkuma-s-new-pops-open-the-door-to-a-shared-closet-1042",
+      "source": "Pop-Figures",
+      "publishedAt": "2026-12-04T13:26:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "summary": "Flocked Funko Pops of Rilakkuma in a bunny outfit holding a strawberry treat (#2626) and Korilakkuma in a bunny outfit with a penguin plush (#2627), spring designs.",
+      "verified_by": [
+        "https://funko.com/pop-rilakkuma-bunny-outfit-flocked/96580.html"
+      ],
+      "origin": "web"
+    },
     {
       "id": "d778d0a1c4dc",
       "title": "Five Nights at Freddy's heads to Bitty Pop!: a $19.99 Bitty Bot Glamrock Freddy with Gregory and a $24.99 Freddy Fazbear's Pizza Bitty Box",
