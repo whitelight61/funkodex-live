@@ -1,6 +1,30 @@
 {
-  "fetchedAt": "2026-12-06T13:14:24.664Z",
+  "fetchedAt": "2026-12-06T13:33:14.963Z",
   "news": [
+    {
+      "id": "61b207ebcda5",
+      "title": "Kaiju No. 8 gets a new five-Pop wave: Kaiju No. 8 #2621, Gen Narumi (Power Up) #2622, winged Kaiju No. 9 #2623, Kikoru Shinomiya #2624 with a glow chase, and a glow Soshiro Hoshina #2625",
+      "url": "https://www.geek-planet.com/en/uk/news/pop/pop-kaiju-no-8-pre-order-2026-12",
+      "source": "Geek Planet",
+      "publishedAt": "2026-12-05T12:46:00.000Z",
+      "image": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "eddf8135e17f",
+      "title": "Family Guy and American Dad! return to Pop!: Peter #2696, Brian, Quagmire and Meg, plus Ricky Spanish #2691, Stan and Steve with Klaus, at $14.99 each",
+      "url": "https://pop-figures.com/news/ricky-spanish-crashes-the-american-dad-pop-lineup-1047",
+      "source": "Pop-Figures",
+      "publishedAt": "2026-12-05T10:14:00.000Z",
+      "image": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "3cffb80740bf",
       "title": "Funko expands Disney x Formula 1 with Mickey Bitty Pops: a $7.99 Bitty Pop! Helmet set alongside the Mickey Mouse with F1 Car Pop! Ride #162",
@@ -24,6 +48,30 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/a7990d41eb4a0caa.jpg"
+    },
+    {
+      "id": "b07cba1450b4",
+      "title": "Masters of the Universe Retro Toys Pops hit pre-order Dec. 9 at Entertainment Earth and Amazon: Skeletor on Tyrantisaurus Rex (Pop! Rides Deluxe), Flying Fists He-Man and Teela",
+      "url": "https://www.he-man.org/tyrantisaurus-rex-coming-to-funko/",
+      "source": "HE-MAN.ORG",
+      "publishedAt": "2026-12-04T17:00:00.000Z",
+      "image": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "edfafc047599",
+      "title": "Gachiakuta gets its first Funko Pop! wave: Rudo with Vital Instrument #2601 at $14.99, Enjin, Zanka and a Premium Riyo, with chases and exclusives",
+      "url": "https://funkopop.cl/post/funko-pop-gachiakuta-rudo-enjin-zanka-riyo-chile-2026",
+      "source": "Funko Pop Chile",
+      "publishedAt": "2026-12-04T15:00:00.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
     },
     {
       "id": "88769e33c3cf",
@@ -252,54 +300,6 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/f08f6759484bd21b.jpg"
-    },
-    {
-      "id": "acdd8ac7fcf4",
-      "title": "Funko brings seven Event Edition Pop! exclusives to CCXP26 in São Paulo, including Wanda Maximoff, Chopper, Anya and Beerus",
-      "url": "https://reportergeek.com.br/2026/11/24/funko-ccxp26-event-edition-modelos-brindes/",
-      "source": "Repórter Geek",
-      "publishedAt": "2026-11-24T17:00:00.000Z",
-      "image": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/f23108a2ec88372c.jpg"
-    },
-    {
-      "id": "0adbb2866760",
-      "title": "Funko launches KPop Demon Hunters Bitty POP! 4-packs in three series at $14.99 each",
-      "url": "https://x.com/OriginalFunko/status/2125273380421009735",
-      "source": "Funko (@OriginalFunko)",
-      "publishedAt": "2026-11-24T17:00:00.000Z",
-      "image": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/4f15906d596100b2.jpg"
-    },
-    {
-      "id": "18ea973eba4c",
-      "title": "New Pokémon Pop! wave: Chikorita, Nidoking, Nidoqueen and Vaporeon, #1355–#1358, plus a four-Pop Pokémon Bundle",
-      "url": "https://www.funkopop.cl/post/funko-pop-pokemon-chikorita-nidoking-nidoqueen-vaporeon-chile-2026",
-      "source": "Funko Pop Chile",
-      "publishedAt": "2026-11-24T17:00:00.000Z",
-      "image": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/a4f8d933422b5ac8.jpg"
-    },
-    {
-      "id": "b9b40f4cb362",
-      "title": "Rurouni Kenshin gets its first Funko Pop! figures: Kenshin Himura #2689 with a chase, and Makoto Shishio #2690",
-      "url": "https://www.funkopop.cl/post/funko-pop-rurouni-kenshin-kenshin-himura-makoto-shishio-chile-2026",
-      "source": "Funko Pop Chile",
-      "publishedAt": "2026-11-24T17:00:00.000Z",
-      "image": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/3edf07fbf8248c0e.jpg"
     }
   ],
   "drops": [
@@ -314,6 +314,30 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/a7990d41eb4a0caa.jpg"
+    },
+    {
+      "id": "b07cba1450b4",
+      "title": "Masters of the Universe Retro Toys Pops hit pre-order Dec. 9 at Entertainment Earth and Amazon: Skeletor on Tyrantisaurus Rex (Pop! Rides Deluxe), Flying Fists He-Man and Teela",
+      "url": "https://www.he-man.org/tyrantisaurus-rex-coming-to-funko/",
+      "source": "HE-MAN.ORG",
+      "publishedAt": "2026-12-04T17:00:00.000Z",
+      "image": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "edfafc047599",
+      "title": "Gachiakuta gets its first Funko Pop! wave: Rudo with Vital Instrument #2601 at $14.99, Enjin, Zanka and a Premium Riyo, with chases and exclusives",
+      "url": "https://funkopop.cl/post/funko-pop-gachiakuta-rudo-enjin-zanka-riyo-chile-2026",
+      "source": "Funko Pop Chile",
+      "publishedAt": "2026-12-04T15:00:00.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
     },
     {
       "id": "2f270bdc8ea8",
@@ -338,18 +362,6 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/cfa469568994526d.jpg"
-    },
-    {
-      "id": "acdd8ac7fcf4",
-      "title": "Funko brings seven Event Edition Pop! exclusives to CCXP26 in São Paulo, including Wanda Maximoff, Chopper, Anya and Beerus",
-      "url": "https://reportergeek.com.br/2026/11/24/funko-ccxp26-event-edition-modelos-brindes/",
-      "source": "Repórter Geek",
-      "publishedAt": "2026-11-24T17:00:00.000Z",
-      "image": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/f23108a2ec88372c.jpg"
     }
   ],
   "moves": [
