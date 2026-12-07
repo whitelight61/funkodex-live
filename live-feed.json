@@ -1,6 +1,18 @@
 {
-  "fetchedAt": "2026-12-07T13:17:56.597Z",
+  "fetchedAt": "2026-12-07T13:35:51.705Z",
   "news": [
+    {
+      "id": "7e9c25957d6c",
+      "title": "Death Becomes Her gets its first Funko Pops: Helen Sharp #2233, Madeline Ashton #2234 and Lisle von Rhuman #2235 with the potion, at $14.99 each",
+      "url": "https://pop-figures.com/news/death-becomes-her-brings-its-old-bargain-back-in-pop-1043",
+      "source": "POP! Figures",
+      "publishedAt": "2026-12-07T11:20:00.000Z",
+      "image": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "61b207ebcda5",
       "title": "Kaiju No. 8 gets a new five-Pop wave: Kaiju No. 8 #2621, Gen Narumi (Power Up) #2622, winged Kaiju No. 9 #2623, Kikoru Shinomiya #2624 with a glow chase, and a glow Soshiro Hoshina #2625",
@@ -48,6 +60,18 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/a7990d41eb4a0caa.jpg"
+    },
+    {
+      "id": "578ac42cd8a1",
+      "title": "Funko's Star Wars 50th lineup adds a web-exclusive Super Deluxe Anakin in Pod Racer Pop! Ride at $34.99, with Octane5 authentication packaging",
+      "url": "https://ascstarwarsnetwork.com/funko-starts-its-star-wars-50th-anniversary-range-with-podracer-anakin-and-original-trilogy-line-up/",
+      "source": "ASC Star Wars Network",
+      "publishedAt": "2026-12-04T17:00:00.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
     },
     {
       "id": "b07cba1450b4",
@@ -276,30 +300,6 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/338e41ecd9b9b848.jpg"
-    },
-    {
-      "id": "41a2f09ee061",
-      "title": "Voltron's five lions get their own Pop! Television figures, #1994–#1998",
-      "url": "https://www.funkopop.cl/post/funko-pop-voltron-cinco-leones-black-lion-chile-2026",
-      "source": "Funko Pop Chile",
-      "publishedAt": "2026-11-25T17:00:00.000Z",
-      "image": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/62349e7d953e2dba.jpg"
-    },
-    {
-      "id": "c8719a174464",
-      "title": "Funko Pop! Mystery blind boxes launch in Brazil through Candide, starting with KPop Demon Hunters and a one-of-one chase Funko will buy back for $10,000",
-      "url": "https://abramark.com.br/inteligemcia/noticias/funko-traz-linha-pop-mystery-ao-brasil-pela-candide/",
-      "source": "Academia Brasileira de Marketing",
-      "publishedAt": "2026-11-25T13:16:00.000Z",
-      "image": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/f08f6759484bd21b.jpg"
     }
   ],
   "drops": [
@@ -314,6 +314,18 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/a7990d41eb4a0caa.jpg"
+    },
+    {
+      "id": "578ac42cd8a1",
+      "title": "Funko's Star Wars 50th lineup adds a web-exclusive Super Deluxe Anakin in Pod Racer Pop! Ride at $34.99, with Octane5 authentication packaging",
+      "url": "https://ascstarwarsnetwork.com/funko-starts-its-star-wars-50th-anniversary-range-with-podracer-anakin-and-original-trilogy-line-up/",
+      "source": "ASC Star Wars Network",
+      "publishedAt": "2026-12-04T17:00:00.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
     },
     {
       "id": "b07cba1450b4",
