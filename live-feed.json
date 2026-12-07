@@ -11,7 +11,7 @@
       "kind": "news",
       "detail": null,
       "popId": null,
-      "cover": null
+      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/40ca7fc031402aae.jpg"
     },
     {
       "id": "61b207ebcda5",
@@ -71,7 +71,7 @@
       "kind": "exclusive",
       "detail": null,
       "popId": null,
-      "cover": null
+      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/43876d79a9041304.jpg"
     },
     {
       "id": "b07cba1450b4",
@@ -219,7 +219,7 @@
     },
     {
       "id": "35eef689e6af",
-      "title": "Funko brings seven Event Edition Pop! exclusives to Manga Barcelona, Dec. 5–8, at a bigger 84 m² stand with Juguettos",
+      "title": "Funko brings seven Event Edition Pop! exclusives to Manga Barcelona, Dec. 5\u20138, at a bigger 84 m\u00b2 stand with Juguettos",
       "url": "https://areajugones.sport.es/anime/funko-anuncia-7-figuras-exclusivas-para-manga-barcelona-2026-dragon-ball-one-piece-y-spy-x-family-son-protagonistas/",
       "source": "Areajugones",
       "publishedAt": "2026-11-29T15:00:00.000Z",
@@ -243,7 +243,7 @@
     },
     {
       "id": "c98a916f995d",
-      "title": "Fast & Furious returns to Pop! Rides with Dom's '70 Charger and '87 Buick Grand National and Letty's '66 Stingray, #163–#165",
+      "title": "Fast & Furious returns to Pop! Rides with Dom's '70 Charger and '87 Buick Grand National and Letty's '66 Stingray, #163\u2013#165",
       "url": "https://toynewsi.com/274-67573",
       "source": "ToyNewsI",
       "publishedAt": "2026-11-27T17:00:00.000Z",
@@ -325,7 +325,7 @@
       "kind": "exclusive",
       "detail": null,
       "popId": null,
-      "cover": null
+      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/43876d79a9041304.jpg"
     },
     {
       "id": "b07cba1450b4",
@@ -385,7 +385,7 @@
       "publishedAt": "2026-12-07T17:00:00.000Z",
       "image": null,
       "kind": "move",
-      "detail": "Sold median $49.95 · was $31.49 · up 59%",
+      "detail": "Sold median $49.95 \u00b7 was $31.49 \u00b7 up 59%",
       "popId": "marvel-nightcrawler-1538"
     },
     {
@@ -396,18 +396,18 @@
       "publishedAt": "2026-12-07T17:00:00.000Z",
       "image": null,
       "kind": "deal",
-      "detail": "eBay ask $17.59 (not sold) · sold median $69.96",
+      "detail": "eBay ask $17.59 (not sold) \u00b7 sold median $69.96",
       "popId": "stranger-things-max-at-cemetery-1544"
     },
     {
       "id": "0885621f0b25",
-      "title": "Altaïr #901",
+      "title": "Alta\u00efr #901",
       "url": "https://www.ebay.com/sch/i.html?_nkw=Funko%20Pop%20Alta%C3%AFr%20901",
       "source": "eBay ask",
       "publishedAt": "2026-12-07T17:00:00.000Z",
       "image": null,
       "kind": "deal",
-      "detail": "eBay ask $16.49 (not sold) · sold median $66.00",
+      "detail": "eBay ask $16.49 (not sold) \u00b7 sold median $66.00",
       "popId": "assassin-s-creed-altair-901"
     },
     {
@@ -418,7 +418,7 @@
       "publishedAt": "2026-12-07T17:00:00.000Z",
       "image": null,
       "kind": "deal",
-      "detail": "eBay ask $3.00 (not sold) · sold median $11.88",
+      "detail": "eBay ask $3.00 (not sold) \u00b7 sold median $11.88",
       "popId": "funko-com-alexa-bliss-61464"
     },
     {
@@ -429,7 +429,7 @@
       "publishedAt": "2026-12-07T17:00:00.000Z",
       "image": null,
       "kind": "deal",
-      "detail": "eBay ask $2.49 (not sold) · sold median $9.99",
+      "detail": "eBay ask $2.49 (not sold) \u00b7 sold median $9.99",
       "popId": "chucky-phantom-chucky-1721"
     },
     {
@@ -440,7 +440,7 @@
       "publishedAt": "2026-12-07T17:00:00.000Z",
       "image": null,
       "kind": "deal",
-      "detail": "eBay ask $2.00 (not sold) · sold median $7.97",
+      "detail": "eBay ask $2.00 (not sold) \u00b7 sold median $7.97",
       "popId": "demon-slayer-yahaba-1410"
     }
   ]
