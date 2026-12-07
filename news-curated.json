@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-06T13:32:40.205Z",
+  "updatedAt": "2026-12-07T13:35:07.617Z",
   "items": [
+    {
+      "id": "7e9c25957d6c",
+      "title": "Death Becomes Her gets its first Funko Pops: Helen Sharp #2233, Madeline Ashton #2234 and Lisle von Rhuman #2235 with the potion, at $14.99 each",
+      "url": "https://pop-figures.com/news/death-becomes-her-brings-its-old-bargain-back-in-pop-1043",
+      "source": "POP! Figures",
+      "publishedAt": "2026-12-07T11:20:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "summary": "First Pop! Movies wave for the 1992 film Death Becomes Her: Helen Sharp, Madeline Ashton in white, and Lisle von Rhuman holding the potion bottle. Funko lists each at $14.99 as coming soon.",
+      "verified_by": [
+        "https://funko.com/pop-helen-sharp/96940.html",
+        "https://funko.com/pop-madeline-ashton/96942.html",
+        "https://funko.com/pop-lisle-von-rhuman/96941.html"
+      ],
+      "origin": "web"
+    },
     {
       "id": "61b207ebcda5",
       "title": "Kaiju No. 8 gets a new five-Pop wave: Kaiju No. 8 #2621, Gen Narumi (Power Up) #2622, winged Kaiju No. 9 #2623, Kikoru Shinomiya #2624 with a glow chase, and a glow Soshiro Hoshina #2625",
@@ -71,6 +90,23 @@
       "verified_by": [
         "https://funko.com/pop-moment-princess-leia-and-luke-skywalker-50th-anniversary/95982.html",
         "https://x.com/OriginalFunko/status/2128897369290764697"
+      ],
+      "origin": "web"
+    },
+    {
+      "id": "578ac42cd8a1",
+      "title": "Funko's Star Wars 50th lineup adds a web-exclusive Super Deluxe Anakin in Pod Racer Pop! Ride at $34.99, with Octane5 authentication packaging",
+      "url": "https://ascstarwarsnetwork.com/funko-starts-its-star-wars-50th-anniversary-range-with-podracer-anakin-and-original-trilogy-line-up/",
+      "source": "ASC Star Wars Network",
+      "publishedAt": "2026-12-04T17:00:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "summary": "A Pop! Ride Super Deluxe of Anakin Skywalker in his Phantom Menace pod racer, about 5.6 in tall, a Funko web exclusive at $34.99 with micro-optic authentication stickers, leading the Star Wars 50th Anniversary range.",
+      "verified_by": [
+        "https://funko.com/pop-ride-super-deluxe-anakin-skywalker-in-pod-racer-50th-anniversary/96982.html"
       ],
       "origin": "web"
     },
