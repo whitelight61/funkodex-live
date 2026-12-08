@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T10:15:42.089Z",
+  "fetchedAt": "2026-12-08T13:18:12.769Z",
   "news": [
     {
       "id": "7e9c25957d6c",
@@ -382,7 +382,7 @@
       "title": "Nightcrawler #1538",
       "url": "https://www.ebay.com/sch/i.html?_nkw=Funko%20Pop%20Nightcrawler%201538",
       "source": "eBay sold",
-      "publishedAt": "2026-12-07T17:00:00.000Z",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
       "image": null,
       "kind": "move",
       "detail": "Sold median $49.95 · was $31.49 · up 59%",
@@ -393,18 +393,29 @@
       "title": "Max At Cemetery #1544",
       "url": "https://www.ebay.com/sch/i.html?_nkw=Funko%20Pop%20Max%20At%20Cemetery%201544",
       "source": "eBay ask",
-      "publishedAt": "2026-12-07T17:00:00.000Z",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
       "image": null,
       "kind": "deal",
       "detail": "eBay ask $17.59 (not sold) · sold median $69.96",
       "popId": "stranger-things-max-at-cemetery-1544"
     },
     {
+      "id": "6584645d7672",
+      "title": "Darth Vader (Die-Cast) #02 2022",
+      "url": "https://www.ebay.com/sch/i.html?_nkw=Funko%20Pop%20Darth%20Vader%20(Die-Cast)%2002",
+      "source": "eBay ask",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "image": null,
+      "kind": "deal",
+      "detail": "eBay ask $7.50 (not sold) · sold median $30.00",
+      "popId": "pop-die-cast-star-wars-darth-vader-02"
+    },
+    {
       "id": "0885621f0b25",
       "title": "Altaïr #901",
       "url": "https://www.ebay.com/sch/i.html?_nkw=Funko%20Pop%20Alta%C3%AFr%20901",
       "source": "eBay ask",
-      "publishedAt": "2026-12-07T17:00:00.000Z",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
       "image": null,
       "kind": "deal",
       "detail": "eBay ask $16.49 (not sold) · sold median $66.00",
@@ -415,7 +426,7 @@
       "title": "Alexa Bliss #107",
       "url": "https://www.ebay.com/sch/i.html?_nkw=Funko%20Pop%20Alexa%20Bliss%20107",
       "source": "eBay ask",
-      "publishedAt": "2026-12-07T17:00:00.000Z",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
       "image": null,
       "kind": "deal",
       "detail": "eBay ask $3.00 (not sold) · sold median $11.88",
@@ -426,22 +437,11 @@
       "title": "Phantom Chucky #1721",
       "url": "https://www.ebay.com/sch/i.html?_nkw=Funko%20Pop%20Phantom%20Chucky%201721",
       "source": "eBay ask",
-      "publishedAt": "2026-12-07T17:00:00.000Z",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
       "image": null,
       "kind": "deal",
       "detail": "eBay ask $2.49 (not sold) · sold median $9.99",
       "popId": "chucky-phantom-chucky-1721"
-    },
-    {
-      "id": "0b214cf427e8",
-      "title": "Yahaba #1410",
-      "url": "https://www.ebay.com/sch/i.html?_nkw=Funko%20Pop%20Yahaba%201410",
-      "source": "eBay ask",
-      "publishedAt": "2026-12-07T17:00:00.000Z",
-      "image": null,
-      "kind": "deal",
-      "detail": "eBay ask $2.00 (not sold) · sold median $7.97",
-      "popId": "demon-slayer-yahaba-1410"
     }
   ]
 }
