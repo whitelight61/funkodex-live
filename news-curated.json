@@ -1,6 +1,84 @@
-{
-  "updatedAt": "2026-12-07T13:35:07.617Z",
-  "items": [
+[... earlier output omitted: 10 lines, 414 characters dropped from the start ...]
+      "cover": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "summary": "Two new Pop! Movies figures from The Twilight Saga: Aro, leader of the Volturi, and Dr. Carlisle Cullen, both first-ever Pops for the characters. Funko lists Aro as coming soon at $14.99; retailer estimates run Feb.–Apr. 2027.",
+      "verified_by": [
+        "https://funko.com/pop-aro/95999.html"
+      ],
+      "origin": "web"
+    },
+    {
+      "id": "15c54eeafbc9",
+      "title": "Lord of the Rings Pops open for pre-order: a 7-inch Light Up Super Balrog at $34.99, plus Sauron and Samwise",
+      "url": "https://plastiqnews.com/pre-order-alert-funko-the-lord-of-the-rings-balrog-sauron-and-samwise-pop-vinyl-figures/",
+      "source": "Plastiq News",
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "summary": "Funko's new Lord of the Rings Pops hit pre-order at retailers including Entertainment Earth: a flame-lit Light Up Pop! Super Balrog about 7 in tall at $34.99, alongside new Sauron and Samwise figures.",
+      "verified_by": [
+        "https://funko.com/pop-super-light-up-balrog/93494.html"
+      ],
+      "origin": "web"
+    },
+    {
+      "id": "86f1afa76677",
+      "title": "Walmart-exclusive Pop! Premium Harry Potter #234 Black Light reveals \"Not Slytherin\" under UV, $19.98 pre-order for Feb. 13, 2027",
+      "url": "https://www.harrypotterfanzone.com/funko-unveil-premium-harry-potter-blacklight-pop/",
+      "source": "Harry Potter Fan Zone",
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "summary": "Harry in split Gryffindor red and Slytherin green robes on a dual-toned base; under UV light a hidden message repeats \"Not Slytherin\". Retailer exclusive with Octane5 authentication sticker; Walmart lists it at $19.98 for Feb. 13, 2027.",
+      "verified_by": [
+        "https://www.funko.com/gg/pop-premium-harry-potter-black-light/96979.html",
+        "https://www.walmart.com/ip/Funko-POP-Premium-Harry-Potter-Max-Harry-Potter-Walmart-Exclusive-Collectible-Vinyl-Figure/20265604760"
+      ],
+      "origin": "web"
+    },
+    {
+      "id": "05a10031301f",
+      "title": "Rilakkuma's second flocked wave puts Rilakkuma #2717, Korilakkuma #2718, Chairoikoguma #2719 and Kiiroitori #2720 in sheep outfits",
+      "url": "https://funkopop.cl/post/funko-pop-rilakkuma-flocked-sheep-outfit-korilakkuma-kiiroitori-chile-2026",
+      "source": "Funko Pop Chile",
+      "publishedAt": "2026-12-07T17:00:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "summary": "Funko's Coming Soon catalog adds four flocked Rilakkuma Pops in fuzzy sheep costumes: Rilakkuma, Korilakkuma, Chairoikoguma and Kiiroitori, following the bunny-outfit pair.",
+      "verified_by": [
+        "https://funko.com/pop-rilakkuma-sheep-outfit-flocked/96120.html",
+        "https://funko.com/pop-chairoikoguma-sheep-outfit-flocked/96117.html"
+      ],
+      "origin": "web"
+    },
+    {
+      "id": "3aa7b5638fc5",
+      "title": "Funko names Brain Dead co-founder Kyle Ng global creative director across Funko, Mondo and Loungefly",
+      "url": "https://www.hollywoodreporter.com/news/general-news/funko-creative-director-kyle-ng-brain-dead-brand-1236769887/",
+      "source": "The Hollywood Reporter",
+      "publishedAt": "2026-12-07T15:00:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "summary": "Designer Kyle Ng, who co-founded streetwear brand Brain Dead in 2014, joins Funko as global creative director, a senior creative role across Funko, Mondo and Loungefly, while keeping his Brain Dead role during the transition.",
+      "verified_by": [
+        "https://www.headliner.nl/artikelen/brain-dead-oprichter-kyle-ng-benoemd-tot-global-creative-director-funko-295060"
+      ],
+      "origin": "web"
+    },
     {
       "id": "7e9c25957d6c",
       "title": "Death Becomes Her gets its first Funko Pops: Helen Sharp #2233, Madeline Ashton #2234 and Lisle von Rhuman #2235 with the potion, at $14.99 each",
