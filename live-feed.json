@@ -1,6 +1,66 @@
 {
-  "fetchedAt": "2026-12-08T13:18:12.769Z",
+  "fetchedAt": "2026-12-08T13:40:59.807Z",
   "news": [
+    {
+      "id": "3428bdb43919",
+      "title": "Twilight's Volturi leader Aro #2226 and Carlisle Cullen #2227 get their first Pops, $14.99 each",
+      "url": "https://pop-figures.com/news/twilight-s-new-pops-bring-an-old-alliance-back-to-light-1044",
+      "source": "POP! Figures",
+      "publishedAt": "2026-12-08T12:05:00.000Z",
+      "image": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "15c54eeafbc9",
+      "title": "Lord of the Rings Pops open for pre-order: a 7-inch Light Up Super Balrog at $34.99, plus Sauron and Samwise",
+      "url": "https://plastiqnews.com/pre-order-alert-funko-the-lord-of-the-rings-balrog-sauron-and-samwise-pop-vinyl-figures/",
+      "source": "Plastiq News",
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "image": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "86f1afa76677",
+      "title": "Walmart-exclusive Pop! Premium Harry Potter #234 Black Light reveals \"Not Slytherin\" under UV, $19.98 pre-order for Feb. 13, 2027",
+      "url": "https://www.harrypotterfanzone.com/funko-unveil-premium-harry-potter-blacklight-pop/",
+      "source": "Harry Potter Fan Zone",
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "05a10031301f",
+      "title": "Rilakkuma's second flocked wave puts Rilakkuma #2717, Korilakkuma #2718, Chairoikoguma #2719 and Kiiroitori #2720 in sheep outfits",
+      "url": "https://funkopop.cl/post/funko-pop-rilakkuma-flocked-sheep-outfit-korilakkuma-kiiroitori-chile-2026",
+      "source": "Funko Pop Chile",
+      "publishedAt": "2026-12-07T17:00:00.000Z",
+      "image": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "3aa7b5638fc5",
+      "title": "Funko names Brain Dead co-founder Kyle Ng global creative director across Funko, Mondo and Loungefly",
+      "url": "https://www.hollywoodreporter.com/news/general-news/funko-creative-director-kyle-ng-brain-dead-brand-1236769887/",
+      "source": "The Hollywood Reporter",
+      "publishedAt": "2026-12-07T15:00:00.000Z",
+      "image": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "7e9c25957d6c",
       "title": "Death Becomes Her gets its first Funko Pops: Helen Sharp #2233, Madeline Ashton #2234 and Lisle von Rhuman #2235 with the potion, at $14.99 each",
@@ -240,69 +300,33 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/f62d12983505abba.jpg"
-    },
-    {
-      "id": "c98a916f995d",
-      "title": "Fast & Furious returns to Pop! Rides with Dom's '70 Charger and '87 Buick Grand National and Letty's '66 Stingray, #163–#165",
-      "url": "https://toynewsi.com/274-67573",
-      "source": "ToyNewsI",
-      "publishedAt": "2026-11-27T17:00:00.000Z",
-      "image": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/9406f7a0e9ce045e.jpg"
-    },
-    {
-      "id": "2f270bdc8ea8",
-      "title": "Black Torch gets its first Funko Pop! wave: Jiro Azuma (with chase), Rago, Ichika and Reiji, plus a Funko Shop-exclusive Amagi",
-      "url": "https://www.funkopop.cl/post/funko-pop-black-torch-jiro-azuma-rago-amagi-chile-2026",
-      "source": "Funko Pop Chile",
-      "publishedAt": "2026-11-25T17:00:00.000Z",
-      "image": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/457eb896eaab4ec5.jpg"
-    },
-    {
-      "id": "dee0f5c0cc4f",
-      "title": "Bluey joins Funko's Bitty Pop! line with Chef and Dress-Up 4-packs, singles and a Heeler House Bitty Box playset",
-      "url": "https://www.bsckids.com/2026/11/bluey-goes-funko-bring-home-a-little-bit-of-the-heeler-familys-world/",
-      "source": "BSCkids",
-      "publishedAt": "2026-11-25T17:00:00.000Z",
-      "image": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/ed3fa9543b0991d6.jpg"
-    },
-    {
-      "id": "1d1ec8e7734f",
-      "title": "Crunchyroll Store launches an exclusive Frieren & Fern Funko Pop! 2-pack for Black Friday at $29.99",
-      "url": "https://www.crunchyroll.com/news/latest/2026/11/25/frieren-beyond-journeys-end-funko-pop-two-pack-black-friday-crunchyroll-store-exclusive-fern-frieren",
-      "source": "Crunchyroll News",
-      "publishedAt": "2026-11-25T17:00:00.000Z",
-      "image": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/cfa469568994526d.jpg"
-    },
-    {
-      "id": "a81d7a8eee2d",
-      "title": "Disney's Hexed opens in theaters with a Pop! of Beef Roger Crummchuk, #1843",
-      "url": "https://wdwnt.com/2026/11/disneys-hexed-hair-color-kits-nail-polish-funko-pop-and-more-now-available/",
-      "source": "WDW News Today",
-      "publishedAt": "2026-11-25T17:00:00.000Z",
-      "image": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/338e41ecd9b9b848.jpg"
     }
   ],
   "drops": [
+    {
+      "id": "15c54eeafbc9",
+      "title": "Lord of the Rings Pops open for pre-order: a 7-inch Light Up Super Balrog at $34.99, plus Sauron and Samwise",
+      "url": "https://plastiqnews.com/pre-order-alert-funko-the-lord-of-the-rings-balrog-sauron-and-samwise-pop-vinyl-figures/",
+      "source": "Plastiq News",
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "image": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "86f1afa76677",
+      "title": "Walmart-exclusive Pop! Premium Harry Potter #234 Black Light reveals \"Not Slytherin\" under UV, $19.98 pre-order for Feb. 13, 2027",
+      "url": "https://www.harrypotterfanzone.com/funko-unveil-premium-harry-potter-blacklight-pop/",
+      "source": "Harry Potter Fan Zone",
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "e4d4196873ed",
       "title": "Funko reveals its Star Wars 50th Anniversary Pop! wave: a $34.99 Leia and Luke Pop! Moment based on the A New Hope poster, a new Han Solo, and Nightmare Vader and Maul at Entertainment Earth",
@@ -350,30 +374,6 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/1fd8e1ab5f85fe74.jpg"
-    },
-    {
-      "id": "2f270bdc8ea8",
-      "title": "Black Torch gets its first Funko Pop! wave: Jiro Azuma (with chase), Rago, Ichika and Reiji, plus a Funko Shop-exclusive Amagi",
-      "url": "https://www.funkopop.cl/post/funko-pop-black-torch-jiro-azuma-rago-amagi-chile-2026",
-      "source": "Funko Pop Chile",
-      "publishedAt": "2026-11-25T17:00:00.000Z",
-      "image": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/457eb896eaab4ec5.jpg"
-    },
-    {
-      "id": "1d1ec8e7734f",
-      "title": "Crunchyroll Store launches an exclusive Frieren & Fern Funko Pop! 2-pack for Black Friday at $29.99",
-      "url": "https://www.crunchyroll.com/news/latest/2026/11/25/frieren-beyond-journeys-end-funko-pop-two-pack-black-friday-crunchyroll-store-exclusive-fern-frieren",
-      "source": "Crunchyroll News",
-      "publishedAt": "2026-11-25T17:00:00.000Z",
-      "image": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/cfa469568994526d.jpg"
     }
   ],
   "moves": [
