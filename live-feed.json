@@ -11,7 +11,7 @@
       "kind": "exclusive",
       "detail": null,
       "popId": null,
-      "cover": null
+      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/0ad4928e1410b048.jpg"
     },
     {
       "id": "3428bdb43919",
@@ -291,7 +291,7 @@
     },
     {
       "id": "35eef689e6af",
-      "title": "Funko brings seven Event Edition Pop! exclusives to Manga Barcelona, Dec. 5–8, at a bigger 84 m² stand with Juguettos",
+      "title": "Funko brings seven Event Edition Pop! exclusives to Manga Barcelona, Dec. 5\u20138, at a bigger 84 m\u00b2 stand with Juguettos",
       "url": "https://areajugones.sport.es/anime/funko-anuncia-7-figuras-exclusivas-para-manga-barcelona-2026-dragon-ball-one-piece-y-spy-x-family-son-protagonistas/",
       "source": "Areajugones",
       "publishedAt": "2026-11-29T15:00:00.000Z",
@@ -313,7 +313,7 @@
       "kind": "exclusive",
       "detail": null,
       "popId": null,
-      "cover": null
+      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/0ad4928e1410b048.jpg"
     },
     {
       "id": "15c54eeafbc9",
@@ -397,7 +397,7 @@
       "publishedAt": "2026-12-09T17:00:00.000Z",
       "image": null,
       "kind": "move",
-      "detail": "Sold median $49.95 · was $31.49 · up 59%",
+      "detail": "Sold median $49.95 \u00b7 was $31.49 \u00b7 up 59%",
       "popId": "marvel-nightcrawler-1538"
     },
     {
@@ -408,7 +408,7 @@
       "publishedAt": "2026-12-09T17:00:00.000Z",
       "image": null,
       "kind": "deal",
-      "detail": "eBay ask $17.59 (not sold) · sold median $69.96",
+      "detail": "eBay ask $17.59 (not sold) \u00b7 sold median $69.96",
       "popId": "stranger-things-max-at-cemetery-1544"
     },
     {
@@ -419,18 +419,18 @@
       "publishedAt": "2026-12-09T17:00:00.000Z",
       "image": null,
       "kind": "deal",
-      "detail": "eBay ask $7.50 (not sold) · sold median $30.00",
+      "detail": "eBay ask $7.50 (not sold) \u00b7 sold median $30.00",
       "popId": "pop-die-cast-star-wars-darth-vader-02"
     },
     {
       "id": "0885621f0b25",
-      "title": "Altaïr #901",
+      "title": "Alta\u00efr #901",
       "url": "https://www.ebay.com/sch/i.html?_nkw=Funko%20Pop%20Alta%C3%AFr%20901",
       "source": "eBay ask",
       "publishedAt": "2026-12-09T17:00:00.000Z",
       "image": null,
       "kind": "deal",
-      "detail": "eBay ask $16.49 (not sold) · sold median $66.00",
+      "detail": "eBay ask $16.49 (not sold) \u00b7 sold median $66.00",
       "popId": "assassin-s-creed-altair-901"
     },
     {
@@ -441,7 +441,7 @@
       "publishedAt": "2026-12-09T17:00:00.000Z",
       "image": null,
       "kind": "deal",
-      "detail": "eBay ask $3.00 (not sold) · sold median $11.88",
+      "detail": "eBay ask $3.00 (not sold) \u00b7 sold median $11.88",
       "popId": "funko-com-alexa-bliss-61464"
     },
     {
@@ -452,7 +452,7 @@
       "publishedAt": "2026-12-09T17:00:00.000Z",
       "image": null,
       "kind": "deal",
-      "detail": "eBay ask $2.49 (not sold) · sold median $9.99",
+      "detail": "eBay ask $2.49 (not sold) \u00b7 sold median $9.99",
       "popId": "chucky-phantom-chucky-1721"
     }
   ]
