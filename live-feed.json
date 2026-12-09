@@ -1,6 +1,18 @@
 {
-  "fetchedAt": "2026-12-09T13:32:02.260Z",
+  "fetchedAt": "2026-12-09T13:41:16.038Z",
   "news": [
+    {
+      "id": "607bcb9e67dd",
+      "title": "Funko honors F1's youngest world champion with a web-exclusive Pop! Kimi Antonelli in his Monza GP helmet, $14.99 pre-order",
+      "url": "https://f1ingenerale.com/en/formula-1-news/antonelli-funko-pop/",
+      "source": "F1inGenerale",
+      "publishedAt": "2026-12-09T07:00:00.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "3428bdb43919",
       "title": "Twilight's Volturi leader Aro #2226 and Carlisle Cullen #2227 get their first Pops, $14.99 each",
@@ -288,21 +300,21 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/6546c3b380c9eb2a.jpg"
-    },
-    {
-      "id": "e571164a6a78",
-      "title": "Disney's Lilo & Scratch short gets a Pop!: Stitch and Scratch #1881",
-      "url": "https://funkopop.cl/post/funko-pop-stitch-and-scratch-1881-lilo-y-scratch-chile-2026",
-      "source": "Funko Pop Chile",
-      "publishedAt": "2026-11-27T17:00:00.000Z",
-      "image": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/f62d12983505abba.jpg"
     }
   ],
   "drops": [
+    {
+      "id": "607bcb9e67dd",
+      "title": "Funko honors F1's youngest world champion with a web-exclusive Pop! Kimi Antonelli in his Monza GP helmet, $14.99 pre-order",
+      "url": "https://f1ingenerale.com/en/formula-1-news/antonelli-funko-pop/",
+      "source": "F1inGenerale",
+      "publishedAt": "2026-12-09T07:00:00.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "15c54eeafbc9",
       "title": "Lord of the Rings Pops open for pre-order: a 7-inch Light Up Super Balrog at $34.99, plus Sauron and Samwise",
