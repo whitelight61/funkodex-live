@@ -1,6 +1,61 @@
 {
-  "updatedAt": "2026-12-09T13:40:19.670Z",
+  "updatedAt": "2026-12-10T13:39:41.349Z",
   "items": [
+    {
+      "id": "14b50e641d3a",
+      "title": "Ghost of Yōtei adds three of Atsu's targets to Pop!: The Kitsune #1375, The Oni #1376 and The Snake #1377, $14.99 each",
+      "url": "https://pop-figures.com/news/ghost-of-y-tei-brings-three-of-atsu-s-targets-to-pop-1045",
+      "source": "Pop-Figures",
+      "publishedAt": "2026-12-09T17:03:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "summary": "Funko's new Ghost of Yōtei Pop! Games assortment adds three outlaws from the PS5 game: the white fox-masked Kitsune #1375, the red-armored horned Oni #1376 and the gold-masked Snake #1377 with a cane. Listed Coming Soon on Funko at $14.99.",
+      "verified_by": [
+        "https://funko.com/pop-kitsune/97113.html",
+        "https://funko.com/pop-oni/97114.html"
+      ],
+      "origin": "web"
+    },
+    {
+      "id": "16a4f83deb25",
+      "title": "Andy Cohen gets his first-ever Funko Pop!, Watch What Happens Live #1970, in Target's exclusive Bravo collection presale",
+      "url": "https://www.nbcuniversal.com/article/target-becomes-ultimate-destination-bravoholics-largest-ever-bravo-collection-offered-retail",
+      "source": "NBCUniversal",
+      "publishedAt": "2026-12-09T17:00:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "summary": "Universal and Bravo's largest-ever Bravo collection is exclusive to Target. Select items, including the first-ever Andy Cohen Funko POP! (Pop! Television, Watch What Happens Live with Andy Cohen #1970), are on presale at Target.com.",
+      "verified_by": [
+        "https://www.target.com/p/funko-pop-television-watch-what-happens-live-with-andy-cohen-andy-cohen-vinyl-figure-1970/-/A-1011841734",
+        "https://wdcnews6.com/how-to-shop-targets-exclusive-bravo-collection-presale/",
+        "https://www.realitytea.com/2026/12/09/bravo-target-takeover-bizarre-housewives-merchandise/"
+      ],
+      "origin": "web"
+    },
+    {
+      "id": "1ead7016e04e",
+      "title": "Sega's Sonic 35th anniversary merch includes a Pop! Shadow as Batman #591, at the Sega Shop Dec. 15",
+      "url": "https://noisypixel.net/sonic-the-hedgehog-35th-anniversary-merchandise-shadow-batman-funko-pop/",
+      "source": "Noisy Pixel",
+      "publishedAt": "2026-12-09T17:00:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "summary": "Sega's Sonic the Hedgehog 35th anniversary lineup includes a Funko Pop! of Shadow the Hedgehog dressed as Batman, box #591, about 4.1 in tall, $14.99 on Funko, arriving at the Sega Shop on December 15, 2026, alongside a challenge coin, journal and tiny book.",
+      "verified_by": [
+        "https://funko.com/pop-shadow-as-batman/88903.html",
+        "https://www.cbr.com/sonic-the-hedgehog-35th-anniversary-collectibles/"
+      ],
+      "origin": "web"
+    },
     {
       "id": "607bcb9e67dd",
       "title": "Funko honors F1's youngest world champion with a web-exclusive Pop! Kimi Antonelli in his Monza GP helmet, $14.99 pre-order",
