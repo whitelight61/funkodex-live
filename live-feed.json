@@ -1,6 +1,30 @@
 {
-  "fetchedAt": "2026-12-11T13:28:45.493Z",
+  "fetchedAt": "2026-12-11T13:38:21.996Z",
   "news": [
+    {
+      "id": "0590cfd13f24",
+      "title": "Hitman's Agent 47 gets a Funko.com-exclusive Collector Drop Pop! in his black suit, $79.99 pre-sale with a Pop! Protector, shipping January 2027",
+      "url": "https://www.gamespress.com/IO-Interactive-Announces-The-Standoff-Elusive-Target-Starring-Award-Wi",
+      "source": "Games Press (IO Interactive)",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "416aae87dbf8",
+      "title": "Pop! Pets adds a Chihuahua #15 with a food bowl and a Yorkshire Terrier #18 in a blue bed, $14.99 each",
+      "url": "https://pop-figures.com/news/pop-pets-makes-room-for-a-chihuahua-and-a-yorkie-1046",
+      "source": "Pop-Figures",
+      "publishedAt": "2026-12-10T17:41:00.000Z",
+      "image": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "14b50e641d3a",
       "title": "Ghost of Yōtei adds three of Atsu's targets to Pop!: The Kitsune #1375, The Oni #1376 and The Snake #1377, $14.99 each",
@@ -276,33 +300,21 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/86e6170fd9607bd9.jpg"
-    },
-    {
-      "id": "d41143a81089",
-      "title": "Harry Potter POP! Mystery blind boxes arrive: six characters with a 1-in-72 Draco Malfoy chase, $14.99 a box",
-      "url": "https://x.com/OriginalFunko/status/2127460553576857923",
-      "source": "@OriginalFunko",
-      "publishedAt": "2026-11-30T17:51:36.000Z",
-      "image": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/1a9816d620b7f66f.jpg"
-    },
-    {
-      "id": "8903f4313041",
-      "title": "Funko's December wave: Weapon X Wolverine with a 1-in-6 chase, Weapon H, Doctor Doom, Sulley with Boo and Jack Skellington",
-      "url": "https://www.everyeye.it/notizie/funko-pop-novit-dicembre-2026-marvel-disney-harry-potter-daft-punk-911814.html",
-      "source": "Everyeye.it",
-      "publishedAt": "2026-11-30T09:07:00.000Z",
-      "image": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/ca524e12f3f4a124.jpg"
     }
   ],
   "drops": [
+    {
+      "id": "0590cfd13f24",
+      "title": "Hitman's Agent 47 gets a Funko.com-exclusive Collector Drop Pop! in his black suit, $79.99 pre-sale with a Pop! Protector, shipping January 2027",
+      "url": "https://www.gamespress.com/IO-Interactive-Announces-The-Standoff-Elusive-Target-Starring-Award-Wi",
+      "source": "Games Press (IO Interactive)",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "16a4f83deb25",
       "title": "Andy Cohen gets his first-ever Funko Pop!, Watch What Happens Live #1970, in Target's exclusive Bravo collection presale",
