@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-10T13:39:41.349Z",
+  "updatedAt": "2026-12-11T13:37:19.104Z",
   "items": [
+    {
+      "id": "0590cfd13f24",
+      "title": "Hitman's Agent 47 gets a Funko.com-exclusive Collector Drop Pop! in his black suit, $79.99 pre-sale with a Pop! Protector, shipping January 2027",
+      "url": "https://www.gamespress.com/IO-Interactive-Announces-The-Standoff-Elusive-Target-Starring-Award-Wi",
+      "source": "Games Press (IO Interactive)",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "summary": "IO Interactive and Funko announced POP! Games: Agent 47 HITMAN (Black Suit), a commemorative Funko.com Exclusive Collector Drop celebrating the new HITMAN trailer. Pre-sale opened December 10 on Funko.com at $79.99, packed in a UV Premium Plastic POP! Protector with Octane5 authentication, about 3.8 in tall; once the run sells out it goes to the vault.",
+      "verified_by": [
+        "https://funko.com/pop-agent-47-black-suit/101105.html",
+        "https://x.com/OriginalFunko/status/2131214115930558589"
+      ],
+      "origin": "web"
+    },
+    {
+      "id": "416aae87dbf8",
+      "title": "Pop! Pets adds a Chihuahua #15 with a food bowl and a Yorkshire Terrier #18 in a blue bed, $14.99 each",
+      "url": "https://pop-figures.com/news/pop-pets-makes-room-for-a-chihuahua-and-a-yorkie-1046",
+      "source": "Pop-Figures",
+      "publishedAt": "2026-12-10T17:41:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "summary": "Funko's Pop! Pets line adds a Chihuahua (#15, about 3.2 in) with its tongue out beside a food bowl and a Yorkshire Terrier (#18, about 3.6 in) with its paws over the edge of a blue pet bed. Both are listed Coming Soon on Funko at $14.99.",
+      "verified_by": [
+        "https://funko.com/pop-chihuahua/88325.html",
+        "https://funko.com/pop-yorkshire-terrier/88330.html"
+      ],
+      "origin": "web"
+    },
     {
       "id": "14b50e641d3a",
       "title": "Ghost of Yōtei adds three of Atsu's targets to Pop!: The Kitsune #1375, The Oni #1376 and The Snake #1377, $14.99 each",
