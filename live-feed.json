@@ -1,6 +1,42 @@
 {
-  "fetchedAt": "2026-12-12T13:22:45.136Z",
+  "fetchedAt": "2026-12-12T13:32:55.629Z",
   "news": [
+    {
+      "id": "b9702d54ca44",
+      "title": "Fund 1 Investments reports a 9.1% stake in Funko's Class A stock, 5.14M shares bought for about $16.6M, plus swaps tied to 17.1% more",
+      "url": "https://kalkinemedia.com/us/news/announcements/fund-1-investments-reports-91-direct-stake-in-funko-alongside-swap-and-option-holdings",
+      "source": "Kalkine Media",
+      "publishedAt": "2026-12-11T17:00:00.000Z",
+      "image": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "e7a827445ee6",
+      "title": "Funko Special Edition wave opens for pre-order, led by Dragon Ball Z Super Vegeta #2646 with a 1-in-6 glow chase, shipping February 2027",
+      "url": "https://www.funkopop.cl/post/funko-pop-special-edition-super-vegeta-2646-edward-scissorhands-chile-2026",
+      "source": "Funko Pop Chile",
+      "publishedAt": "2026-12-11T17:00:00.000Z",
+      "image": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "e5d77dd99682",
+      "title": "Funko teases new Astro Bot collectibles: Astro and Mini Mimi, Astro Bot (Lying Down), Vengeful Spirit and Super Earth Ambassador Pops listed as coming soon at $14.99",
+      "url": "https://x.com/OriginalFunko/status/2131449038859825584",
+      "source": "@OriginalFunko",
+      "publishedAt": "2026-12-11T17:00:00.000Z",
+      "image": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "0590cfd13f24",
       "title": "Hitman's Agent 47 gets a Funko.com-exclusive Collector Drop Pop! in his black suit, $79.99 pre-sale with a Pop! Protector, shipping January 2027",
@@ -264,45 +300,33 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/e091e8c357437d18.jpg"
-    },
-    {
-      "id": "73355dbb681f",
-      "title": "Funko opens pre-orders for Ghostbusters Bitty Pop!: two $14.99 4-packs with a 1-in-6 glow Slimer chase, a $5.99 Ecto-1 ride and a $7.99 Firehouse set",
-      "url": "https://ghostbustersnews.com/2026/12/02/funkos-ghostbusters-bitty-pop-collection-now-available-for-pre-order/",
-      "source": "Ghostbusters News",
-      "publishedAt": "2026-12-02T20:01:00.000Z",
-      "image": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/f47e777a54251088.jpg"
-    },
-    {
-      "id": "14f4288bc7af",
-      "title": "Elden Ring gets its first Funko Pop! wave: Malenia, Radahn, Ranni, Blaidd and Alexander the Warrior Jar",
-      "url": "https://www.thegamer.com/elden-ring-funko-pops-malenia-radahn-ranni/",
-      "source": "TheGamer",
-      "publishedAt": "2026-12-02T11:00:00.000Z",
-      "image": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/740abcbc91fec9aa.jpg"
-    },
-    {
-      "id": "ae801784c98a",
-      "title": "Funko and artist Hebru Brantley drop a Legendary Flyboy & Lil Mama Pop! 2-pack: 1,200 pieces, $59.99, online Dec. 8",
-      "url": "https://x.com/OriginalFunko/status/2127764890005774370",
-      "source": "@OriginalFunko",
-      "publishedAt": "2026-12-01T14:00:56.000Z",
-      "image": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/86e6170fd9607bd9.jpg"
     }
   ],
   "drops": [
+    {
+      "id": "e7a827445ee6",
+      "title": "Funko Special Edition wave opens for pre-order, led by Dragon Ball Z Super Vegeta #2646 with a 1-in-6 glow chase, shipping February 2027",
+      "url": "https://www.funkopop.cl/post/funko-pop-special-edition-super-vegeta-2646-edward-scissorhands-chile-2026",
+      "source": "Funko Pop Chile",
+      "publishedAt": "2026-12-11T17:00:00.000Z",
+      "image": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "e5d77dd99682",
+      "title": "Funko teases new Astro Bot collectibles: Astro and Mini Mimi, Astro Bot (Lying Down), Vengeful Spirit and Super Earth Ambassador Pops listed as coming soon at $14.99",
+      "url": "https://x.com/OriginalFunko/status/2131449038859825584",
+      "source": "@OriginalFunko",
+      "publishedAt": "2026-12-11T17:00:00.000Z",
+      "image": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "0590cfd13f24",
       "title": "Hitman's Agent 47 gets a Funko.com-exclusive Collector Drop Pop! in his black suit, $79.99 pre-sale with a Pop! Protector, shipping January 2027",
