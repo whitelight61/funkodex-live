@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T14:14:19.358Z",
+  "fetchedAt": "2026-12-12T00:28:39.251Z",
   "news": [
     {
       "id": "0590cfd13f24",
@@ -27,7 +27,7 @@
     },
     {
       "id": "14b50e641d3a",
-      "title": "Ghost of Y\u014dtei adds three of Atsu's targets to Pop!: The Kitsune #1375, The Oni #1376 and The Snake #1377, $14.99 each",
+      "title": "Ghost of Yōtei adds three of Atsu's targets to Pop!: The Kitsune #1375, The Oni #1376 and The Snake #1377, $14.99 each",
       "url": "https://pop-figures.com/news/ghost-of-y-tei-brings-three-of-atsu-s-targets-to-pop-1045",
       "source": "Pop-Figures",
       "publishedAt": "2026-12-09T17:03:00.000Z",
@@ -433,7 +433,7 @@
       "publishedAt": "2026-12-11T17:00:00.000Z",
       "image": null,
       "kind": "move",
-      "detail": "Sold median $49.95 \u00b7 was $31.49 \u00b7 up 59%",
+      "detail": "Sold median $49.95 · was $31.49 · up 59%",
       "popId": "marvel-nightcrawler-1538"
     },
     {
@@ -444,7 +444,7 @@
       "publishedAt": "2026-12-11T17:00:00.000Z",
       "image": null,
       "kind": "deal",
-      "detail": "eBay ask $17.59 (not sold) \u00b7 sold median $69.96",
+      "detail": "eBay ask $17.59 (not sold) · sold median $69.96",
       "popId": "stranger-things-max-at-cemetery-1544"
     },
     {
@@ -455,18 +455,18 @@
       "publishedAt": "2026-12-11T17:00:00.000Z",
       "image": null,
       "kind": "deal",
-      "detail": "eBay ask $7.50 (not sold) \u00b7 sold median $30.00",
+      "detail": "eBay ask $7.50 (not sold) · sold median $30.00",
       "popId": "pop-die-cast-star-wars-darth-vader-02"
     },
     {
       "id": "0885621f0b25",
-      "title": "Alta\u00efr #901",
+      "title": "Altaïr #901",
       "url": "https://www.ebay.com/sch/i.html?_nkw=Funko%20Pop%20Alta%C3%AFr%20901",
       "source": "eBay ask",
       "publishedAt": "2026-12-11T17:00:00.000Z",
       "image": null,
       "kind": "deal",
-      "detail": "eBay ask $16.49 (not sold) \u00b7 sold median $66.00",
+      "detail": "eBay ask $16.49 (not sold) · sold median $66.00",
       "popId": "assassin-s-creed-altair-901"
     },
     {
@@ -477,7 +477,7 @@
       "publishedAt": "2026-12-11T17:00:00.000Z",
       "image": null,
       "kind": "deal",
-      "detail": "eBay ask $3.00 (not sold) \u00b7 sold median $11.88",
+      "detail": "eBay ask $3.00 (not sold) · sold median $11.88",
       "popId": "funko-com-alexa-bliss-61464"
     },
     {
@@ -488,7 +488,7 @@
       "publishedAt": "2026-12-11T17:00:00.000Z",
       "image": null,
       "kind": "deal",
-      "detail": "eBay ask $2.49 (not sold) \u00b7 sold median $9.99",
+      "detail": "eBay ask $2.49 (not sold) · sold median $9.99",
       "popId": "chucky-phantom-chucky-1721"
     }
   ]
