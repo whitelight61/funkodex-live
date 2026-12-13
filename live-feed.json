@@ -1,6 +1,18 @@
 {
-  "fetchedAt": "2026-12-13T13:19:24.149Z",
+  "fetchedAt": "2026-12-13T13:41:01.319Z",
   "news": [
+    {
+      "id": "f5a5938e5b53",
+      "title": "Twelve new Disney Pops hit Amazon pre-order: Stitch as Hades, Scar and Mad Hatter, Angel as Alice and Ursula, plus Mickey F1 Rides, most due Jan. 31, 2027",
+      "url": "https://allears.net/2026/12/12/12-new-disney-funko-pops-quietly-released-on-amazon/",
+      "source": "AllEars.Net",
+      "publishedAt": "2026-12-12T17:00:00.000Z",
+      "image": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "b9702d54ca44",
       "title": "Fund 1 Investments reports a 9.1% stake in Funko's Class A stock, 5.14M shares bought for about $16.6M, plus swaps tied to 17.1% more",
@@ -24,6 +36,18 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/690d83e2c233cde4.jpg"
+    },
+    {
+      "id": "93512b5e6e96",
+      "title": "Funko stock jumps about 10% on Dec. 11, rebounding from a monthly slide with no company news behind the move",
+      "url": "https://tickeron.com/blogs/why-is-funko-inc-fnko-stock-up-10-87-today-61029/",
+      "source": "Tickeron",
+      "publishedAt": "2026-12-11T17:00:00.000Z",
+      "image": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "cover": null
     },
     {
       "id": "e5d77dd99682",
@@ -276,33 +300,21 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/e5d374e358695396.jpg"
-    },
-    {
-      "id": "d778d0a1c4dc",
-      "title": "Five Nights at Freddy's heads to Bitty Pop!: a $19.99 Bitty Bot Glamrock Freddy with Gregory and a $24.99 Freddy Fazbear's Pizza Bitty Box",
-      "url": "https://www.funkopop.cl/post/funko-bitty-pop-five-nights-at-freddys-glamrock-freddy-bitty-box-chile-2026",
-      "source": "Funko Pop Chile",
-      "publishedAt": "2026-12-03T15:00:00.000Z",
-      "image": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/5221bad289c59e55.jpg"
-    },
-    {
-      "id": "7728f83fb81d",
-      "title": "Kinder Joy launches a Harry Potter Funko collectible line in the U.S. with five new designs, plus a Golden Toy hunt and a Cursed Child trip sweepstakes",
-      "url": "https://www.fb101.com/kinder-joy-harry-potter-funko-collection-golden-toy-hunt-302955653",
-      "source": "Food & Beverage Magazine",
-      "publishedAt": "2026-12-02T21:38:00.000Z",
-      "image": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/e091e8c357437d18.jpg"
     }
   ],
   "drops": [
+    {
+      "id": "f5a5938e5b53",
+      "title": "Twelve new Disney Pops hit Amazon pre-order: Stitch as Hades, Scar and Mad Hatter, Angel as Alice and Ursula, plus Mickey F1 Rides, most due Jan. 31, 2027",
+      "url": "https://allears.net/2026/12/12/12-new-disney-funko-pops-quietly-released-on-amazon/",
+      "source": "AllEars.Net",
+      "publishedAt": "2026-12-12T17:00:00.000Z",
+      "image": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "e7a827445ee6",
       "title": "Funko Special Edition wave opens for pre-order, led by Dragon Ball Z Super Vegeta #2646 with a 1-in-6 glow chase, shipping February 2027",
