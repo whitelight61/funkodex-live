@@ -1,6 +1,18 @@
 {
-  "fetchedAt": "2026-12-14T13:15:25.682Z",
+  "fetchedAt": "2026-12-14T13:39:07.529Z",
   "news": [
+    {
+      "id": "d5d68119f42e",
+      "title": "Northland starts covering Funko at Outperform with a $12 price target, saying the company has returned to growth with record margins",
+      "url": "https://www.investing.com/news/analyst-ratings/northland-initiates-funko-stock-with-outperform-sets-12-target-93CH-5085047",
+      "source": "Investing.com",
+      "publishedAt": "2026-12-14T12:00:00.000Z",
+      "image": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "f5a5938e5b53",
       "title": "Twelve new Disney Pops hit Amazon pre-order: Stitch as Hades, Scar and Mad Hatter, Angel as Alice and Ursula, plus Mickey F1 Rides, most due Jan. 31, 2027",
@@ -24,6 +36,18 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/9b324c2c41e42191.jpg"
+    },
+    {
+      "id": "0896f2defbf4",
+      "title": "Funko lists a Dark Knight Trilogy wave: Joker (Bank Heist) #666 at $14.99 with a 1-in-6 masked chase, plus Deluxe Joker (Jail Cell) and Batman (On Rubble)",
+      "url": "https://pop-figures.com/news/the-dark-knight-funko-pops-revisit-gotham-s-crime-story-1049",
+      "source": "POP! Figures",
+      "publishedAt": "2026-12-11T17:00:00.000Z",
+      "image": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "cover": null
     },
     {
       "id": "e7a827445ee6",
@@ -276,30 +300,6 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/1158e2a055d5182f.jpg"
-    },
-    {
-      "id": "edfafc047599",
-      "title": "Gachiakuta gets its first Funko Pop! wave: Rudo with Vital Instrument #2601 at $14.99, Enjin, Zanka and a Premium Riyo, with chases and exclusives",
-      "url": "https://funkopop.cl/post/funko-pop-gachiakuta-rudo-enjin-zanka-riyo-chile-2026",
-      "source": "Funko Pop Chile",
-      "publishedAt": "2026-12-04T15:00:00.000Z",
-      "image": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/1fd8e1ab5f85fe74.jpg"
-    },
-    {
-      "id": "88769e33c3cf",
-      "title": "Rilakkuma and Korilakkuma get flocked bunny-outfit Pops, #2626 and #2627, at $14.99",
-      "url": "https://pop-figures.com/news/rilakkuma-s-new-pops-open-the-door-to-a-shared-closet-1042",
-      "source": "Pop-Figures",
-      "publishedAt": "2026-12-04T13:26:00.000Z",
-      "image": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/e5d374e358695396.jpg"
     }
   ],
   "drops": [
@@ -446,18 +446,6 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/1158e2a055d5182f.jpg"
-    },
-    {
-      "id": "edfafc047599",
-      "title": "Gachiakuta gets its first Funko Pop! wave: Rudo with Vital Instrument #2601 at $14.99, Enjin, Zanka and a Premium Riyo, with chases and exclusives",
-      "url": "https://funkopop.cl/post/funko-pop-gachiakuta-rudo-enjin-zanka-riyo-chile-2026",
-      "source": "Funko Pop Chile",
-      "publishedAt": "2026-12-04T15:00:00.000Z",
-      "image": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/1fd8e1ab5f85fe74.jpg"
     }
   ],
   "moves": [
