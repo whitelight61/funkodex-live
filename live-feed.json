@@ -1,6 +1,42 @@
 {
-  "fetchedAt": "2026-12-15T13:33:31.662Z",
+  "fetchedAt": "2026-12-15T13:38:06.428Z",
   "news": [
+    {
+      "id": "8fca841a391a",
+      "title": "Funko's Disney Pixar Cars Mystery Minis bring 12 blind-box cars, from Lightning McQueen and Mater to Finn McMissile and Holley Shiftwell, at $6.99",
+      "url": "https://www.bsckids.com/2026/12/race-back-to-radiator-springs-with-funkos-new-cars-mystery-minis-collection/",
+      "source": "BSCkids",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "image": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "feae10511530",
+      "title": "Funko's six-Pop Avengers: Doomsday bundle (Doctor Doom, Thor, Yelena, Mister Fantastic, Magneto, Cyclops) still unlocks a free silver deco Doctor Doom",
+      "url": "https://asseenatcomiccon.co.uk/avengers-doomsday-funko-pop-range-doctor-doom-thor-x-men/",
+      "source": "As Seen At Comic Con",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "a4130a80bf3d",
+      "title": "Loungefly opens pre-orders on a Disney Princess Sequin Series: 12 cosplay mini backpacks with matching flap wallets, shipping April 2027",
+      "url": "https://allears.net/2026/12/14/24-new-sequin-disney-princess-loungeflys-are-available-for-pre-order/",
+      "source": "AllEars.Net",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "image": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "d5d68119f42e",
       "title": "Northland starts covering Funko at Outperform with a $12 price target, saying the company has returned to growth with record margins",
@@ -264,45 +300,33 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/8270200dacc16968.jpg"
-    },
+    }
+  ],
+  "drops": [
     {
-      "id": "e4d4196873ed",
-      "title": "Funko reveals its Star Wars 50th Anniversary Pop! wave: a $34.99 Leia and Luke Pop! Moment based on the A New Hope poster, a new Han Solo, and Nightmare Vader and Maul at Entertainment Earth",
-      "url": "https://nordic.ign.com/funko-pop/116400/funko-unveils-star-wars-50th-anniversary-pop-figures-featuring-classic-characters",
-      "source": "IGN",
-      "publishedAt": "2026-12-04T17:01:00.000Z",
-      "image": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/a7990d41eb4a0caa.jpg"
-    },
-    {
-      "id": "578ac42cd8a1",
-      "title": "Funko's Star Wars 50th lineup adds a web-exclusive Super Deluxe Anakin in Pod Racer Pop! Ride at $34.99, with Octane5 authentication packaging",
-      "url": "https://ascstarwarsnetwork.com/funko-starts-its-star-wars-50th-anniversary-range-with-podracer-anakin-and-original-trilogy-line-up/",
-      "source": "ASC Star Wars Network",
-      "publishedAt": "2026-12-04T17:00:00.000Z",
+      "id": "feae10511530",
+      "title": "Funko's six-Pop Avengers: Doomsday bundle (Doctor Doom, Thor, Yelena, Mister Fantastic, Magneto, Cyclops) still unlocks a free silver deco Doctor Doom",
+      "url": "https://asseenatcomiccon.co.uk/avengers-doomsday-funko-pop-range-doctor-doom-thor-x-men/",
+      "source": "As Seen At Comic Con",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
       "image": null,
       "kind": "exclusive",
       "detail": null,
       "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/43876d79a9041304.jpg"
+      "cover": null
     },
     {
-      "id": "b07cba1450b4",
-      "title": "Masters of the Universe Retro Toys Pops hit pre-order Dec. 9 at Entertainment Earth and Amazon: Skeletor on Tyrantisaurus Rex (Pop! Rides Deluxe), Flying Fists He-Man and Teela",
-      "url": "https://www.he-man.org/tyrantisaurus-rex-coming-to-funko/",
-      "source": "HE-MAN.ORG",
-      "publishedAt": "2026-12-04T17:00:00.000Z",
+      "id": "a4130a80bf3d",
+      "title": "Loungefly opens pre-orders on a Disney Princess Sequin Series: 12 cosplay mini backpacks with matching flap wallets, shipping April 2027",
+      "url": "https://allears.net/2026/12/14/24-new-sequin-disney-princess-loungeflys-are-available-for-pre-order/",
+      "source": "AllEars.Net",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
       "image": null,
       "kind": "drop",
       "detail": null,
       "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/1158e2a055d5182f.jpg"
-    }
-  ],
-  "drops": [
+      "cover": null
+    },
     {
       "id": "f5a5938e5b53",
       "title": "Twelve new Disney Pops hit Amazon pre-order: Stitch as Hades, Scar and Mad Hatter, Angel as Alice and Ursula, plus Mickey F1 Rides, most due Jan. 31, 2027",
@@ -410,42 +434,6 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/00542cf2b5588335.jpg"
-    },
-    {
-      "id": "e4d4196873ed",
-      "title": "Funko reveals its Star Wars 50th Anniversary Pop! wave: a $34.99 Leia and Luke Pop! Moment based on the A New Hope poster, a new Han Solo, and Nightmare Vader and Maul at Entertainment Earth",
-      "url": "https://nordic.ign.com/funko-pop/116400/funko-unveils-star-wars-50th-anniversary-pop-figures-featuring-classic-characters",
-      "source": "IGN",
-      "publishedAt": "2026-12-04T17:01:00.000Z",
-      "image": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/a7990d41eb4a0caa.jpg"
-    },
-    {
-      "id": "578ac42cd8a1",
-      "title": "Funko's Star Wars 50th lineup adds a web-exclusive Super Deluxe Anakin in Pod Racer Pop! Ride at $34.99, with Octane5 authentication packaging",
-      "url": "https://ascstarwarsnetwork.com/funko-starts-its-star-wars-50th-anniversary-range-with-podracer-anakin-and-original-trilogy-line-up/",
-      "source": "ASC Star Wars Network",
-      "publishedAt": "2026-12-04T17:00:00.000Z",
-      "image": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/43876d79a9041304.jpg"
-    },
-    {
-      "id": "b07cba1450b4",
-      "title": "Masters of the Universe Retro Toys Pops hit pre-order Dec. 9 at Entertainment Earth and Amazon: Skeletor on Tyrantisaurus Rex (Pop! Rides Deluxe), Flying Fists He-Man and Teela",
-      "url": "https://www.he-man.org/tyrantisaurus-rex-coming-to-funko/",
-      "source": "HE-MAN.ORG",
-      "publishedAt": "2026-12-04T17:00:00.000Z",
-      "image": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/1158e2a055d5182f.jpg"
     }
   ],
   "moves": [
