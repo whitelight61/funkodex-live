@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-15T13:32:40.844Z",
+  "updatedAt": "2026-12-16T13:36:48.692Z",
   "items": [
+    {
+      "id": "d9702966468d",
+      "title": "Darts world champion Luke Littler gets his first Funko Pop!, Pop! Icons #107 made with Target Darts, £13 pre-order shipping April 2027",
+      "url": "https://www.warringtonguardian.co.uk/news/26823121.luke-littler-immortalised-limited-edition-funko-pop/",
+      "source": "Warrington Guardian",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "summary": "Funko Pop! Icons figure of darts player Luke Littler in his match shirt, mid-throw stance.",
+      "verified_by": [
+        "https://funko.com/gb/pop-luke-littler/100248.html",
+        "https://www.allsubscriptionboxes.co.uk/luke-littler-funko-pop-icons-107-uk-2026/"
+      ],
+      "origin": "web"
+    },
+    {
+      "id": "23361eeea60b",
+      "title": "Hell's Paradise adds a second Pop! wave: Gabimaru (Ascetic Blaze) #2656 in flames and Chobe (Fighting Stance) #2657 with a transformed chase, $14.99 each",
+      "url": "https://www.blog-multimediashop.be/2026/12/15/%f0%9f%94%a5%e2%9a%94%ef%b8%8f-gabimaru-et-chobe-debarquent-de-hells-paradise-en-pop-animation-%f0%9f%92%a5%f0%9f%a9%b8/",
+      "source": "Le Blog du Multimedia Shop",
+      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "summary": "Anime Pop! figures of Gabimaru surrounded by orange flames and Chobe the bandit leader.",
+      "verified_by": [
+        "https://funko.com/fandoms/anime-manga/hells-paradise/",
+        "https://www.funkopop.cl/post/funko-pop-hells-paradise-gabimaru-2656-chobe-2657-chile-2026"
+      ],
+      "origin": "web"
+    },
     {
       "id": "8fca841a391a",
       "title": "Funko's Disney Pixar Cars Mystery Minis bring 12 blind-box cars, from Lightning McQueen and Mater to Finn McMissile and Holley Shiftwell, at $6.99",
@@ -1126,24 +1162,6 @@
       "verified_by": [
         "https://funko.com/pop-teddy-riner/95763.html",
         "https://pop-figures.com/news/teddy-riner-this-pop-took-on-a-new-meaning-on-november-9-1029"
-      ],
-      "origin": "web"
-    },
-    {
-      "id": "aea0ac2d9fd6",
-      "title": "Funko and Loungefly kick off a Black Friday sale with up to 70% off through Nov. 29",
-      "url": "https://collectors-junkies.com/black-friday-bei-funko-und-loungefly-mit-bis-zu-70-rabatt/",
-      "source": "Collectors-Junkies",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "image": null,
-      "cover": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "summary": "Funko.com and Loungefly.com are running a Black Friday sale with up to 70% off marked items from Nov. 16 through Nov. 29, 2026. Pre-orders and limited edition items are excluded.",
-      "verified_by": [
-        "https://funko.com/gg/terms-and-conditions/Black-Friday-Sale.html",
-        "https://funko.com/promotions/black-friday-deals/"
       ],
       "origin": "web"
     }
