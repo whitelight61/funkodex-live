@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T00:25:04.126Z",
+  "fetchedAt": "2026-12-16T13:25:12.076Z",
   "news": [
     {
       "id": "8fca841a391a",
@@ -438,22 +438,11 @@
   ],
   "moves": [
     {
-      "id": "183a5f312509",
-      "title": "Nightcrawler #1538",
-      "url": "https://www.ebay.com/sch/i.html?_nkw=Funko%20Pop%20Nightcrawler%201538",
-      "source": "eBay sold",
-      "publishedAt": "2026-12-15T17:00:00.000Z",
-      "image": null,
-      "kind": "move",
-      "detail": "Sold median $49.95 · was $31.49 · up 59%",
-      "popId": "marvel-nightcrawler-1538"
-    },
-    {
       "id": "cb59d6aabdc4",
       "title": "Max At Cemetery #1544",
       "url": "https://www.ebay.com/sch/i.html?_nkw=Funko%20Pop%20Max%20At%20Cemetery%201544",
       "source": "eBay ask",
-      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
       "image": null,
       "kind": "deal",
       "detail": "eBay ask $17.59 (not sold) · sold median $69.96",
@@ -464,7 +453,7 @@
       "title": "Darth Vader (Die-Cast) #02 2022",
       "url": "https://www.ebay.com/sch/i.html?_nkw=Funko%20Pop%20Darth%20Vader%20(Die-Cast)%2002",
       "source": "eBay ask",
-      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
       "image": null,
       "kind": "deal",
       "detail": "eBay ask $7.50 (not sold) · sold median $30.00",
@@ -475,7 +464,7 @@
       "title": "Altaïr #901",
       "url": "https://www.ebay.com/sch/i.html?_nkw=Funko%20Pop%20Alta%C3%AFr%20901",
       "source": "eBay ask",
-      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
       "image": null,
       "kind": "deal",
       "detail": "eBay ask $16.49 (not sold) · sold median $66.00",
@@ -486,7 +475,7 @@
       "title": "Alexa Bliss #107",
       "url": "https://www.ebay.com/sch/i.html?_nkw=Funko%20Pop%20Alexa%20Bliss%20107",
       "source": "eBay ask",
-      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
       "image": null,
       "kind": "deal",
       "detail": "eBay ask $3.00 (not sold) · sold median $11.88",
@@ -497,7 +486,7 @@
       "title": "Phantom Chucky #1721",
       "url": "https://www.ebay.com/sch/i.html?_nkw=Funko%20Pop%20Phantom%20Chucky%201721",
       "source": "eBay ask",
-      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
       "image": null,
       "kind": "deal",
       "detail": "eBay ask $2.49 (not sold) · sold median $9.99",
