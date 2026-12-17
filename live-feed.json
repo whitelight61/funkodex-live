@@ -1,6 +1,30 @@
 {
-  "fetchedAt": "2026-12-17T13:18:44.580Z",
+  "fetchedAt": "2026-12-17T13:39:23.865Z",
   "news": [
+    {
+      "id": "456280f5c70c",
+      "title": "Funko's Pop! Premium Ozzy Osbourne Birmingham 2025 #523 puts Ozzy on the bat-wing throne from his final Villa Park show, $19.99",
+      "url": "https://funkopop.cl/post/funko-pop-ozzy-osbourne-birmingham-2025-523-chile-2026",
+      "source": "Funko Pop Chile",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "image": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "f44d26803f24",
+      "title": "Hololive's second Pop! wave opens for pre-order: Hakos Baelz, Ninomae Ina'nis and Houshou Marine at $14.99 each",
+      "url": "https://funkopop.cl/post/funko-pop-hololive-hakos-baelz-ninomae-inanis-houshou-marine-chile-2026",
+      "source": "Funko Pop Chile",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "image": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "d9702966468d",
       "title": "Darts world champion Luke Littler gets his first Funko Pop!, Pop! Icons #107 made with Target Darts, £13 pre-order shipping April 2027",
@@ -12,6 +36,18 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/431a5c8032b3ad40.jpg"
+    },
+    {
+      "id": "86cf93ad11a0",
+      "title": "Funko's first Spain-inspired exclusive, Pop! Icons Spanish Bailaora #105, a flamenco dancer, launches on International Flamenco Day",
+      "url": "https://teamupmedia.es/funko-se-inspira-en-el-flamenco-para-su-nueva-figura/",
+      "source": "TeamUp Media",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
     },
     {
       "id": "23361eeea60b",
@@ -264,45 +300,21 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/d4ac7da70dc1dee1.jpg"
-    },
-    {
-      "id": "3aa7b5638fc5",
-      "title": "Funko names Brain Dead co-founder Kyle Ng global creative director across Funko, Mondo and Loungefly",
-      "url": "https://www.hollywoodreporter.com/news/general-news/funko-creative-director-kyle-ng-brain-dead-brand-1236769887/",
-      "source": "The Hollywood Reporter",
-      "publishedAt": "2026-12-07T15:00:00.000Z",
-      "image": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/555b888bf8e9f7dc.jpg"
-    },
-    {
-      "id": "7e9c25957d6c",
-      "title": "Death Becomes Her gets its first Funko Pops: Helen Sharp #2233, Madeline Ashton #2234 and Lisle von Rhuman #2235 with the potion, at $14.99 each",
-      "url": "https://pop-figures.com/news/death-becomes-her-brings-its-old-bargain-back-in-pop-1043",
-      "source": "POP! Figures",
-      "publishedAt": "2026-12-07T11:20:00.000Z",
-      "image": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/40ca7fc031402aae.jpg"
-    },
-    {
-      "id": "61b207ebcda5",
-      "title": "Kaiju No. 8 gets a new five-Pop wave: Kaiju No. 8 #2621, Gen Narumi (Power Up) #2622, winged Kaiju No. 9 #2623, Kikoru Shinomiya #2624 with a glow chase, and a glow Soshiro Hoshina #2625",
-      "url": "https://www.geek-planet.com/en/uk/news/pop/pop-kaiju-no-8-pre-order-2026-12",
-      "source": "Geek Planet",
-      "publishedAt": "2026-12-05T12:46:00.000Z",
-      "image": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/c5a5f3b6f4cd9db0.jpg"
     }
   ],
   "drops": [
+    {
+      "id": "f44d26803f24",
+      "title": "Hololive's second Pop! wave opens for pre-order: Hakos Baelz, Ninomae Ina'nis and Houshou Marine at $14.99 each",
+      "url": "https://funkopop.cl/post/funko-pop-hololive-hakos-baelz-ninomae-inanis-houshou-marine-chile-2026",
+      "source": "Funko Pop Chile",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "image": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "d9702966468d",
       "title": "Darts world champion Luke Littler gets his first Funko Pop!, Pop! Icons #107 made with Target Darts, £13 pre-order shipping April 2027",
@@ -314,6 +326,18 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/431a5c8032b3ad40.jpg"
+    },
+    {
+      "id": "86cf93ad11a0",
+      "title": "Funko's first Spain-inspired exclusive, Pop! Icons Spanish Bailaora #105, a flamenco dancer, launches on International Flamenco Day",
+      "url": "https://teamupmedia.es/funko-se-inspira-en-el-flamenco-para-su-nueva-figura/",
+      "source": "TeamUp Media",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
     },
     {
       "id": "feae10511530",
