@@ -1,6 +1,43 @@
 {
-  "updatedAt": "2026-12-16T13:36:48.692Z",
+  "updatedAt": "2026-12-17T13:38:22.863Z",
   "items": [
+    {
+      "id": "456280f5c70c",
+      "title": "Funko's Pop! Premium Ozzy Osbourne Birmingham 2025 #523 puts Ozzy on the bat-wing throne from his final Villa Park show, $19.99",
+      "url": "https://funkopop.cl/post/funko-pop-ozzy-osbourne-birmingham-2025-523-chile-2026",
+      "source": "Funko Pop Chile",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "news",
+      "detail": null,
+      "popId": null,
+      "summary": "Pop! Premium figure of Ozzy Osbourne in black seated on a huge black throne topped with a bat with spread wings.",
+      "verified_by": [
+        "https://funko.com/pop-premium-ozzy-osbourne-birmingham-2025/95823.html",
+        "https://www.bigbadtoystore.com/product/ozzy-osbourne-pop-premium-rocks-523-ozzy-osbourne-birmingham-2025-205261"
+      ],
+      "origin": "web"
+    },
+    {
+      "id": "f44d26803f24",
+      "title": "Hololive's second Pop! wave opens for pre-order: Hakos Baelz, Ninomae Ina'nis and Houshou Marine at $14.99 each",
+      "url": "https://funkopop.cl/post/funko-pop-hololive-hakos-baelz-ninomae-inanis-houshou-marine-chile-2026",
+      "source": "Funko Pop Chile",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "summary": "Three anime-style VTuber Pop! figures: a red-haired girl with mouse ears and a dice ornament, a girl with a purple tentacle-themed look, and a pirate captain.",
+      "verified_by": [
+        "https://funko.com/pop-hakos-baelz/96104.html",
+        "https://funko.com/pop-ninomae-inanis/96105.html",
+        "https://funko.com/pop-houshou-marine/96106.html"
+      ],
+      "origin": "web"
+    },
     {
       "id": "d9702966468d",
       "title": "Darts world champion Luke Littler gets his first Funko Pop!, Pop! Icons #107 made with Target Darts, £13 pre-order shipping April 2027",
@@ -16,6 +53,24 @@
       "verified_by": [
         "https://funko.com/gb/pop-luke-littler/100248.html",
         "https://www.allsubscriptionboxes.co.uk/luke-littler-funko-pop-icons-107-uk-2026/"
+      ],
+      "origin": "web"
+    },
+    {
+      "id": "86cf93ad11a0",
+      "title": "Funko's first Spain-inspired exclusive, Pop! Icons Spanish Bailaora #105, a flamenco dancer, launches on International Flamenco Day",
+      "url": "https://teamupmedia.es/funko-se-inspira-en-el-flamenco-para-su-nueva-figura/",
+      "source": "TeamUp Media",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "summary": "Pop! figure of a flamenco dancer in a red dress with white polka dots and ruffles, matching earrings and hair pulled up.",
+      "verified_by": [
+        "https://www.abc.es/sevilla/vivir-y-hogar/llega-primera-funko-exclusiva-inspirada-espana-nueva-20260630141023-nts.html",
+        "https://www.game.es/figura-pop-icons-spanish-bailaora/265315"
       ],
       "origin": "web"
     },
