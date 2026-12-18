@@ -1,6 +1,54 @@
 {
-  "fetchedAt": "2026-12-18T13:22:35.626Z",
+  "fetchedAt": "2026-12-18T13:41:00.232Z",
   "news": [
+    {
+      "id": "a6cc847283e1",
+      "title": "Target lists an exclusive flocked Bullseye as Yoda Star Wars Pop! bobblehead #890, due February 2027",
+      "url": "https://pop-figures.com/figure/890-ad-icons-bullseye-as-yoda-flocked-20490",
+      "source": "POP! Figures",
+      "publishedAt": "2026-12-17T21:30:00.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "d48c5489f095",
+      "title": "GameStop drops an exclusive flocked Pop! Premium Inosuke Hashibira from Demon Slayer at $19.99",
+      "url": "https://www.gamestop.com/collectibles/funko/pop/products/funko-pop-premium-demon-slayer-inosuke-hashibira-4.8-in-flocked-vinyl-figure-gamestop-exclusive/20036179.html",
+      "source": "GameStop",
+      "publishedAt": "2026-12-17T18:30:00.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "8cab46779cb2",
+      "title": "GameStop drops an exclusive One Piece Portgas D. Ace Fire Fist Pop! at $15.99",
+      "url": "https://www.gamestop.com/collectibles/funko/pop/products/funko-pop-animation-one-piece-portgas-d.-ace-4-in-vinyl-figure-gamestop-exclusive/20036175.html",
+      "source": "GameStop",
+      "publishedAt": "2026-12-17T18:07:00.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "6f3c9a18d789",
+      "title": "Target opens $10.49 pre-orders on an exclusive Kenner-inspired Boba Fett Pop! #892 for Star Wars' 50th",
+      "url": "https://yakfaceforums.com/main/2026/12/17/target-exclusive-funko-pop-boba-fett-kenner/",
+      "source": "Yakface.com",
+      "publishedAt": "2026-12-17T18:00:00.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "456280f5c70c",
       "title": "Funko's Pop! Premium Ozzy Osbourne Birmingham 2025 #523 puts Ozzy on the bat-wing throne from his final Villa Park show, $19.99",
@@ -252,57 +300,57 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/0ad4928e1410b048.jpg"
-    },
+    }
+  ],
+  "drops": [
     {
-      "id": "3428bdb43919",
-      "title": "Twilight's Volturi leader Aro #2226 and Carlisle Cullen #2227 get their first Pops, $14.99 each",
-      "url": "https://pop-figures.com/news/twilight-s-new-pops-bring-an-old-alliance-back-to-light-1044",
+      "id": "a6cc847283e1",
+      "title": "Target lists an exclusive flocked Bullseye as Yoda Star Wars Pop! bobblehead #890, due February 2027",
+      "url": "https://pop-figures.com/figure/890-ad-icons-bullseye-as-yoda-flocked-20490",
       "source": "POP! Figures",
-      "publishedAt": "2026-12-08T12:05:00.000Z",
-      "image": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/9b5233e8f939e4e0.jpg"
-    },
-    {
-      "id": "15c54eeafbc9",
-      "title": "Lord of the Rings Pops open for pre-order: a 7-inch Light Up Super Balrog at $34.99, plus Sauron and Samwise",
-      "url": "https://plastiqnews.com/pre-order-alert-funko-the-lord-of-the-rings-balrog-sauron-and-samwise-pop-vinyl-figures/",
-      "source": "Plastiq News",
-      "publishedAt": "2026-12-08T12:00:00.000Z",
-      "image": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/9aaaa7944dc6331d.jpg"
-    },
-    {
-      "id": "86f1afa76677",
-      "title": "Walmart-exclusive Pop! Premium Harry Potter #234 Black Light reveals \"Not Slytherin\" under UV, $19.98 pre-order for Feb. 13, 2027",
-      "url": "https://www.harrypotterfanzone.com/funko-unveil-premium-harry-potter-blacklight-pop/",
-      "source": "Harry Potter Fan Zone",
-      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "publishedAt": "2026-12-17T21:30:00.000Z",
       "image": null,
       "kind": "exclusive",
       "detail": null,
       "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/00542cf2b5588335.jpg"
+      "cover": null
     },
     {
-      "id": "05a10031301f",
-      "title": "Rilakkuma's second flocked wave puts Rilakkuma #2717, Korilakkuma #2718, Chairoikoguma #2719 and Kiiroitori #2720 in sheep outfits",
-      "url": "https://funkopop.cl/post/funko-pop-rilakkuma-flocked-sheep-outfit-korilakkuma-kiiroitori-chile-2026",
-      "source": "Funko Pop Chile",
-      "publishedAt": "2026-12-07T17:00:00.000Z",
+      "id": "d48c5489f095",
+      "title": "GameStop drops an exclusive flocked Pop! Premium Inosuke Hashibira from Demon Slayer at $19.99",
+      "url": "https://www.gamestop.com/collectibles/funko/pop/products/funko-pop-premium-demon-slayer-inosuke-hashibira-4.8-in-flocked-vinyl-figure-gamestop-exclusive/20036179.html",
+      "source": "GameStop",
+      "publishedAt": "2026-12-17T18:30:00.000Z",
       "image": null,
-      "kind": "news",
+      "kind": "exclusive",
       "detail": null,
       "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/d4ac7da70dc1dee1.jpg"
-    }
-  ],
-  "drops": [
+      "cover": null
+    },
+    {
+      "id": "8cab46779cb2",
+      "title": "GameStop drops an exclusive One Piece Portgas D. Ace Fire Fist Pop! at $15.99",
+      "url": "https://www.gamestop.com/collectibles/funko/pop/products/funko-pop-animation-one-piece-portgas-d.-ace-4-in-vinyl-figure-gamestop-exclusive/20036175.html",
+      "source": "GameStop",
+      "publishedAt": "2026-12-17T18:07:00.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "6f3c9a18d789",
+      "title": "Target opens $10.49 pre-orders on an exclusive Kenner-inspired Boba Fett Pop! #892 for Star Wars' 50th",
+      "url": "https://yakfaceforums.com/main/2026/12/17/target-exclusive-funko-pop-boba-fett-kenner/",
+      "source": "Yakface.com",
+      "publishedAt": "2026-12-17T18:00:00.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "f44d26803f24",
       "title": "Hololive's second Pop! wave opens for pre-order: Hakos Baelz, Ninomae Ina'nis and Houshou Marine at $14.99 each",
@@ -446,30 +494,6 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/0ad4928e1410b048.jpg"
-    },
-    {
-      "id": "15c54eeafbc9",
-      "title": "Lord of the Rings Pops open for pre-order: a 7-inch Light Up Super Balrog at $34.99, plus Sauron and Samwise",
-      "url": "https://plastiqnews.com/pre-order-alert-funko-the-lord-of-the-rings-balrog-sauron-and-samwise-pop-vinyl-figures/",
-      "source": "Plastiq News",
-      "publishedAt": "2026-12-08T12:00:00.000Z",
-      "image": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/9aaaa7944dc6331d.jpg"
-    },
-    {
-      "id": "86f1afa76677",
-      "title": "Walmart-exclusive Pop! Premium Harry Potter #234 Black Light reveals \"Not Slytherin\" under UV, $19.98 pre-order for Feb. 13, 2027",
-      "url": "https://www.harrypotterfanzone.com/funko-unveil-premium-harry-potter-blacklight-pop/",
-      "source": "Harry Potter Fan Zone",
-      "publishedAt": "2026-12-08T12:00:00.000Z",
-      "image": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/00542cf2b5588335.jpg"
     }
   ],
   "moves": [
