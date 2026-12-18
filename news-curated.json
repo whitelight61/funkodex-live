@@ -1,6 +1,78 @@
 {
-  "updatedAt": "2026-12-17T13:38:22.863Z",
+  "updatedAt": "2026-12-18T13:39:53.155Z",
   "items": [
+    {
+      "id": "a6cc847283e1",
+      "title": "Target lists an exclusive flocked Bullseye as Yoda Star Wars Pop! bobblehead #890, due February 2027",
+      "url": "https://pop-figures.com/figure/890-ad-icons-bullseye-as-yoda-flocked-20490",
+      "source": "POP! Figures",
+      "publishedAt": "2026-12-17T21:30:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "summary": "Target's mascot dog Bullseye dressed as Yoda with green ears and a beige robe appears as a flocked Target-exclusive Pop! Star Wars bobblehead, #890, slated for February 2027.",
+      "verified_by": [
+        "https://www.target.com/p/-/A-1012438585",
+        "https://www.happybeeps.net/item/toy/bullseye-as-yoda-star-wars-funko-2027-basic-pops-890-target-exclusive-30429/"
+      ],
+      "origin": "x"
+    },
+    {
+      "id": "d48c5489f095",
+      "title": "GameStop drops an exclusive flocked Pop! Premium Inosuke Hashibira from Demon Slayer at $19.99",
+      "url": "https://www.gamestop.com/collectibles/funko/pop/products/funko-pop-premium-demon-slayer-inosuke-hashibira-4.8-in-flocked-vinyl-figure-gamestop-exclusive/20036179.html",
+      "source": "GameStop",
+      "publishedAt": "2026-12-17T18:30:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "summary": "Funko's 4.8-inch flocked Pop! Premium Inosuke Hashibira with sword-swoosh effects and Octane5 authentication packaging launched as a $19.99 GameStop exclusive.",
+      "verified_by": [
+        "https://funko.com/gb/pop-premium-inosuke-hashibira-flocked/96838.html",
+        "https://x.com/FunkoPOPsNews/status/2133631047351017556"
+      ],
+      "origin": "x"
+    },
+    {
+      "id": "8cab46779cb2",
+      "title": "GameStop drops an exclusive One Piece Portgas D. Ace Fire Fist Pop! at $15.99",
+      "url": "https://www.gamestop.com/collectibles/funko/pop/products/funko-pop-animation-one-piece-portgas-d.-ace-4-in-vinyl-figure-gamestop-exclusive/20036175.html",
+      "source": "GameStop",
+      "publishedAt": "2026-12-17T18:07:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "summary": "Funko's 4-inch One Piece Portgas D. Ace (Fire Fist) Pop! wielding flames with Octane5 authentication packaging launched as a $15.99 GameStop exclusive.",
+      "verified_by": [
+        "https://funko.com/gb/pop-ace-fire-fist/96992.html",
+        "https://x.com/FunkoPOPsNews/status/2133625183931973711"
+      ],
+      "origin": "x"
+    },
+    {
+      "id": "6f3c9a18d789",
+      "title": "Target opens $10.49 pre-orders on an exclusive Kenner-inspired Boba Fett Pop! #892 for Star Wars' 50th",
+      "url": "https://yakfaceforums.com/main/2026/12/17/target-exclusive-funko-pop-boba-fett-kenner/",
+      "source": "Yakface.com",
+      "publishedAt": "2026-12-17T18:00:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "summary": "Pop! Boba Fett (Kenner-Inspired) #892 is a Star Wars 50th Anniversary Target exclusive about 4.4 inches tall with Octane5 authentication packaging, now up for $10.49 pre-order.",
+      "verified_by": [
+        "https://funko.com/gb/pop-boba-fett-kenner-inspired/96983.html",
+        "https://www.bobafettfanclub.com/bounty/toys/bobbleheads/funko-pop-892-boba-fett-target-exclusive/"
+      ],
+      "origin": "web"
+    },
     {
       "id": "456280f5c70c",
       "title": "Funko's Pop! Premium Ozzy Osbourne Birmingham 2025 #523 puts Ozzy on the bat-wing throne from his final Villa Park show, $19.99",
