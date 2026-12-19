@@ -1,6 +1,54 @@
 {
-  "fetchedAt": "2026-12-19T13:10:48.198Z",
+  "fetchedAt": "2026-12-19T13:39:25.980Z",
   "news": [
+    {
+      "id": "5d1c900b2c42",
+      "title": "BoxLunch drops an exclusive glow-in-the-dark Pop! Premium SSGSS Vegito #2614 from Dragon Ball Super at $19.90",
+      "url": "https://pop-figures.com/figure/2614-dragon-ball-super-dbs-vegito-super-saiyan-blue-glow-in-the-dark-premium-19103",
+      "source": "POP! Figures",
+      "publishedAt": "2026-12-18T19:29:00.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "204b6a5a29bf",
+      "title": "Ken Carson's official store launches a $300 Funko Pop! Ken Carson 3-Pack, limited to one per customer",
+      "url": "https://shop.kencarson.xyz/products/pop-ken-carson-3pk",
+      "source": "Ken Carson Official Store",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "image": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "428936a9883c",
+      "title": "Upper Deck's Collect Forever launches in-stock Avengers: Doomsday Funko Pop! figures alongside Marvel comic variant covers",
+      "url": "https://www.upperdeckepack.com/News/46992/New_Avengers__Doomsday_Variant_Covers___Funko_Pop__Figures_are_Available_on_Collect_Forever__",
+      "source": "Upper Deck e-Pack",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "image": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "23b39f812735",
+      "title": "Funko reveals Dune: Part Three Wave 2 Pops at $14.99: Paul Atreides (with Eye Scarring) and Hayt",
+      "url": "https://x.com/FunkoEurope/status/2133864892998234464",
+      "source": "Funko Europe (X)",
+      "publishedAt": "2026-12-18T10:00:10.000Z",
+      "image": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "a6cc847283e1",
       "title": "Target lists an exclusive flocked Bullseye as Yoda Star Wars Pop! bobblehead #890, due February 2027",
@@ -12,6 +60,18 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/1e0ed387ef905f7c.jpg"
+    },
+    {
+      "id": "7609ff432628",
+      "title": "Funko lists retail-exclusive Masters of the Universe Keldor Pop! #1984 at $14.99",
+      "url": "https://pop-figures.com/figure/1984-masters-of-the-universe-keldor-19489",
+      "source": "POP! Figures",
+      "publishedAt": "2026-12-17T20:20:17.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
     },
     {
       "id": "d48c5489f095",
@@ -36,6 +96,18 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/525c1d27e3343881.jpg"
+    },
+    {
+      "id": "ce3f1e1656ad",
+      "title": "Funko lists retail-exclusive One Piece Pop! Rides Deluxe Mihawk on Hitsugibune #156 at $29.99",
+      "url": "https://pop-figures.com/figure/156-one-piece-mihawk-on-hitsugibune-19403",
+      "source": "POP! Figures",
+      "publishedAt": "2026-12-17T18:06:46.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
     },
     {
       "id": "6f3c9a18d789",
@@ -228,81 +300,57 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/712d0ce24001abc8.jpg"
-    },
+    }
+  ],
+  "drops": [
     {
-      "id": "0590cfd13f24",
-      "title": "Hitman's Agent 47 gets a Funko.com-exclusive Collector Drop Pop! in his black suit, $79.99 pre-sale with a Pop! Protector, shipping January 2027",
-      "url": "https://www.gamespress.com/IO-Interactive-Announces-The-Standoff-Elusive-Target-Starring-Award-Wi",
-      "source": "Games Press (IO Interactive)",
-      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "id": "5d1c900b2c42",
+      "title": "BoxLunch drops an exclusive glow-in-the-dark Pop! Premium SSGSS Vegito #2614 from Dragon Ball Super at $19.90",
+      "url": "https://pop-figures.com/figure/2614-dragon-ball-super-dbs-vegito-super-saiyan-blue-glow-in-the-dark-premium-19103",
+      "source": "POP! Figures",
+      "publishedAt": "2026-12-18T19:29:00.000Z",
       "image": null,
       "kind": "exclusive",
       "detail": null,
       "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/f5b58466073a07e8.jpg"
+      "cover": null
     },
     {
-      "id": "416aae87dbf8",
-      "title": "Pop! Pets adds a Chihuahua #15 with a food bowl and a Yorkshire Terrier #18 in a blue bed, $14.99 each",
-      "url": "https://pop-figures.com/news/pop-pets-makes-room-for-a-chihuahua-and-a-yorkie-1046",
-      "source": "Pop-Figures",
-      "publishedAt": "2026-12-10T17:41:00.000Z",
-      "image": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/9bc12b550109dd5a.jpg"
-    },
-    {
-      "id": "14b50e641d3a",
-      "title": "Ghost of Yōtei adds three of Atsu's targets to Pop!: The Kitsune #1375, The Oni #1376 and The Snake #1377, $14.99 each",
-      "url": "https://pop-figures.com/news/ghost-of-y-tei-brings-three-of-atsu-s-targets-to-pop-1045",
-      "source": "Pop-Figures",
-      "publishedAt": "2026-12-09T17:03:00.000Z",
-      "image": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/08aa5fc620cdfa5b.jpg"
-    },
-    {
-      "id": "16a4f83deb25",
-      "title": "Andy Cohen gets his first-ever Funko Pop!, Watch What Happens Live #1970, in Target's exclusive Bravo collection presale",
-      "url": "https://www.nbcuniversal.com/article/target-becomes-ultimate-destination-bravoholics-largest-ever-bravo-collection-offered-retail",
-      "source": "NBCUniversal",
-      "publishedAt": "2026-12-09T17:00:00.000Z",
-      "image": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/7eff0333da5947af.jpg"
-    },
-    {
-      "id": "1ead7016e04e",
-      "title": "Sega's Sonic 35th anniversary merch includes a Pop! Shadow as Batman #591, at the Sega Shop Dec. 15",
-      "url": "https://noisypixel.net/sonic-the-hedgehog-35th-anniversary-merchandise-shadow-batman-funko-pop/",
-      "source": "Noisy Pixel",
-      "publishedAt": "2026-12-09T17:00:00.000Z",
+      "id": "204b6a5a29bf",
+      "title": "Ken Carson's official store launches a $300 Funko Pop! Ken Carson 3-Pack, limited to one per customer",
+      "url": "https://shop.kencarson.xyz/products/pop-ken-carson-3pk",
+      "source": "Ken Carson Official Store",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
       "image": null,
       "kind": "drop",
       "detail": null,
       "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/6dc10c13cbe690a2.jpg"
+      "cover": null
     },
     {
-      "id": "607bcb9e67dd",
-      "title": "Funko honors F1's youngest world champion with a web-exclusive Pop! Kimi Antonelli in his Monza GP helmet, $14.99 pre-order",
-      "url": "https://f1ingenerale.com/en/formula-1-news/antonelli-funko-pop/",
-      "source": "F1inGenerale",
-      "publishedAt": "2026-12-09T07:00:00.000Z",
+      "id": "428936a9883c",
+      "title": "Upper Deck's Collect Forever launches in-stock Avengers: Doomsday Funko Pop! figures alongside Marvel comic variant covers",
+      "url": "https://www.upperdeckepack.com/News/46992/New_Avengers__Doomsday_Variant_Covers___Funko_Pop__Figures_are_Available_on_Collect_Forever__",
+      "source": "Upper Deck e-Pack",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
       "image": null,
-      "kind": "exclusive",
+      "kind": "drop",
       "detail": null,
       "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/0ad4928e1410b048.jpg"
-    }
-  ],
-  "drops": [
+      "cover": null
+    },
+    {
+      "id": "23b39f812735",
+      "title": "Funko reveals Dune: Part Three Wave 2 Pops at $14.99: Paul Atreides (with Eye Scarring) and Hayt",
+      "url": "https://x.com/FunkoEurope/status/2133864892998234464",
+      "source": "Funko Europe (X)",
+      "publishedAt": "2026-12-18T10:00:10.000Z",
+      "image": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "a6cc847283e1",
       "title": "Target lists an exclusive flocked Bullseye as Yoda Star Wars Pop! bobblehead #890, due February 2027",
@@ -314,6 +362,18 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/1e0ed387ef905f7c.jpg"
+    },
+    {
+      "id": "7609ff432628",
+      "title": "Funko lists retail-exclusive Masters of the Universe Keldor Pop! #1984 at $14.99",
+      "url": "https://pop-figures.com/figure/1984-masters-of-the-universe-keldor-19489",
+      "source": "POP! Figures",
+      "publishedAt": "2026-12-17T20:20:17.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
     },
     {
       "id": "d48c5489f095",
@@ -338,6 +398,18 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/525c1d27e3343881.jpg"
+    },
+    {
+      "id": "ce3f1e1656ad",
+      "title": "Funko lists retail-exclusive One Piece Pop! Rides Deluxe Mihawk on Hitsugibune #156 at $29.99",
+      "url": "https://pop-figures.com/figure/156-one-piece-mihawk-on-hitsugibune-19403",
+      "source": "POP! Figures",
+      "publishedAt": "2026-12-17T18:06:46.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
     },
     {
       "id": "6f3c9a18d789",
@@ -446,54 +518,6 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/712d0ce24001abc8.jpg"
-    },
-    {
-      "id": "0590cfd13f24",
-      "title": "Hitman's Agent 47 gets a Funko.com-exclusive Collector Drop Pop! in his black suit, $79.99 pre-sale with a Pop! Protector, shipping January 2027",
-      "url": "https://www.gamespress.com/IO-Interactive-Announces-The-Standoff-Elusive-Target-Starring-Award-Wi",
-      "source": "Games Press (IO Interactive)",
-      "publishedAt": "2026-12-11T08:00:00.000Z",
-      "image": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/f5b58466073a07e8.jpg"
-    },
-    {
-      "id": "16a4f83deb25",
-      "title": "Andy Cohen gets his first-ever Funko Pop!, Watch What Happens Live #1970, in Target's exclusive Bravo collection presale",
-      "url": "https://www.nbcuniversal.com/article/target-becomes-ultimate-destination-bravoholics-largest-ever-bravo-collection-offered-retail",
-      "source": "NBCUniversal",
-      "publishedAt": "2026-12-09T17:00:00.000Z",
-      "image": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/7eff0333da5947af.jpg"
-    },
-    {
-      "id": "1ead7016e04e",
-      "title": "Sega's Sonic 35th anniversary merch includes a Pop! Shadow as Batman #591, at the Sega Shop Dec. 15",
-      "url": "https://noisypixel.net/sonic-the-hedgehog-35th-anniversary-merchandise-shadow-batman-funko-pop/",
-      "source": "Noisy Pixel",
-      "publishedAt": "2026-12-09T17:00:00.000Z",
-      "image": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/6dc10c13cbe690a2.jpg"
-    },
-    {
-      "id": "607bcb9e67dd",
-      "title": "Funko honors F1's youngest world champion with a web-exclusive Pop! Kimi Antonelli in his Monza GP helmet, $14.99 pre-order",
-      "url": "https://f1ingenerale.com/en/formula-1-news/antonelli-funko-pop/",
-      "source": "F1inGenerale",
-      "publishedAt": "2026-12-09T07:00:00.000Z",
-      "image": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/0ad4928e1410b048.jpg"
     }
   ],
   "moves": [
