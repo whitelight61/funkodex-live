@@ -1,6 +1,42 @@
 {
-  "fetchedAt": "2026-12-20T13:19:46.640Z",
+  "fetchedAt": "2026-12-20T13:36:48.689Z",
   "news": [
+    {
+      "id": "a6b5331dd07e",
+      "title": "Funko Europe launches Pop! Racing Ayrton Senna with Brazilian Flag #22, also $14.99 on Funko.com",
+      "url": "https://x.com/FunkoEurope/status/2134587119486025974",
+      "source": "Funko Europe (X)",
+      "publishedAt": "2026-12-20T09:50:02.000Z",
+      "image": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "30e9cc1c8d8e",
+      "title": "Funko opens pre-orders on Avengers: Doomsday Pop! Die-Cast Doctor Doom #13 web exclusive at $49.99",
+      "url": "https://x.com/FunkoEurope/status/2134320369787978103",
+      "source": "Funko Europe (X)",
+      "publishedAt": "2026-12-19T16:10:04.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "3d4c05dc3c59",
+      "title": "BoxLunch opens $16.90 pre-orders on an exclusive unmasked Okarun (Transformed) Pop! #2632 from Dan Da Dan",
+      "url": "https://pop-figures.com/figure/2632-dan-da-dan-okarun-transformed-21441",
+      "source": "POP! Figures",
+      "publishedAt": "2026-12-19T12:00:00.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "5d1c900b2c42",
       "title": "BoxLunch drops an exclusive glow-in-the-dark Pop! Premium SSGSS Vegito #2614 from Dragon Ball Super at $19.90",
@@ -264,45 +300,45 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/b3b22a11e89cd75e.jpg"
-    },
-    {
-      "id": "e7a827445ee6",
-      "title": "Funko Special Edition wave opens for pre-order, led by Dragon Ball Z Super Vegeta #2646 with a 1-in-6 glow chase, shipping February 2027",
-      "url": "https://www.funkopop.cl/post/funko-pop-special-edition-super-vegeta-2646-edward-scissorhands-chile-2026",
-      "source": "Funko Pop Chile",
-      "publishedAt": "2026-12-11T17:00:00.000Z",
-      "image": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/690d83e2c233cde4.jpg"
-    },
-    {
-      "id": "93512b5e6e96",
-      "title": "Funko stock jumps about 10% on Dec. 11, rebounding from a monthly slide with no company news behind the move",
-      "url": "https://tickeron.com/blogs/why-is-funko-inc-fnko-stock-up-10-87-today-61029/",
-      "source": "Tickeron",
-      "publishedAt": "2026-12-11T17:00:00.000Z",
-      "image": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/a8010921f6f69881.jpg"
-    },
-    {
-      "id": "e5d77dd99682",
-      "title": "Funko teases new Astro Bot collectibles: Astro and Mini Mimi, Astro Bot (Lying Down), Vengeful Spirit and Super Earth Ambassador Pops listed as coming soon at $14.99",
-      "url": "https://x.com/OriginalFunko/status/2131449038859825584",
-      "source": "@OriginalFunko",
-      "publishedAt": "2026-12-11T17:00:00.000Z",
-      "image": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/712d0ce24001abc8.jpg"
     }
   ],
   "drops": [
+    {
+      "id": "a6b5331dd07e",
+      "title": "Funko Europe launches Pop! Racing Ayrton Senna with Brazilian Flag #22, also $14.99 on Funko.com",
+      "url": "https://x.com/FunkoEurope/status/2134587119486025974",
+      "source": "Funko Europe (X)",
+      "publishedAt": "2026-12-20T09:50:02.000Z",
+      "image": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "30e9cc1c8d8e",
+      "title": "Funko opens pre-orders on Avengers: Doomsday Pop! Die-Cast Doctor Doom #13 web exclusive at $49.99",
+      "url": "https://x.com/FunkoEurope/status/2134320369787978103",
+      "source": "Funko Europe (X)",
+      "publishedAt": "2026-12-19T16:10:04.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "3d4c05dc3c59",
+      "title": "BoxLunch opens $16.90 pre-orders on an exclusive unmasked Okarun (Transformed) Pop! #2632 from Dan Da Dan",
+      "url": "https://pop-figures.com/figure/2632-dan-da-dan-okarun-transformed-21441",
+      "source": "POP! Figures",
+      "publishedAt": "2026-12-19T12:00:00.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "5d1c900b2c42",
       "title": "BoxLunch drops an exclusive glow-in-the-dark Pop! Premium SSGSS Vegito #2614 from Dragon Ball Super at $19.90",
@@ -494,30 +530,6 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/1203b7c686f7c2f1.jpg"
-    },
-    {
-      "id": "e7a827445ee6",
-      "title": "Funko Special Edition wave opens for pre-order, led by Dragon Ball Z Super Vegeta #2646 with a 1-in-6 glow chase, shipping February 2027",
-      "url": "https://www.funkopop.cl/post/funko-pop-special-edition-super-vegeta-2646-edward-scissorhands-chile-2026",
-      "source": "Funko Pop Chile",
-      "publishedAt": "2026-12-11T17:00:00.000Z",
-      "image": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/690d83e2c233cde4.jpg"
-    },
-    {
-      "id": "e5d77dd99682",
-      "title": "Funko teases new Astro Bot collectibles: Astro and Mini Mimi, Astro Bot (Lying Down), Vengeful Spirit and Super Earth Ambassador Pops listed as coming soon at $14.99",
-      "url": "https://x.com/OriginalFunko/status/2131449038859825584",
-      "source": "@OriginalFunko",
-      "publishedAt": "2026-12-11T17:00:00.000Z",
-      "image": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/712d0ce24001abc8.jpg"
     }
   ],
   "moves": [
