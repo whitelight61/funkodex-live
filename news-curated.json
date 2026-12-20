@@ -1,6 +1,61 @@
 {
-  "updatedAt": "2026-12-19T13:38:11.996Z",
+  "updatedAt": "2026-12-20T13:35:55.667Z",
   "items": [
+    {
+      "id": "a6b5331dd07e",
+      "title": "Funko Europe launches Pop! Racing Ayrton Senna with Brazilian Flag #22, also $14.99 on Funko.com",
+      "url": "https://x.com/FunkoEurope/status/2134587119486025974",
+      "source": "Funko Europe (X)",
+      "publishedAt": "2026-12-20T09:50:02.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "summary": "Funko Europe announced on Dec. 20 that the 4-inch Pop! Racing Ayrton Senna with Brazilian Flag (#22) vinyl figure is available now; Funko.com lists it at $14.99 with low stock.",
+      "verified_by": [
+        "https://funko.com/pop-ayrton-senna-with-brazilian-flag/96191.html",
+        "https://pops.today/racing/22-ayrton-senna-with-brazilian-flag"
+      ],
+      "origin": "x"
+    },
+    {
+      "id": "30e9cc1c8d8e",
+      "title": "Funko opens pre-orders on Avengers: Doomsday Pop! Die-Cast Doctor Doom #13 web exclusive at $49.99",
+      "url": "https://x.com/FunkoEurope/status/2134320369787978103",
+      "source": "Funko Europe (X)",
+      "publishedAt": "2026-12-19T16:10:04.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "summary": "Timed with Avengers: Doomsday in theaters, Funko Europe highlighted pre-orders for the metal Pop! Die-Cast Doctor Doom (#13) in an etched acrylic case; Funko.com lists the web exclusive at $49.99 with an estimated Dec. 31 ship date.",
+      "verified_by": [
+        "https://funko.com/pop-die-cast-doctor-doom-doomsday/94044.html",
+        "https://limitedbuzz.com/en/posts/funko-pop-die-cast-doctor-doom-metal-figure-avengers-doomsday"
+      ],
+      "origin": "x"
+    },
+    {
+      "id": "3d4c05dc3c59",
+      "title": "BoxLunch opens $16.90 pre-orders on an exclusive unmasked Okarun (Transformed) Pop! #2632 from Dan Da Dan",
+      "url": "https://pop-figures.com/figure/2632-dan-da-dan-okarun-transformed-21441",
+      "source": "POP! Figures",
+      "publishedAt": "2026-12-19T12:00:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "summary": "BoxLunch opened $16.90 pre-orders for its exclusive approx. 5.4-inch Pop! Animation Okarun (Transformed) without his mask (#2632) from Dan Da Dan, also listed on Funko.com as a BoxLunch retail exclusive.",
+      "verified_by": [
+        "https://funko.com/pop-okarun-transformed/96627.html",
+        "https://www.boxlunch.com/product/funko-pop-animation-dandadan-okarun-transformed-vinyl-figure---boxlunch-exclusive/36660633.html",
+        "https://www.palais-des-goodies.fr/blog/produits-derives/funko-pop-dune-troisieme-partie-paul-hayt-okarun.html"
+      ],
+      "origin": "web"
+    },
     {
       "id": "5d1c900b2c42",
       "title": "BoxLunch drops an exclusive glow-in-the-dark Pop! Premium SSGSS Vegito #2614 from Dragon Ball Super at $19.90",
@@ -1288,79 +1343,6 @@
       "verified_by": [
         "https://funko.com/pop-hatsune-miku-diner-version/96517.html",
         "https://pop-figures.com/news/hatsune-miku-six-years-without-a-pop-then-back-on-skates-1028"
-      ],
-      "origin": "web"
-    },
-    {
-      "id": "ed988067e955",
-      "title": "Funko unveils Avengers: Doomsday Thor and Dune: Part Three Pops, including a Paul Atreides with Sandworm Pop! Moment",
-      "url": "https://licensing.biz/funko-celebrates-2026s-biggest-film-releases/",
-      "source": "Licensing.biz",
-      "publishedAt": "2026-11-20T06:00:00.000Z",
-      "image": null,
-      "cover": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "summary": "Funko's new film lineup adds a Thor Pop! and a Bitty Pop! Avengers: Doomsday 4-pack, a Loungefly Doctor Doom light-up mini backpack, and Dune: Part Three Pops of Paul Atreides with Sandworm (Pop! Moment #2155), a bloodied Alia Atreides and Chani.",
-      "verified_by": [
-        "https://funko.com/pop-moment-paul-atreides-with-sandworm/94165.html",
-        "https://toyworldmag.co.uk/funko-celebrates-2026s-biggest-film-releases/"
-      ],
-      "origin": "web"
-    },
-    {
-      "id": "bb9ce6bb539f",
-      "title": "Amazon-exclusive Avengers: Doomsday Mystique Pop!, limited to 5,000, drops Nov. 25 at noon ET for $19.99",
-      "url": "https://evoretro.ca/blogs/news/funko-pop-mystique-avengers-doomsday-exclusive-guide",
-      "source": "EVORETRO",
-      "publishedAt": "2026-11-19T17:00:00.000Z",
-      "image": null,
-      "cover": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "summary": "Mystique from Avengers: Doomsday, blue textured skin, red hair, yellow eyes, white outfit and skull headpiece; Amazon exclusive limited edition of 5,000, $19.99, Nov. 25 at noon ET.",
-      "verified_by": [
-        "https://comicbook.com/crate/funko-pop-november-2026-releases/",
-        "https://fictionhorizon.com/limited-edition-professor-x-and-mystique-funko-pops-for-avengers-doomsday-revealed/"
-      ],
-      "origin": "web"
-    },
-    {
-      "id": "7addcc67fd91",
-      "title": "Funko reveals Harry Potter Bitty Loungefly house 3-packs with a 1-in-48 Chocolate Frog chase",
-      "url": "https://mugglenet.com/2026/11/harry-potter-bitty-loungefly-funko-exclusive/",
-      "source": "MuggleNet",
-      "publishedAt": "2026-11-19T17:00:00.000Z",
-      "image": null,
-      "cover": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "summary": "Four Hogwarts house Bitty Loungefly three-packs (Gryffindor, Hufflepuff, Ravenclaw, Slytherin) with mini backpacks in stackable acrylic cases; each pack has a 1-in-48 chance of a rare Chocolate Frog backpack chase with a canvas dust bag.",
-      "verified_by": [
-        "https://funko.com/bitty-loungefly-gryffindor-3-pack/94656.html",
-        "https://funko.com/bitty-loungefly-slytherin-3-pack/94659.html"
-      ],
-      "origin": "web"
-    },
-    {
-      "id": "ba280d0a9e12",
-      "title": "Step Brothers and Talladega Nights Pops open for pre-order: Brennan, Dale, Ricky Bobby & Cal, and Jean Girard",
-      "url": "https://toynewsi.com/274-67459",
-      "source": "ToyNewsI",
-      "publishedAt": "2026-11-19T17:00:00.000Z",
-      "image": null,
-      "cover": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "summary": "New Pop! Movies waves: Step Brothers Brennan Huff #2193, Dale Doback #2194 and a 2-pack, plus Talladega Nights Ricky Bobby & Cal Naughton Jr. 2-pack and Jean Girard #2202 ($14.99), with pre-orders opening Nov. 19.",
-      "verified_by": [
-        "https://funko.com/pop-brennan-huff/96934.html",
-        "https://funko.com/pop-jean-girard/96779.html",
-        "https://www.entertainmentearth.com/product/talladega-nights-jean-funko-pop-vinyl-figure-specialty/fu96779"
       ],
       "origin": "web"
     }
