@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-20T13:35:55.667Z",
+  "updatedAt": "2026-12-21T13:36:51.857Z",
   "items": [
+    {
+      "id": "65b747e9bfac",
+      "title": "Funko's exclusive Pop! Mystery Flora blind boxes ($14.99, with a $10,000 1-of-1 Global Chase buyback) and Pop! Flora 4-Pack ($59.99) hit Funko.com",
+      "url": "https://x.com/funkofinderz/status/2134937725157707785",
+      "source": "@funkofinderz (X)",
+      "publishedAt": "2026-12-21T09:03:13.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "summary": "Funko's exclusive Pop! Mystery Flora blind boxes ($14.99) feature six Pop! Plants figures (Bamboo, Monstera, Snake Plant, Tiger Lily, Ivy, Tulip), a 1-in-72 Mystery Chase, and a 1-of-1 Worldwide Chase with a $10,000 buyback, alongside the $59.99 Pop! Flora 4-Pack.",
+      "verified_by": [
+        "https://funko.com/pop-mystery-flora/96241.html",
+        "https://funko.com/pop-flora-4-pack/95644.html"
+      ],
+      "origin": "x"
+    },
+    {
+      "id": "3e752ba5cad7",
+      "title": "First in-hand look surfaces for Funko's $14.99 Pop! Ghost Face (Day of the Dead Mask) #2183, now up for pre-order",
+      "url": "https://x.com/DisTrackers/status/2134795250992574905",
+      "source": "@DisTrackers (X)",
+      "publishedAt": "2026-12-20T23:37:05.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "summary": "Funko lists the 3.8-inch Scream Pop! Ghost Face (Day of the Dead Mask) #2183 at $14.99 on Funko.com as Coming Soon, with pre-orders open at Entertainment Earth.",
+      "verified_by": [
+        "https://funko.com/pop-ghost-face-day-of-the-dead-mask/93448.html",
+        "https://www.entertainmentearth.com/product/ghost-face-day-of-the-dead-mask-funko-pop-vinyl-figure/fu93448"
+      ],
+      "origin": "x"
+    },
     {
       "id": "a6b5331dd07e",
       "title": "Funko Europe launches Pop! Racing Ayrton Senna with Brazilian Flag #22, also $14.99 on Funko.com",
@@ -18,6 +54,24 @@
         "https://pops.today/racing/22-ayrton-senna-with-brazilian-flag"
       ],
       "origin": "x"
+    },
+    {
+      "id": "d295f6e05511",
+      "title": "Funko reveals six-figure The Hobbit Pop! wave featuring Bilbo Baggins, Bolg, Radagast, Galadriel, Dwalin & Bombur, and Dáin Ironfoot",
+      "url": "https://pop-figures.com/news/the-hobbit-pops-return-as-gollum-comes-out-of-hiding-1061",
+      "source": "POP! Figures",
+      "publishedAt": "2026-12-20T09:06:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "summary": "Six new The Hobbit Funko Pop! releases are listed on Funko.com for February 2027, including Pop! Premium Bilbo Baggins (Great Hall) #2232, Pop! Ride Dáin Ironfoot on Dáin's Boar #319, Pop! Mini Moment Dwalin & Bombur #2200, Pop! Radagast the Brown #2198, Pop! Bolg #2197, and glow-in-the-dark Pop! Galadriel Revealed in Wrath #2199.",
+      "verified_by": [
+        "https://funko.com/ie/fandoms/movies-tv/lord-of-the-rings/",
+        "https://funko.com/pop-bilbo-baggins-with-chest/93132.html"
+      ],
+      "origin": "web"
     },
     {
       "id": "30e9cc1c8d8e",
@@ -53,6 +107,24 @@
         "https://funko.com/pop-okarun-transformed/96627.html",
         "https://www.boxlunch.com/product/funko-pop-animation-dandadan-okarun-transformed-vinyl-figure---boxlunch-exclusive/36660633.html",
         "https://www.palais-des-goodies.fr/blog/produits-derives/funko-pop-dune-troisieme-partie-paul-hayt-okarun.html"
+      ],
+      "origin": "web"
+    },
+    {
+      "id": "485f630a59ce",
+      "title": "Funko lists Middle-earth web exclusives Pop! Lurtz (Defeated) #2162 ($14.99) and Pop! Super Gold Smaug (Metallic) #2189",
+      "url": "https://pop-figures.com/news/lurtz-and-smaug-bring-two-middle-earth-finales-to-funko-1059",
+      "source": "POP! Figures",
+      "publishedAt": "2026-12-19T10:40:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "summary": "Two Middle-earth Funko web exclusives are listed on Funko.com: Pop! Lurtz (Defeated) #2162 at $14.99 and 6.8-inch Pop! Super Gold Smaug (Metallic) #2189, both slated for February 2027.",
+      "verified_by": [
+        "https://funko.com/fandoms/movies-tv/fantasy/the-lord-of-the-rings/",
+        "https://funko.com/ie/fandoms/movies-tv/lord-of-the-rings/"
       ],
       "origin": "web"
     },
@@ -925,8 +997,7 @@
       "source": "TheGamer",
       "publishedAt": "2026-12-02T11:00:00.000Z",
       "image": null,
-      "cover": null,
-      "kind": "news",
+      "cover": null,      "kind": "news",
       "detail": null,
       "popId": null,
       "summary": "Funko's first Elden Ring Pop! wave has five figures: bosses Malenia and Radahn, plus Ranni, Blaidd and Alexander the Warrior Jar. Sales opened December 2 at Amazon and Entertainment Earth.",
@@ -1307,42 +1378,6 @@
       "summary": "Funko's limited edition drop calendar lists four Nov. 23 drops: Pop! Cyber Corrupted Sonic with Pop! Protector ($39.99, 1,200 pieces), Pop! Kevin Owens with Pop! Protector ($29.99, 3,500), Pop! Howard the Duck (Power Cosmic) (Metallic) with Pop! Protector ($24.99, 5,000) and Pop! Black Widow (Black Suit) ($19.99, 7,500).",
       "verified_by": [
         "https://funko.com/limited-edition-drops/"
-      ],
-      "origin": "web"
-    },
-    {
-      "id": "941d21ca0a45",
-      "title": "Funko opens a limited-time web-exclusive Pop! TheBurntPeanut, on pre-order through Dec. 14",
-      "url": "https://www.actionfigureinsider.com/funko-x-theburntpeanut-pop-available-now-for-pre-order/",
-      "source": "Action Figure Insider",
-      "publishedAt": "2026-11-20T17:00:00.000Z",
-      "image": null,
-      "cover": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "summary": "Pop! Icons TheBurntPeanut is a peanut-shaped figure of the live-streaming content creator, about 3.9 inches tall, a $14.99 Funko.com web exclusive available for pre-order from November 18 through December 14, 2026.",
-      "verified_by": [
-        "https://funko.com/pop-theburntpeanut/100652.html",
-        "https://www.actionfigureinsider.com/funko-x-theburntpeanut-pop-available-now-for-pre-order/"
-      ],
-      "origin": "web"
-    },
-    {
-      "id": "7366ac37dc7e",
-      "title": "Hatsune Miku gets her first new Funko Pop! since 2021: a roller-skating Diner Version with a 1-in-6 diamond chase",
-      "url": "https://pop-figures.com/news/hatsune-miku-six-years-without-a-pop-then-back-on-skates-1028",
-      "source": "Pop-Figures",
-      "publishedAt": "2026-11-20T17:00:00.000Z",
-      "image": null,
-      "cover": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "summary": "Pop! Hatsune Miku (Diner Version) #2636 shows the virtual singer as a retro diner waitress on roller skates with turquoise pigtails. Funko lists it as coming soon at $14.99 with a 1 in 6 chance of a sparkly diamond chase.",
-      "verified_by": [
-        "https://funko.com/pop-hatsune-miku-diner-version/96517.html",
-        "https://pop-figures.com/news/hatsune-miku-six-years-without-a-pop-then-back-on-skates-1028"
       ],
       "origin": "web"
     }
