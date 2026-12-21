@@ -1,6 +1,30 @@
 {
-  "fetchedAt": "2026-12-21T13:19:42.938Z",
+  "fetchedAt": "2026-12-21T13:38:21.104Z",
   "news": [
+    {
+      "id": "65b747e9bfac",
+      "title": "Funko's exclusive Pop! Mystery Flora blind boxes ($14.99, with a $10,000 1-of-1 Global Chase buyback) and Pop! Flora 4-Pack ($59.99) hit Funko.com",
+      "url": "https://x.com/funkofinderz/status/2134937725157707785",
+      "source": "@funkofinderz (X)",
+      "publishedAt": "2026-12-21T09:03:13.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "3e752ba5cad7",
+      "title": "First in-hand look surfaces for Funko's $14.99 Pop! Ghost Face (Day of the Dead Mask) #2183, now up for pre-order",
+      "url": "https://x.com/DisTrackers/status/2134795250992574905",
+      "source": "@DisTrackers (X)",
+      "publishedAt": "2026-12-20T23:37:05.000Z",
+      "image": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "a6b5331dd07e",
       "title": "Funko Europe launches Pop! Racing Ayrton Senna with Brazilian Flag #22, also $14.99 on Funko.com",
@@ -12,6 +36,18 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/f8bccd19b7300ea8.jpg"
+    },
+    {
+      "id": "d295f6e05511",
+      "title": "Funko reveals six-figure The Hobbit Pop! wave featuring Bilbo Baggins, Bolg, Radagast, Galadriel, Dwalin & Bombur, and Dáin Ironfoot",
+      "url": "https://pop-figures.com/news/the-hobbit-pops-return-as-gollum-comes-out-of-hiding-1061",
+      "source": "POP! Figures",
+      "publishedAt": "2026-12-20T09:06:00.000Z",
+      "image": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "cover": null
     },
     {
       "id": "30e9cc1c8d8e",
@@ -36,6 +72,18 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/bf166af7e3d81d11.jpg"
+    },
+    {
+      "id": "485f630a59ce",
+      "title": "Funko lists Middle-earth web exclusives Pop! Lurtz (Defeated) #2162 ($14.99) and Pop! Super Gold Smaug (Metallic) #2189",
+      "url": "https://pop-figures.com/news/lurtz-and-smaug-bring-two-middle-earth-finales-to-funko-1059",
+      "source": "POP! Figures",
+      "publishedAt": "2026-12-19T10:40:00.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
     },
     {
       "id": "5d1c900b2c42",
@@ -252,57 +300,33 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/8919afe012c87e44.jpg"
-    },
+    }
+  ],
+  "drops": [
     {
-      "id": "d5d68119f42e",
-      "title": "Northland starts covering Funko at Outperform with a $12 price target, saying the company has returned to growth with record margins",
-      "url": "https://www.investing.com/news/analyst-ratings/northland-initiates-funko-stock-with-outperform-sets-12-target-93CH-5085047",
-      "source": "Investing.com",
-      "publishedAt": "2026-12-14T12:00:00.000Z",
+      "id": "65b747e9bfac",
+      "title": "Funko's exclusive Pop! Mystery Flora blind boxes ($14.99, with a $10,000 1-of-1 Global Chase buyback) and Pop! Flora 4-Pack ($59.99) hit Funko.com",
+      "url": "https://x.com/funkofinderz/status/2134937725157707785",
+      "source": "@funkofinderz (X)",
+      "publishedAt": "2026-12-21T09:03:13.000Z",
       "image": null,
-      "kind": "news",
+      "kind": "exclusive",
       "detail": null,
       "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/301d59429a458a90.jpg"
+      "cover": null
     },
     {
-      "id": "f5a5938e5b53",
-      "title": "Twelve new Disney Pops hit Amazon pre-order: Stitch as Hades, Scar and Mad Hatter, Angel as Alice and Ursula, plus Mickey F1 Rides, most due Jan. 31, 2027",
-      "url": "https://allears.net/2026/12/12/12-new-disney-funko-pops-quietly-released-on-amazon/",
-      "source": "AllEars.Net",
-      "publishedAt": "2026-12-12T17:00:00.000Z",
+      "id": "3e752ba5cad7",
+      "title": "First in-hand look surfaces for Funko's $14.99 Pop! Ghost Face (Day of the Dead Mask) #2183, now up for pre-order",
+      "url": "https://x.com/DisTrackers/status/2134795250992574905",
+      "source": "@DisTrackers (X)",
+      "publishedAt": "2026-12-20T23:37:05.000Z",
       "image": null,
       "kind": "drop",
       "detail": null,
       "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/1203b7c686f7c2f1.jpg"
+      "cover": null
     },
-    {
-      "id": "b9702d54ca44",
-      "title": "Fund 1 Investments reports a 9.1% stake in Funko's Class A stock, 5.14M shares bought for about $16.6M, plus swaps tied to 17.1% more",
-      "url": "https://kalkinemedia.com/us/news/announcements/fund-1-investments-reports-91-direct-stake-in-funko-alongside-swap-and-option-holdings",
-      "source": "Kalkine Media",
-      "publishedAt": "2026-12-11T17:00:00.000Z",
-      "image": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/9b324c2c41e42191.jpg"
-    },
-    {
-      "id": "0896f2defbf4",
-      "title": "Funko lists a Dark Knight Trilogy wave: Joker (Bank Heist) #666 at $14.99 with a 1-in-6 masked chase, plus Deluxe Joker (Jail Cell) and Batman (On Rubble)",
-      "url": "https://pop-figures.com/news/the-dark-knight-funko-pops-revisit-gotham-s-crime-story-1049",
-      "source": "POP! Figures",
-      "publishedAt": "2026-12-11T17:00:00.000Z",
-      "image": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/b3b22a11e89cd75e.jpg"
-    }
-  ],
-  "drops": [
     {
       "id": "a6b5331dd07e",
       "title": "Funko Europe launches Pop! Racing Ayrton Senna with Brazilian Flag #22, also $14.99 on Funko.com",
@@ -314,6 +338,18 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/f8bccd19b7300ea8.jpg"
+    },
+    {
+      "id": "d295f6e05511",
+      "title": "Funko reveals six-figure The Hobbit Pop! wave featuring Bilbo Baggins, Bolg, Radagast, Galadriel, Dwalin & Bombur, and Dáin Ironfoot",
+      "url": "https://pop-figures.com/news/the-hobbit-pops-return-as-gollum-comes-out-of-hiding-1061",
+      "source": "POP! Figures",
+      "publishedAt": "2026-12-20T09:06:00.000Z",
+      "image": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "cover": null
     },
     {
       "id": "30e9cc1c8d8e",
@@ -338,6 +374,18 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/bf166af7e3d81d11.jpg"
+    },
+    {
+      "id": "485f630a59ce",
+      "title": "Funko lists Middle-earth web exclusives Pop! Lurtz (Defeated) #2162 ($14.99) and Pop! Super Gold Smaug (Metallic) #2189",
+      "url": "https://pop-figures.com/news/lurtz-and-smaug-bring-two-middle-earth-finales-to-funko-1059",
+      "source": "POP! Figures",
+      "publishedAt": "2026-12-19T10:40:00.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
     },
     {
       "id": "5d1c900b2c42",
@@ -518,18 +566,6 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/8919afe012c87e44.jpg"
-    },
-    {
-      "id": "f5a5938e5b53",
-      "title": "Twelve new Disney Pops hit Amazon pre-order: Stitch as Hades, Scar and Mad Hatter, Angel as Alice and Ursula, plus Mickey F1 Rides, most due Jan. 31, 2027",
-      "url": "https://allears.net/2026/12/12/12-new-disney-funko-pops-quietly-released-on-amazon/",
-      "source": "AllEars.Net",
-      "publishedAt": "2026-12-12T17:00:00.000Z",
-      "image": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/1203b7c686f7c2f1.jpg"
     }
   ],
   "moves": [
