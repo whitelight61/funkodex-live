@@ -1,6 +1,30 @@
 {
-  "fetchedAt": "2026-12-22T13:17:06.641Z",
+  "fetchedAt": "2026-12-22T13:39:19.264Z",
   "news": [
+    {
+      "id": "c74d7496fadf",
+      "title": "Funko's Pop! Flora Plants lineup hits Funko.com, led by web-exclusive 6-inch Pop! Super Aloe Vera ($24.99) alongside $14.99 Aloe Vera, Jade Plant, Spider Plant, and Flocked African Violet",
+      "url": "https://x.com/DisTrackers/status/2135057767446843523",
+      "source": "@DisTrackers (X)",
+      "publishedAt": "2026-12-21T17:00:13.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "6da4fdf56432",
+      "title": "Funko expands its Dungeons & Dragons lineup with Pop! Red Dragon Wyrmling #1370 and Pop! Premium Black Dragon Wyrmling #1371",
+      "url": "https://pop-figures.com/news/dungeons-dragons-gives-its-smallest-dragons-a-big-role-1062",
+      "source": "POP! Figures",
+      "publishedAt": "2026-12-21T11:15:00.000Z",
+      "image": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "65b747e9bfac",
       "title": "Funko's exclusive Pop! Mystery Flora blind boxes ($14.99, with a $10,000 1-of-1 Global Chase buyback) and Pop! Flora 4-Pack ($59.99) hit Funko.com",
@@ -276,33 +300,33 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/3a5a98a11ea0cc71.jpg"
-    },
+    }
+  ],
+  "drops": [
     {
-      "id": "feae10511530",
-      "title": "Funko's six-Pop Avengers: Doomsday bundle (Doctor Doom, Thor, Yelena, Mister Fantastic, Magneto, Cyclops) still unlocks a free silver deco Doctor Doom",
-      "url": "https://asseenatcomiccon.co.uk/avengers-doomsday-funko-pop-range-doctor-doom-thor-x-men/",
-      "source": "As Seen At Comic Con",
-      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "id": "c74d7496fadf",
+      "title": "Funko's Pop! Flora Plants lineup hits Funko.com, led by web-exclusive 6-inch Pop! Super Aloe Vera ($24.99) alongside $14.99 Aloe Vera, Jade Plant, Spider Plant, and Flocked African Violet",
+      "url": "https://x.com/DisTrackers/status/2135057767446843523",
+      "source": "@DisTrackers (X)",
+      "publishedAt": "2026-12-21T17:00:13.000Z",
       "image": null,
       "kind": "exclusive",
       "detail": null,
       "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/aa65a93bca12f9a2.jpg"
+      "cover": null
     },
     {
-      "id": "a4130a80bf3d",
-      "title": "Loungefly opens pre-orders on a Disney Princess Sequin Series: 12 cosplay mini backpacks with matching flap wallets, shipping April 2027",
-      "url": "https://allears.net/2026/12/14/24-new-sequin-disney-princess-loungeflys-are-available-for-pre-order/",
-      "source": "AllEars.Net",
-      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "id": "6da4fdf56432",
+      "title": "Funko expands its Dungeons & Dragons lineup with Pop! Red Dragon Wyrmling #1370 and Pop! Premium Black Dragon Wyrmling #1371",
+      "url": "https://pop-figures.com/news/dungeons-dragons-gives-its-smallest-dragons-a-big-role-1062",
+      "source": "POP! Figures",
+      "publishedAt": "2026-12-21T11:15:00.000Z",
       "image": null,
       "kind": "drop",
       "detail": null,
       "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/8919afe012c87e44.jpg"
-    }
-  ],
-  "drops": [
+      "cover": null
+    },
     {
       "id": "65b747e9bfac",
       "title": "Funko's exclusive Pop! Mystery Flora blind boxes ($14.99, with a $10,000 1-of-1 Global Chase buyback) and Pop! Flora 4-Pack ($59.99) hit Funko.com",
@@ -542,30 +566,6 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/da18c72b09a8db08.jpg"
-    },
-    {
-      "id": "feae10511530",
-      "title": "Funko's six-Pop Avengers: Doomsday bundle (Doctor Doom, Thor, Yelena, Mister Fantastic, Magneto, Cyclops) still unlocks a free silver deco Doctor Doom",
-      "url": "https://asseenatcomiccon.co.uk/avengers-doomsday-funko-pop-range-doctor-doom-thor-x-men/",
-      "source": "As Seen At Comic Con",
-      "publishedAt": "2026-12-14T17:00:00.000Z",
-      "image": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/aa65a93bca12f9a2.jpg"
-    },
-    {
-      "id": "a4130a80bf3d",
-      "title": "Loungefly opens pre-orders on a Disney Princess Sequin Series: 12 cosplay mini backpacks with matching flap wallets, shipping April 2027",
-      "url": "https://allears.net/2026/12/14/24-new-sequin-disney-princess-loungeflys-are-available-for-pre-order/",
-      "source": "AllEars.Net",
-      "publishedAt": "2026-12-14T17:00:00.000Z",
-      "image": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/8919afe012c87e44.jpg"
     }
   ],
   "moves": [
