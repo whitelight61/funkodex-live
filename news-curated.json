@@ -1,6 +1,47 @@
 {
-  "updatedAt": "2026-12-21T13:36:51.857Z",
+  "updatedAt": "2026-12-22T13:38:18.864Z",
   "items": [
+    {
+      "id": "c74d7496fadf",
+      "title": "Funko's Pop! Flora Plants lineup hits Funko.com, led by web-exclusive 6-inch Pop! Super Aloe Vera ($24.99) alongside $14.99 Aloe Vera, Jade Plant, Spider Plant, and Flocked African Violet",
+      "url": "https://x.com/DisTrackers/status/2135057767446843523",
+      "source": "@DisTrackers (X)",
+      "publishedAt": "2026-12-21T17:00:13.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "summary": "Funko launched its standalone Pop! Plants (Flora) lineup on Funko.com, led by the web-exclusive 6-inch Pop! Super Aloe Vera (#18, $24.99) plus four $14.99 figures: Pop! Aloe Vera, Pop! Jade Plant (#16), Pop! Spider Plant (#17), and Flocked Pop! African Violet.",
+      "verified_by": [
+        "https://funko.com/pop-super-aloe-vera/97801.html",
+        "https://funko.com/pop-aloe-vera/95471.html",
+        "https://funko.com/pop-jade-plant/95472.html",
+        "https://funko.com/pop-spider-plant/95473.html",
+        "https://funko.com/pop-african-violet-flocked/95470.html"
+      ],
+      "origin": "x"
+    },
+    {
+      "id": "6da4fdf56432",
+      "title": "Funko expands its Dungeons & Dragons lineup with Pop! Red Dragon Wyrmling #1370 and Pop! Premium Black Dragon Wyrmling #1371",
+      "url": "https://pop-figures.com/news/dungeons-dragons-gives-its-smallest-dragons-a-big-role-1062",
+      "source": "POP! Figures",
+      "publishedAt": "2026-12-21T11:15:00.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "summary": "Funko is adding two Dungeons & Dragons wyrmling figures to its Pop! Games lineup: the standard Pop! Red Dragon Wyrmling #1370 and the Pop! Premium Black Dragon Wyrmling #1371.",
+      "verified_by": [
+        "https://www.entertainmentearth.com/product/dungeons-and-dragons-red-dragon-hatch-funko-pop-vinyl-figure/fu93414",
+        "https://hotstuff4geeks.com/pop-premium-black-dragon-wyrmling-funko-pop-review",
+        "https://pops.today/games/1370-red-dragon-wyrmling",
+        "https://pops.today/games/1371-black-dragon-wyrmling"
+      ],
+      "origin": "web"
+    },
     {
       "id": "65b747e9bfac",
       "title": "Funko's exclusive Pop! Mystery Flora blind boxes ($14.99, with a $10,000 1-of-1 Global Chase buyback) and Pop! Flora 4-Pack ($59.99) hit Funko.com",
@@ -997,7 +1038,8 @@
       "source": "TheGamer",
       "publishedAt": "2026-12-02T11:00:00.000Z",
       "image": null,
-      "cover": null,      "kind": "news",
+      "cover": null,
+      "kind": "news",
       "detail": null,
       "popId": null,
       "summary": "Funko's first Elden Ring Pop! wave has five figures: bosses Malenia and Radahn, plus Ranni, Blaidd and Alexander the Warrior Jar. Sales opened December 2 at Amazon and Entertainment Earth.",
@@ -1343,41 +1385,6 @@
       "verified_by": [
         "https://funko.com/bitty-pop-star-wars-countdown-calendar/92657.html",
         "https://funko.com/bitty-pop-hello-kitty-countdown-calendar/92656.html"
-      ],
-      "origin": "web"
-    },
-    {
-      "id": "8283122ef9a6",
-      "title": "Funko adds Liverpool's Isak, Szoboszlai and Ekitiké and Man City's Donnarumma and Rúben Dias to Pop! Football",
-      "url": "https://www.geek-planet.com/en/uk/news/pop/fifa/pop-fifa-pre-order-2027-01",
-      "source": "Geek Planet",
-      "publishedAt": "2026-11-21T17:00:00.000Z",
-      "image": null,
-      "cover": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "summary": "Five new Pop! Football figures numbered #116 to #120: Alexander Isak, Dominik Szoboszlai and Hugo Ekitiké in Liverpool red, plus goalkeeper Gianluigi Donnarumma and defender Rúben Dias for Manchester City, each in club kit on a grass base with a ball. Pre-orders are open for a January 2027 release.",
-      "verified_by": [
-        "https://funko.com/pop-alexander-isak/96016.html",
-        "https://funkopop.cl/post/funko-pop-manchester-city-donnarumma-ruben-dias-chile-2026"
-      ],
-      "origin": "web"
-    },
-    {
-      "id": "8f82c6ad22b5",
-      "title": "Funko Shop's four November limited editions drop Nov. 23: Cyber Corrupted Sonic (1,200 pcs), Kevin Owens (3,500), metallic Howard the Duck (5,000) and Black Widow Black Suit (7,500)",
-      "url": "https://poparchive.club/seasonal.html",
-      "source": "PopArchive",
-      "publishedAt": "2026-11-21T17:00:00.000Z",
-      "image": null,
-      "cover": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "summary": "Funko's limited edition drop calendar lists four Nov. 23 drops: Pop! Cyber Corrupted Sonic with Pop! Protector ($39.99, 1,200 pieces), Pop! Kevin Owens with Pop! Protector ($29.99, 3,500), Pop! Howard the Duck (Power Cosmic) (Metallic) with Pop! Protector ($24.99, 5,000) and Pop! Black Widow (Black Suit) ($19.99, 7,500).",
-      "verified_by": [
-        "https://funko.com/limited-edition-drops/"
       ],
       "origin": "web"
     }
