@@ -1,6 +1,80 @@
 {
-  "updatedAt": "2026-12-22T13:38:18.864Z",
+  "updatedAt": "2026-12-23T13:38:57.847Z",
   "items": [
+    {
+      "id": "aec5282ab384",
+      "title": "Back to the Future Plastic Empire exclusive glow-in-the-dark Pop! & Buddy Doc Brown & Einstein (Green Deco) #2190 goes live on Funko.com at $14.99",
+      "url": "https://x.com/funkofinderz/status/2135677563154387172",
+      "source": "@funkofinderz",
+      "publishedAt": "2026-12-23T10:03:04.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "summary": "Funko's retail-exclusive glow-in-the-dark Pop! & Buddy Doc Brown & Einstein (Green Deco) #2190 (item 94076) from Back to the Future goes live directly on Funko.com at $14.99.",
+      "verified_by": [
+        "https://funko.com/pop-buddy-doc-brown-einstein-glow-green-deco/94076.html",
+        "https://x.com/FunkoPOPsNews/status/2135642162389803278",
+        "https://x.com/ToysTracker/status/2135680597670699045"
+      ],
+      "origin": "x"
+    },
+    {
+      "id": "e56c33dcbfea",
+      "title": "Assassin's Creed: Black Flag Resynced Funko Pop! lineup goes live on Funko.com, featuring Pop! Adéwalé #1360, Edward Thatch, and Pop! Premium Edward Kenway #1361",
+      "url": "https://x.com/FunkoPOPsNews/status/2135643176795087179",
+      "source": "@FunkoPOPsNews",
+      "publishedAt": "2026-12-23T07:46:26.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "summary": "Funko's Assassin's Creed: Black Flag Resynced Pop! Games lineup hits Funko.com, including $14.99 Pop! Adéwalé #1360 and Pop! Edward Thatch alongside Pop! Premium Edward Kenway #1361.",
+      "verified_by": [
+        "https://funko.com/pop-adewale/96602.html",
+        "https://funko.com/pop-edward-thatch/96603.html",
+        "https://www.funko.com/mx/pop-premium-edward-kenway/96604.html"
+      ],
+      "origin": "x"
+    },
+    {
+      "id": "24de60df4801",
+      "title": "Solo Leveling retail-exclusive Pop! Choi Jong-in (Fire Magic) #2634 with 1-in-6 glow-in-the-dark chase goes live on Funko.com at $14.99",
+      "url": "https://x.com/FunkoPOPsNews/status/2135642834367877609",
+      "source": "@FunkoPOPsNews",
+      "publishedAt": "2026-12-23T07:45:04.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "summary": "The Solo Leveling retail-exclusive Pop! Choi Jong-in (Fire Magic) #2634 (item 94720, $14.99) featuring a 1-in-6 glow-in-the-dark chase variant goes live on Funko.com.",
+      "verified_by": [
+        "https://funko.com/ca/pop-choi-jong-in-fire-magic/94720.html",
+        "https://funko.com/gb/pop-choi-jong-in-fire-magic/94720.html"
+      ],
+      "origin": "x"
+    },
+    {
+      "id": "2176462b6496",
+      "title": "Funko launches web-exclusive Poppy Playtime Pop! Baba Chops #1336 at $14.99 on Funko.com",
+      "url": "https://x.com/OriginalFunko/status/2135420174194844064",
+      "source": "@OriginalFunko",
+      "publishedAt": "2026-12-22T17:00:18.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "summary": "Official Funko accounts spotlight the web-exclusive Poppy Playtime Pop! Baba Chops #1336 (item 96856), listed at $14.99 on Funko.com.",
+      "verified_by": [
+        "https://funko.com/pop-baba-chops/96856.html",
+        "https://x.com/FunkoEurope/status/2135420264284410139"
+      ],
+      "origin": "x"
+    },
     {
       "id": "c74d7496fadf",
       "title": "Funko's Pop! Flora Plants lineup hits Funko.com, led by web-exclusive 6-inch Pop! Super Aloe Vera ($24.99) alongside $14.99 Aloe Vera, Jade Plant, Spider Plant, and Flocked African Violet",
@@ -1367,24 +1441,6 @@
       "verified_by": [
         "https://funko.com/pop-kenshin-himura/96101.html",
         "https://funko.com/pop-makoto-shishio/96102.html"
-      ],
-      "origin": "web"
-    },
-    {
-      "id": "9fef309e1eb5",
-      "title": "Funko's 2026 Bitty Pop! Countdown Calendars bring 24 days of Pokémon, Star Wars and Hello Kitty & Friends minis",
-      "url": "https://explosionnetwork.com/funko-reveals-pokemon-star-wars-and-hello-kitty-bitty-pop-countdown-calendars-for-christmas-2026/",
-      "source": "Explosion Network",
-      "publishedAt": "2026-11-22T17:00:00.000Z",
-      "image": null,
-      "cover": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "summary": "Three Bitty Pop! Countdown Calendars for Christmas 2026, Pokémon, Star Wars and Hello Kitty & Friends, each with 24 days of miniature collectibles.",
-      "verified_by": [
-        "https://funko.com/bitty-pop-star-wars-countdown-calendar/92657.html",
-        "https://funko.com/bitty-pop-hello-kitty-countdown-calendar/92656.html"
       ],
       "origin": "web"
     }
