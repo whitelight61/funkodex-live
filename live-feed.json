@@ -1,6 +1,54 @@
 {
-  "fetchedAt": "2026-12-23T13:09:29.319Z",
+  "fetchedAt": "2026-12-23T13:40:27.487Z",
   "news": [
+    {
+      "id": "aec5282ab384",
+      "title": "Back to the Future Plastic Empire exclusive glow-in-the-dark Pop! & Buddy Doc Brown & Einstein (Green Deco) #2190 goes live on Funko.com at $14.99",
+      "url": "https://x.com/funkofinderz/status/2135677563154387172",
+      "source": "@funkofinderz",
+      "publishedAt": "2026-12-23T10:03:04.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "e56c33dcbfea",
+      "title": "Assassin's Creed: Black Flag Resynced Funko Pop! lineup goes live on Funko.com, featuring Pop! Adéwalé #1360, Edward Thatch, and Pop! Premium Edward Kenway #1361",
+      "url": "https://x.com/FunkoPOPsNews/status/2135643176795087179",
+      "source": "@FunkoPOPsNews",
+      "publishedAt": "2026-12-23T07:46:26.000Z",
+      "image": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "24de60df4801",
+      "title": "Solo Leveling retail-exclusive Pop! Choi Jong-in (Fire Magic) #2634 with 1-in-6 glow-in-the-dark chase goes live on Funko.com at $14.99",
+      "url": "https://x.com/FunkoPOPsNews/status/2135642834367877609",
+      "source": "@FunkoPOPsNews",
+      "publishedAt": "2026-12-23T07:45:04.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "2176462b6496",
+      "title": "Funko launches web-exclusive Poppy Playtime Pop! Baba Chops #1336 at $14.99 on Funko.com",
+      "url": "https://x.com/OriginalFunko/status/2135420174194844064",
+      "source": "@OriginalFunko",
+      "publishedAt": "2026-12-22T17:00:18.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "c74d7496fadf",
       "title": "Funko's Pop! Flora Plants lineup hits Funko.com, led by web-exclusive 6-inch Pop! Super Aloe Vera ($24.99) alongside $14.99 Aloe Vera, Jade Plant, Spider Plant, and Flocked African Violet",
@@ -252,57 +300,57 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/b5e23f7b990e1219.jpg"
-    },
+    }
+  ],
+  "drops": [
     {
-      "id": "d9702966468d",
-      "title": "Darts world champion Luke Littler gets his first Funko Pop!, Pop! Icons #107 made with Target Darts, £13 pre-order shipping April 2027",
-      "url": "https://www.warringtonguardian.co.uk/news/26823121.luke-littler-immortalised-limited-edition-funko-pop/",
-      "source": "Warrington Guardian",
-      "publishedAt": "2026-12-16T12:00:00.000Z",
-      "image": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/431a5c8032b3ad40.jpg"
-    },
-    {
-      "id": "86cf93ad11a0",
-      "title": "Funko's first Spain-inspired exclusive, Pop! Icons Spanish Bailaora #105, a flamenco dancer, launches on International Flamenco Day",
-      "url": "https://teamupmedia.es/funko-se-inspira-en-el-flamenco-para-su-nueva-figura/",
-      "source": "TeamUp Media",
-      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "id": "aec5282ab384",
+      "title": "Back to the Future Plastic Empire exclusive glow-in-the-dark Pop! & Buddy Doc Brown & Einstein (Green Deco) #2190 goes live on Funko.com at $14.99",
+      "url": "https://x.com/funkofinderz/status/2135677563154387172",
+      "source": "@funkofinderz",
+      "publishedAt": "2026-12-23T10:03:04.000Z",
       "image": null,
       "kind": "exclusive",
       "detail": null,
       "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/da18c72b09a8db08.jpg"
+      "cover": null
     },
     {
-      "id": "23361eeea60b",
-      "title": "Hell's Paradise adds a second Pop! wave: Gabimaru (Ascetic Blaze) #2656 in flames and Chobe (Fighting Stance) #2657 with a transformed chase, $14.99 each",
-      "url": "https://www.blog-multimediashop.be/2026/12/15/%f0%9f%94%a5%e2%9a%94%ef%b8%8f-gabimaru-et-chobe-debarquent-de-hells-paradise-en-pop-animation-%f0%9f%92%a5%f0%9f%a9%b8/",
-      "source": "Le Blog du Multimedia Shop",
-      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "id": "e56c33dcbfea",
+      "title": "Assassin's Creed: Black Flag Resynced Funko Pop! lineup goes live on Funko.com, featuring Pop! Adéwalé #1360, Edward Thatch, and Pop! Premium Edward Kenway #1361",
+      "url": "https://x.com/FunkoPOPsNews/status/2135643176795087179",
+      "source": "@FunkoPOPsNews",
+      "publishedAt": "2026-12-23T07:46:26.000Z",
       "image": null,
-      "kind": "news",
+      "kind": "drop",
       "detail": null,
       "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/28168ce8578c170b.jpg"
+      "cover": null
     },
     {
-      "id": "8fca841a391a",
-      "title": "Funko's Disney Pixar Cars Mystery Minis bring 12 blind-box cars, from Lightning McQueen and Mater to Finn McMissile and Holley Shiftwell, at $6.99",
-      "url": "https://www.bsckids.com/2026/12/race-back-to-radiator-springs-with-funkos-new-cars-mystery-minis-collection/",
-      "source": "BSCkids",
-      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "id": "24de60df4801",
+      "title": "Solo Leveling retail-exclusive Pop! Choi Jong-in (Fire Magic) #2634 with 1-in-6 glow-in-the-dark chase goes live on Funko.com at $14.99",
+      "url": "https://x.com/FunkoPOPsNews/status/2135642834367877609",
+      "source": "@FunkoPOPsNews",
+      "publishedAt": "2026-12-23T07:45:04.000Z",
       "image": null,
-      "kind": "news",
+      "kind": "exclusive",
       "detail": null,
       "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/3a5a98a11ea0cc71.jpg"
-    }
-  ],
-  "drops": [
+      "cover": null
+    },
+    {
+      "id": "2176462b6496",
+      "title": "Funko launches web-exclusive Poppy Playtime Pop! Baba Chops #1336 at $14.99 on Funko.com",
+      "url": "https://x.com/OriginalFunko/status/2135420174194844064",
+      "source": "@OriginalFunko",
+      "publishedAt": "2026-12-22T17:00:18.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "c74d7496fadf",
       "title": "Funko's Pop! Flora Plants lineup hits Funko.com, led by web-exclusive 6-inch Pop! Super Aloe Vera ($24.99) alongside $14.99 Aloe Vera, Jade Plant, Spider Plant, and Flocked African Violet",
@@ -542,30 +590,6 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/b5e23f7b990e1219.jpg"
-    },
-    {
-      "id": "d9702966468d",
-      "title": "Darts world champion Luke Littler gets his first Funko Pop!, Pop! Icons #107 made with Target Darts, £13 pre-order shipping April 2027",
-      "url": "https://www.warringtonguardian.co.uk/news/26823121.luke-littler-immortalised-limited-edition-funko-pop/",
-      "source": "Warrington Guardian",
-      "publishedAt": "2026-12-16T12:00:00.000Z",
-      "image": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/431a5c8032b3ad40.jpg"
-    },
-    {
-      "id": "86cf93ad11a0",
-      "title": "Funko's first Spain-inspired exclusive, Pop! Icons Spanish Bailaora #105, a flamenco dancer, launches on International Flamenco Day",
-      "url": "https://teamupmedia.es/funko-se-inspira-en-el-flamenco-para-su-nueva-figura/",
-      "source": "TeamUp Media",
-      "publishedAt": "2026-12-16T12:00:00.000Z",
-      "image": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/da18c72b09a8db08.jpg"
     }
   ],
   "moves": [
