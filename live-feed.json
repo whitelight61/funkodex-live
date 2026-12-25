@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T13:42:07.323Z",
+  "fetchedAt": "2026-12-25T14:10:35.009Z",
   "news": [
     {
       "id": "a84e20a0d2ce",
@@ -592,61 +592,5 @@
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/83086cf860469458.jpg"
     }
   ],
-  "moves": [
-    {
-      "id": "cb59d6aabdc4",
-      "title": "Max At Cemetery #1544",
-      "url": "https://www.ebay.com/sch/i.html?_nkw=Funko%20Pop%20Max%20At%20Cemetery%201544",
-      "source": "eBay ask",
-      "publishedAt": "2026-12-25T17:00:00.000Z",
-      "image": null,
-      "kind": "deal",
-      "detail": "eBay ask $17.59 (not sold) · sold median $69.96",
-      "popId": "stranger-things-max-at-cemetery-1544"
-    },
-    {
-      "id": "6584645d7672",
-      "title": "Darth Vader (Die-Cast) #02 2022",
-      "url": "https://www.ebay.com/sch/i.html?_nkw=Funko%20Pop%20Darth%20Vader%20(Die-Cast)%2002",
-      "source": "eBay ask",
-      "publishedAt": "2026-12-25T17:00:00.000Z",
-      "image": null,
-      "kind": "deal",
-      "detail": "eBay ask $7.50 (not sold) · sold median $30.00",
-      "popId": "pop-die-cast-star-wars-darth-vader-02"
-    },
-    {
-      "id": "0885621f0b25",
-      "title": "Altaïr #901",
-      "url": "https://www.ebay.com/sch/i.html?_nkw=Funko%20Pop%20Alta%C3%AFr%20901",
-      "source": "eBay ask",
-      "publishedAt": "2026-12-25T17:00:00.000Z",
-      "image": null,
-      "kind": "deal",
-      "detail": "eBay ask $16.49 (not sold) · sold median $66.00",
-      "popId": "assassin-s-creed-altair-901"
-    },
-    {
-      "id": "9a32608225ad",
-      "title": "Alexa Bliss #107",
-      "url": "https://www.ebay.com/sch/i.html?_nkw=Funko%20Pop%20Alexa%20Bliss%20107",
-      "source": "eBay ask",
-      "publishedAt": "2026-12-25T17:00:00.000Z",
-      "image": null,
-      "kind": "deal",
-      "detail": "eBay ask $3.00 (not sold) · sold median $11.88",
-      "popId": "funko-com-alexa-bliss-61464"
-    },
-    {
-      "id": "66585c08a70a",
-      "title": "Phantom Chucky #1721",
-      "url": "https://www.ebay.com/sch/i.html?_nkw=Funko%20Pop%20Phantom%20Chucky%201721",
-      "source": "eBay ask",
-      "publishedAt": "2026-12-25T17:00:00.000Z",
-      "image": null,
-      "kind": "deal",
-      "detail": "eBay ask $2.49 (not sold) · sold median $9.99",
-      "popId": "chucky-phantom-chucky-1721"
-    }
-  ]
+  "moves": []
 }
