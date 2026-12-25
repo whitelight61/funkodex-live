@@ -1,6 +1,54 @@
 {
-  "fetchedAt": "2026-12-25T00:22:38.357Z",
+  "fetchedAt": "2026-12-25T13:42:07.323Z",
   "news": [
+    {
+      "id": "a84e20a0d2ce",
+      "title": "My Hero Academia 2026 Anime of the Year web-exclusive Pop! Izuku Midoriya (Gold) with Pop! Protector ($24.99) begins arriving to collectors",
+      "url": "https://x.com/DisTrackers/status/2136240711771254997",
+      "source": "X / @DisTrackers",
+      "publishedAt": "2026-12-24T23:20:49.000Z",
+      "image": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "60fdcd5d66d0",
+      "title": "Target-exclusive Limited Edition Avengers: Doomsday Pop! Professor X #1648 begins arriving to collectors",
+      "url": "https://x.com/DisTrackers/status/2136199543100469428",
+      "source": "X / @DisTrackers",
+      "publishedAt": "2026-12-24T20:37:14.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "9b1ad5a1a675",
+      "title": "The Crocodile Hunter Pop! Steve Irwin with Koala opens for pre-order at Popcultcha with an April 2027 ETA",
+      "url": "https://x.com/DisTrackers/status/2136166740027646134",
+      "source": "X / @DisTrackers",
+      "publishedAt": "2026-12-24T18:26:53.000Z",
+      "image": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "b390dc3e2800",
+      "title": "Three web-exclusive Harry Potter Funko Pop! figures drop Saturday, Dec. 26 at 9 AM PT on Funko.com ($14.99 each): Professor Quirrell with Lord Voldemort, Lord Voldemort with Nagini, and Wormtail with Lord Voldemort",
+      "url": "https://x.com/DisTrackers/status/2136160509510795464",
+      "source": "X / @DisTrackers",
+      "publishedAt": "2026-12-24T18:02:08.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "e0495d2face7",
       "title": "Demon Slayer BoxLunch-exclusive Sumi Deco Pop! Tanjiro Kamado with Dragon #873 hits stock at Funko.com ($14.99) and BoxLunch ($16.90)",
@@ -24,6 +72,18 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/f6034549f1a839b7.jpg"
+    },
+    {
+      "id": "d4a0a1fc2901",
+      "title": "Ice Age: Boiling Point 5.9-inch Pop! Super Manny opens for pre-order on Funko.com at $24.99 (estimated ship date Jan. 8, 2027)",
+      "url": "https://x.com/ToysTracker/status/2135895865889829243",
+      "source": "X / @ToysTracker",
+      "publishedAt": "2026-12-24T00:30:32.000Z",
+      "image": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "cover": null
     },
     {
       "id": "e640b9d2b4bc",
@@ -240,69 +300,57 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/83086cf860469458.jpg"
-    },
-    {
-      "id": "428936a9883c",
-      "title": "Upper Deck's Collect Forever launches in-stock Avengers: Doomsday Funko Pop! figures alongside Marvel comic variant covers",
-      "url": "https://www.upperdeckepack.com/News/46992/New_Avengers__Doomsday_Variant_Covers___Funko_Pop__Figures_are_Available_on_Collect_Forever__",
-      "source": "Upper Deck e-Pack",
-      "publishedAt": "2026-12-18T17:00:00.000Z",
-      "image": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/ebf1ff2ad5a44e10.jpg"
-    },
-    {
-      "id": "23b39f812735",
-      "title": "Funko reveals Dune: Part Three Wave 2 Pops at $14.99: Paul Atreides (with Eye Scarring) and Hayt",
-      "url": "https://x.com/FunkoEurope/status/2133864892998234464",
-      "source": "Funko Europe (X)",
-      "publishedAt": "2026-12-18T10:00:10.000Z",
-      "image": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/d0ba15a65ae519dc.jpg"
-    },
-    {
-      "id": "a6cc847283e1",
-      "title": "Target lists an exclusive flocked Bullseye as Yoda Star Wars Pop! bobblehead #890, due February 2027",
-      "url": "https://pop-figures.com/figure/890-ad-icons-bullseye-as-yoda-flocked-20490",
-      "source": "POP! Figures",
-      "publishedAt": "2026-12-17T21:30:00.000Z",
-      "image": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/1e0ed387ef905f7c.jpg"
-    },
-    {
-      "id": "7609ff432628",
-      "title": "Funko lists retail-exclusive Masters of the Universe Keldor Pop! #1984 at $14.99",
-      "url": "https://pop-figures.com/figure/1984-masters-of-the-universe-keldor-19489",
-      "source": "POP! Figures",
-      "publishedAt": "2026-12-17T20:20:17.000Z",
-      "image": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/b109f76cfab86409.jpg"
-    },
-    {
-      "id": "d48c5489f095",
-      "title": "GameStop drops an exclusive flocked Pop! Premium Inosuke Hashibira from Demon Slayer at $19.99",
-      "url": "https://www.gamestop.com/collectibles/funko/pop/products/funko-pop-premium-demon-slayer-inosuke-hashibira-4.8-in-flocked-vinyl-figure-gamestop-exclusive/20036179.html",
-      "source": "GameStop",
-      "publishedAt": "2026-12-17T18:30:00.000Z",
-      "image": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/ddcba290728402e2.jpg"
     }
   ],
   "drops": [
+    {
+      "id": "a84e20a0d2ce",
+      "title": "My Hero Academia 2026 Anime of the Year web-exclusive Pop! Izuku Midoriya (Gold) with Pop! Protector ($24.99) begins arriving to collectors",
+      "url": "https://x.com/DisTrackers/status/2136240711771254997",
+      "source": "X / @DisTrackers",
+      "publishedAt": "2026-12-24T23:20:49.000Z",
+      "image": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "60fdcd5d66d0",
+      "title": "Target-exclusive Limited Edition Avengers: Doomsday Pop! Professor X #1648 begins arriving to collectors",
+      "url": "https://x.com/DisTrackers/status/2136199543100469428",
+      "source": "X / @DisTrackers",
+      "publishedAt": "2026-12-24T20:37:14.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "9b1ad5a1a675",
+      "title": "The Crocodile Hunter Pop! Steve Irwin with Koala opens for pre-order at Popcultcha with an April 2027 ETA",
+      "url": "https://x.com/DisTrackers/status/2136166740027646134",
+      "source": "X / @DisTrackers",
+      "publishedAt": "2026-12-24T18:26:53.000Z",
+      "image": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "b390dc3e2800",
+      "title": "Three web-exclusive Harry Potter Funko Pop! figures drop Saturday, Dec. 26 at 9 AM PT on Funko.com ($14.99 each): Professor Quirrell with Lord Voldemort, Lord Voldemort with Nagini, and Wormtail with Lord Voldemort",
+      "url": "https://x.com/DisTrackers/status/2136160509510795464",
+      "source": "X / @DisTrackers",
+      "publishedAt": "2026-12-24T18:02:08.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "e0495d2face7",
       "title": "Demon Slayer BoxLunch-exclusive Sumi Deco Pop! Tanjiro Kamado with Dragon #873 hits stock at Funko.com ($14.99) and BoxLunch ($16.90)",
@@ -326,6 +374,18 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/f6034549f1a839b7.jpg"
+    },
+    {
+      "id": "d4a0a1fc2901",
+      "title": "Ice Age: Boiling Point 5.9-inch Pop! Super Manny opens for pre-order on Funko.com at $24.99 (estimated ship date Jan. 8, 2027)",
+      "url": "https://x.com/ToysTracker/status/2135895865889829243",
+      "source": "X / @ToysTracker",
+      "publishedAt": "2026-12-24T00:30:32.000Z",
+      "image": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "cover": null
     },
     {
       "id": "e640b9d2b4bc",
@@ -530,66 +590,6 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/83086cf860469458.jpg"
-    },
-    {
-      "id": "428936a9883c",
-      "title": "Upper Deck's Collect Forever launches in-stock Avengers: Doomsday Funko Pop! figures alongside Marvel comic variant covers",
-      "url": "https://www.upperdeckepack.com/News/46992/New_Avengers__Doomsday_Variant_Covers___Funko_Pop__Figures_are_Available_on_Collect_Forever__",
-      "source": "Upper Deck e-Pack",
-      "publishedAt": "2026-12-18T17:00:00.000Z",
-      "image": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/ebf1ff2ad5a44e10.jpg"
-    },
-    {
-      "id": "23b39f812735",
-      "title": "Funko reveals Dune: Part Three Wave 2 Pops at $14.99: Paul Atreides (with Eye Scarring) and Hayt",
-      "url": "https://x.com/FunkoEurope/status/2133864892998234464",
-      "source": "Funko Europe (X)",
-      "publishedAt": "2026-12-18T10:00:10.000Z",
-      "image": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/d0ba15a65ae519dc.jpg"
-    },
-    {
-      "id": "a6cc847283e1",
-      "title": "Target lists an exclusive flocked Bullseye as Yoda Star Wars Pop! bobblehead #890, due February 2027",
-      "url": "https://pop-figures.com/figure/890-ad-icons-bullseye-as-yoda-flocked-20490",
-      "source": "POP! Figures",
-      "publishedAt": "2026-12-17T21:30:00.000Z",
-      "image": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/1e0ed387ef905f7c.jpg"
-    },
-    {
-      "id": "7609ff432628",
-      "title": "Funko lists retail-exclusive Masters of the Universe Keldor Pop! #1984 at $14.99",
-      "url": "https://pop-figures.com/figure/1984-masters-of-the-universe-keldor-19489",
-      "source": "POP! Figures",
-      "publishedAt": "2026-12-17T20:20:17.000Z",
-      "image": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/b109f76cfab86409.jpg"
-    },
-    {
-      "id": "d48c5489f095",
-      "title": "GameStop drops an exclusive flocked Pop! Premium Inosuke Hashibira from Demon Slayer at $19.99",
-      "url": "https://www.gamestop.com/collectibles/funko/pop/products/funko-pop-premium-demon-slayer-inosuke-hashibira-4.8-in-flocked-vinyl-figure-gamestop-exclusive/20036179.html",
-      "source": "GameStop",
-      "publishedAt": "2026-12-17T18:30:00.000Z",
-      "image": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/ddcba290728402e2.jpg"
     }
   ],
   "moves": [
@@ -598,7 +598,7 @@
       "title": "Max At Cemetery #1544",
       "url": "https://www.ebay.com/sch/i.html?_nkw=Funko%20Pop%20Max%20At%20Cemetery%201544",
       "source": "eBay ask",
-      "publishedAt": "2026-12-24T17:00:00.000Z",
+      "publishedAt": "2026-12-25T17:00:00.000Z",
       "image": null,
       "kind": "deal",
       "detail": "eBay ask $17.59 (not sold) · sold median $69.96",
@@ -609,7 +609,7 @@
       "title": "Darth Vader (Die-Cast) #02 2022",
       "url": "https://www.ebay.com/sch/i.html?_nkw=Funko%20Pop%20Darth%20Vader%20(Die-Cast)%2002",
       "source": "eBay ask",
-      "publishedAt": "2026-12-24T17:00:00.000Z",
+      "publishedAt": "2026-12-25T17:00:00.000Z",
       "image": null,
       "kind": "deal",
       "detail": "eBay ask $7.50 (not sold) · sold median $30.00",
@@ -620,7 +620,7 @@
       "title": "Altaïr #901",
       "url": "https://www.ebay.com/sch/i.html?_nkw=Funko%20Pop%20Alta%C3%AFr%20901",
       "source": "eBay ask",
-      "publishedAt": "2026-12-24T17:00:00.000Z",
+      "publishedAt": "2026-12-25T17:00:00.000Z",
       "image": null,
       "kind": "deal",
       "detail": "eBay ask $16.49 (not sold) · sold median $66.00",
@@ -631,7 +631,7 @@
       "title": "Alexa Bliss #107",
       "url": "https://www.ebay.com/sch/i.html?_nkw=Funko%20Pop%20Alexa%20Bliss%20107",
       "source": "eBay ask",
-      "publishedAt": "2026-12-24T17:00:00.000Z",
+      "publishedAt": "2026-12-25T17:00:00.000Z",
       "image": null,
       "kind": "deal",
       "detail": "eBay ask $3.00 (not sold) · sold median $11.88",
@@ -642,7 +642,7 @@
       "title": "Phantom Chucky #1721",
       "url": "https://www.ebay.com/sch/i.html?_nkw=Funko%20Pop%20Phantom%20Chucky%201721",
       "source": "eBay ask",
-      "publishedAt": "2026-12-24T17:00:00.000Z",
+      "publishedAt": "2026-12-25T17:00:00.000Z",
       "image": null,
       "kind": "deal",
       "detail": "eBay ask $2.49 (not sold) · sold median $9.99",
