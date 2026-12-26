@@ -1,6 +1,66 @@
 {
-  "fetchedAt": "2026-12-26T00:22:24.350Z",
+  "fetchedAt": "2026-12-26T13:40:50.202Z",
   "news": [
+    {
+      "id": "1a25143ebd90",
+      "title": "Psyren web-exclusive Pop! Nemesis Q hits in-stock on Funko.com at $14.99",
+      "url": "https://x.com/ToysTracker/status/2136710320274174122",
+      "source": "X / @ToysTracker",
+      "publishedAt": "2026-12-26T06:26:53.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "dab94f491e61",
+      "title": "Disney Lilo & Stitch Flagship Store exclusive Pop! Luau Stitch (Diamond) goes live on Funko.com at $14.99",
+      "url": "https://x.com/JonFunkos/status/2136612215310385443",
+      "source": "X / @JonFunkos",
+      "publishedAt": "2026-12-25T23:57:03.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "e2364e6e4738",
+      "title": "Gachiakuta Pop! Premium Riyo with Vital Instrument opens for pre-order on Funko.com at $19.99 (Feb. 21, 2027 ship date)",
+      "url": "https://x.com/ToysTracker/status/2136483944216580587",
+      "source": "X / @ToysTracker",
+      "publishedAt": "2026-12-25T15:27:20.000Z",
+      "image": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "160cce38d87d",
+      "title": "Disney Lilo & Stitch Limited Edition Supreme (9,500 pieces) Pop! Stitch in Bath hits low stock on Funko.com at $19.99",
+      "url": "https://x.com/ToysTracker/status/2136449816611676574",
+      "source": "X / @ToysTracker",
+      "publishedAt": "2026-12-25T13:11:44.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "8d6624e7901e",
+      "title": "Target-exclusive Limited Edition Godzilla Pop! Hedorah (Flying Stage) #2125 restocks at $19.99",
+      "url": "https://x.com/ToysTracker/status/2136302960837857548",
+      "source": "X / @ToysTracker",
+      "publishedAt": "2026-12-25T03:28:11.000Z",
+      "image": null,
+      "kind": "restock",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "a84e20a0d2ce",
       "title": "My Hero Academia 2026 Anime of the Year web-exclusive Pop! Izuku Midoriya (Gold) with Pop! Protector ($24.99) begins arriving to collectors",
@@ -50,18 +110,6 @@
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/c9911a0a0afa046f.jpg"
     },
     {
-      "id": "e0495d2face7",
-      "title": "Demon Slayer BoxLunch-exclusive Sumi Deco Pop! Tanjiro Kamado with Dragon #873 hits stock at Funko.com ($14.99) and BoxLunch ($16.90)",
-      "url": "https://x.com/FunkoPOPsNews/status/2136011756195496117",
-      "source": "X / @FunkoPOPsNews",
-      "publishedAt": "2026-12-24T08:11:02.000Z",
-      "image": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/d758926d23a7bdce.jpg"
-    },
-    {
       "id": "c03ae903918c",
       "title": "Solo Leveling 2025 Anime of the Year web-exclusive Pop! Sung Jinwoo (Gold) with Pop! Protector ($24.99) gets a brief Funko.com restock",
       "url": "https://x.com/FunkoPOPsNews/status/2136008418288963659",
@@ -72,18 +120,6 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/f6034549f1a839b7.jpg"
-    },
-    {
-      "id": "d4a0a1fc2901",
-      "title": "Ice Age: Boiling Point 5.9-inch Pop! Super Manny opens for pre-order on Funko.com at $24.99 (estimated ship date Jan. 8, 2027)",
-      "url": "https://x.com/ToysTracker/status/2135895865889829243",
-      "source": "X / @ToysTracker",
-      "publishedAt": "2026-12-24T00:30:32.000Z",
-      "image": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/48ec7fb4970d651a.jpg"
     },
     {
       "id": "e640b9d2b4bc",
@@ -170,18 +206,6 @@
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/09c0a00d8a76321e.jpg"
     },
     {
-      "id": "c74d7496fadf",
-      "title": "Funko's Pop! Flora Plants lineup hits Funko.com, led by web-exclusive 6-inch Pop! Super Aloe Vera ($24.99) alongside $14.99 Aloe Vera, Jade Plant, Spider Plant, and Flocked African Violet",
-      "url": "https://x.com/DisTrackers/status/2135057767446843523",
-      "source": "@DisTrackers (X)",
-      "publishedAt": "2026-12-21T17:00:13.000Z",
-      "image": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/ebc8f907dfa792d9.jpg"
-    },
-    {
       "id": "6da4fdf56432",
       "title": "Funko expands its Dungeons & Dragons lineup with Pop! Red Dragon Wyrmling #1370 and Pop! Premium Black Dragon Wyrmling #1371",
       "url": "https://pop-figures.com/news/dungeons-dragons-gives-its-smallest-dragons-a-big-role-1062",
@@ -276,33 +300,69 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/659ac8ef2d444039.jpg"
-    },
+    }
+  ],
+  "drops": [
     {
-      "id": "5d1c900b2c42",
-      "title": "BoxLunch drops an exclusive glow-in-the-dark Pop! Premium SSGSS Vegito #2614 from Dragon Ball Super at $19.90",
-      "url": "https://pop-figures.com/figure/2614-dragon-ball-super-dbs-vegito-super-saiyan-blue-glow-in-the-dark-premium-19103",
-      "source": "POP! Figures",
-      "publishedAt": "2026-12-18T19:29:00.000Z",
+      "id": "1a25143ebd90",
+      "title": "Psyren web-exclusive Pop! Nemesis Q hits in-stock on Funko.com at $14.99",
+      "url": "https://x.com/ToysTracker/status/2136710320274174122",
+      "source": "X / @ToysTracker",
+      "publishedAt": "2026-12-26T06:26:53.000Z",
       "image": null,
       "kind": "exclusive",
       "detail": null,
       "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/f2b3d04741eae332.jpg"
+      "cover": null
     },
     {
-      "id": "204b6a5a29bf",
-      "title": "Ken Carson's official store launches a $300 Funko Pop! Ken Carson 3-Pack, limited to one per customer",
-      "url": "https://shop.kencarson.xyz/products/pop-ken-carson-3pk",
-      "source": "Ken Carson Official Store",
-      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "id": "dab94f491e61",
+      "title": "Disney Lilo & Stitch Flagship Store exclusive Pop! Luau Stitch (Diamond) goes live on Funko.com at $14.99",
+      "url": "https://x.com/JonFunkos/status/2136612215310385443",
+      "source": "X / @JonFunkos",
+      "publishedAt": "2026-12-25T23:57:03.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "e2364e6e4738",
+      "title": "Gachiakuta Pop! Premium Riyo with Vital Instrument opens for pre-order on Funko.com at $19.99 (Feb. 21, 2027 ship date)",
+      "url": "https://x.com/ToysTracker/status/2136483944216580587",
+      "source": "X / @ToysTracker",
+      "publishedAt": "2026-12-25T15:27:20.000Z",
       "image": null,
       "kind": "drop",
       "detail": null,
       "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/83086cf860469458.jpg"
-    }
-  ],
-  "drops": [
+      "cover": null
+    },
+    {
+      "id": "160cce38d87d",
+      "title": "Disney Lilo & Stitch Limited Edition Supreme (9,500 pieces) Pop! Stitch in Bath hits low stock on Funko.com at $19.99",
+      "url": "https://x.com/ToysTracker/status/2136449816611676574",
+      "source": "X / @ToysTracker",
+      "publishedAt": "2026-12-25T13:11:44.000Z",
+      "image": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
+    {
+      "id": "8d6624e7901e",
+      "title": "Target-exclusive Limited Edition Godzilla Pop! Hedorah (Flying Stage) #2125 restocks at $19.99",
+      "url": "https://x.com/ToysTracker/status/2136302960837857548",
+      "source": "X / @ToysTracker",
+      "publishedAt": "2026-12-25T03:28:11.000Z",
+      "image": null,
+      "kind": "restock",
+      "detail": null,
+      "popId": null,
+      "cover": null
+    },
     {
       "id": "a84e20a0d2ce",
       "title": "My Hero Academia 2026 Anime of the Year web-exclusive Pop! Izuku Midoriya (Gold) with Pop! Protector ($24.99) begins arriving to collectors",
@@ -352,18 +412,6 @@
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/c9911a0a0afa046f.jpg"
     },
     {
-      "id": "e0495d2face7",
-      "title": "Demon Slayer BoxLunch-exclusive Sumi Deco Pop! Tanjiro Kamado with Dragon #873 hits stock at Funko.com ($14.99) and BoxLunch ($16.90)",
-      "url": "https://x.com/FunkoPOPsNews/status/2136011756195496117",
-      "source": "X / @FunkoPOPsNews",
-      "publishedAt": "2026-12-24T08:11:02.000Z",
-      "image": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/d758926d23a7bdce.jpg"
-    },
-    {
       "id": "c03ae903918c",
       "title": "Solo Leveling 2025 Anime of the Year web-exclusive Pop! Sung Jinwoo (Gold) with Pop! Protector ($24.99) gets a brief Funko.com restock",
       "url": "https://x.com/FunkoPOPsNews/status/2136008418288963659",
@@ -374,18 +422,6 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/f6034549f1a839b7.jpg"
-    },
-    {
-      "id": "d4a0a1fc2901",
-      "title": "Ice Age: Boiling Point 5.9-inch Pop! Super Manny opens for pre-order on Funko.com at $24.99 (estimated ship date Jan. 8, 2027)",
-      "url": "https://x.com/ToysTracker/status/2135895865889829243",
-      "source": "X / @ToysTracker",
-      "publishedAt": "2026-12-24T00:30:32.000Z",
-      "image": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/48ec7fb4970d651a.jpg"
     },
     {
       "id": "e640b9d2b4bc",
@@ -460,18 +496,6 @@
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/09c0a00d8a76321e.jpg"
     },
     {
-      "id": "c74d7496fadf",
-      "title": "Funko's Pop! Flora Plants lineup hits Funko.com, led by web-exclusive 6-inch Pop! Super Aloe Vera ($24.99) alongside $14.99 Aloe Vera, Jade Plant, Spider Plant, and Flocked African Violet",
-      "url": "https://x.com/DisTrackers/status/2135057767446843523",
-      "source": "@DisTrackers (X)",
-      "publishedAt": "2026-12-21T17:00:13.000Z",
-      "image": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/ebc8f907dfa792d9.jpg"
-    },
-    {
       "id": "6da4fdf56432",
       "title": "Funko expands its Dungeons & Dragons lineup with Pop! Red Dragon Wyrmling #1370 and Pop! Premium Black Dragon Wyrmling #1371",
       "url": "https://pop-figures.com/news/dungeons-dragons-gives-its-smallest-dragons-a-big-role-1062",
@@ -566,31 +590,63 @@
       "detail": null,
       "popId": null,
       "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/659ac8ef2d444039.jpg"
-    },
-    {
-      "id": "5d1c900b2c42",
-      "title": "BoxLunch drops an exclusive glow-in-the-dark Pop! Premium SSGSS Vegito #2614 from Dragon Ball Super at $19.90",
-      "url": "https://pop-figures.com/figure/2614-dragon-ball-super-dbs-vegito-super-saiyan-blue-glow-in-the-dark-premium-19103",
-      "source": "POP! Figures",
-      "publishedAt": "2026-12-18T19:29:00.000Z",
-      "image": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/f2b3d04741eae332.jpg"
-    },
-    {
-      "id": "204b6a5a29bf",
-      "title": "Ken Carson's official store launches a $300 Funko Pop! Ken Carson 3-Pack, limited to one per customer",
-      "url": "https://shop.kencarson.xyz/products/pop-ken-carson-3pk",
-      "source": "Ken Carson Official Store",
-      "publishedAt": "2026-12-18T17:00:00.000Z",
-      "image": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "cover": "https://raw.githubusercontent.com/whitelight61/funkodex-live/main/covers/83086cf860469458.jpg"
     }
   ],
-  "moves": []
+  "moves": [
+    {
+      "id": "cb59d6aabdc4",
+      "title": "Max At Cemetery #1544",
+      "url": "https://www.ebay.com/sch/i.html?_nkw=Funko%20Pop%20Max%20At%20Cemetery%201544",
+      "source": "eBay ask",
+      "publishedAt": "2026-12-26T17:00:00.000Z",
+      "image": null,
+      "kind": "deal",
+      "detail": "eBay ask $17.59 (not sold) · sold median $69.96",
+      "popId": "stranger-things-max-at-cemetery-1544"
+    },
+    {
+      "id": "6584645d7672",
+      "title": "Darth Vader (Die-Cast) #02 2022",
+      "url": "https://www.ebay.com/sch/i.html?_nkw=Funko%20Pop%20Darth%20Vader%20(Die-Cast)%2002",
+      "source": "eBay ask",
+      "publishedAt": "2026-12-26T17:00:00.000Z",
+      "image": null,
+      "kind": "deal",
+      "detail": "eBay ask $7.50 (not sold) · sold median $30.00",
+      "popId": "pop-die-cast-star-wars-darth-vader-02"
+    },
+    {
+      "id": "0885621f0b25",
+      "title": "Altaïr #901",
+      "url": "https://www.ebay.com/sch/i.html?_nkw=Funko%20Pop%20Alta%C3%AFr%20901",
+      "source": "eBay ask",
+      "publishedAt": "2026-12-26T17:00:00.000Z",
+      "image": null,
+      "kind": "deal",
+      "detail": "eBay ask $16.49 (not sold) · sold median $66.00",
+      "popId": "assassin-s-creed-altair-901"
+    },
+    {
+      "id": "9a32608225ad",
+      "title": "Alexa Bliss #107",
+      "url": "https://www.ebay.com/sch/i.html?_nkw=Funko%20Pop%20Alexa%20Bliss%20107",
+      "source": "eBay ask",
+      "publishedAt": "2026-12-26T17:00:00.000Z",
+      "image": null,
+      "kind": "deal",
+      "detail": "eBay ask $3.00 (not sold) · sold median $11.88",
+      "popId": "funko-com-alexa-bliss-61464"
+    },
+    {
+      "id": "66585c08a70a",
+      "title": "Phantom Chucky #1721",
+      "url": "https://www.ebay.com/sch/i.html?_nkw=Funko%20Pop%20Phantom%20Chucky%201721",
+      "source": "eBay ask",
+      "publishedAt": "2026-12-26T17:00:00.000Z",
+      "image": null,
+      "kind": "deal",
+      "detail": "eBay ask $2.49 (not sold) · sold median $9.99",
+      "popId": "chucky-phantom-chucky-1721"
+    }
+  ]
 }
