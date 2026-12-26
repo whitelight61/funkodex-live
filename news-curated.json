@@ -1,6 +1,91 @@
 {
-  "updatedAt": "2026-12-25T13:40:55.827Z",
+  "updatedAt": "2026-12-26T13:39:28.370Z",
   "items": [
+    {
+      "id": "1a25143ebd90",
+      "title": "Psyren web-exclusive Pop! Nemesis Q hits in-stock on Funko.com at $14.99",
+      "url": "https://x.com/ToysTracker/status/2136710320274174122",
+      "source": "X / @ToysTracker",
+      "publishedAt": "2026-12-26T06:26:53.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "summary": "Funko's web-exclusive Psyren Pop! Animation Nemesis Q ($14.99, 4.3 inches tall, with Octane5 authentication packaging) is live in low stock on Funko.com.",
+      "verified_by": [
+        "https://funko.com/pop-nemesis-q/94848.html"
+      ],
+      "origin": "x"
+    },
+    {
+      "id": "dab94f491e61",
+      "title": "Disney Lilo & Stitch Flagship Store exclusive Pop! Luau Stitch (Diamond) goes live on Funko.com at $14.99",
+      "url": "https://x.com/JonFunkos/status/2136612215310385443",
+      "source": "X / @JonFunkos",
+      "publishedAt": "2026-12-25T23:57:03.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "summary": "Funko's Flagship Retail Store exclusive Diamond Glitter Pop! Luau Stitch ($14.99) is in low stock online at Funko.com.",
+      "verified_by": [
+        "https://funko.com/pop-luau-stitch-diamond/87119.html"
+      ],
+      "origin": "x"
+    },
+    {
+      "id": "e2364e6e4738",
+      "title": "Gachiakuta Pop! Premium Riyo with Vital Instrument opens for pre-order on Funko.com at $19.99 (Feb. 21, 2027 ship date)",
+      "url": "https://x.com/ToysTracker/status/2136483944216580587",
+      "source": "X / @ToysTracker",
+      "publishedAt": "2026-12-25T15:27:20.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "drop",
+      "detail": null,
+      "popId": null,
+      "summary": "Funko's 5.5-inch Gachiakuta Pop! Premium Riyo with Vital Instrument ($19.99) is live for pre-order on Funko.com with an estimated Feb. 21, 2027 ship date.",
+      "verified_by": [
+        "https://funko.com/pop-premium-riyo-with-vital-instrument/96524.html"
+      ],
+      "origin": "x"
+    },
+    {
+      "id": "160cce38d87d",
+      "title": "Disney Lilo & Stitch Limited Edition Supreme (9,500 pieces) Pop! Stitch in Bath hits low stock on Funko.com at $19.99",
+      "url": "https://x.com/ToysTracker/status/2136449816611676574",
+      "source": "X / @ToysTracker",
+      "publishedAt": "2026-12-25T13:11:44.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "exclusive",
+      "detail": null,
+      "popId": null,
+      "summary": "Funko's Limited Edition Supreme Pop! Stitch in Bath (9,500 pieces, $19.99, limit 2 per household) is available in low stock on Funko.com.",
+      "verified_by": [
+        "https://funko.com/pop-stitch-in-bath/93429.html"
+      ],
+      "origin": "x"
+    },
+    {
+      "id": "8d6624e7901e",
+      "title": "Target-exclusive Limited Edition Godzilla Pop! Hedorah (Flying Stage) #2125 restocks at $19.99",
+      "url": "https://x.com/ToysTracker/status/2136302960837857548",
+      "source": "X / @ToysTracker",
+      "publishedAt": "2026-12-25T03:28:11.000Z",
+      "image": null,
+      "cover": null,
+      "kind": "restock",
+      "detail": null,
+      "popId": null,
+      "summary": "Target's exclusive Limited Edition Godzilla Pop! Hedorah (Flying Stage) #2125 ($19.99) saw a restock on Target.com.",
+      "verified_by": [
+        "https://www.target.com/p/funko-pop-limited-edition-godzilla-hedorah-flying-stage-vinyl-figure-2125/-/A-1009936473"
+      ],
+      "origin": "x"
+    },
     {
       "id": "a84e20a0d2ce",
       "title": "My Hero Academia 2026 Anime of the Year web-exclusive Pop! Izuku Midoriya (Gold) with Pop! Protector ($24.99) begins arriving to collectors",
@@ -72,24 +157,6 @@
       "origin": "x"
     },
     {
-      "id": "e0495d2face7",
-      "title": "Demon Slayer BoxLunch-exclusive Sumi Deco Pop! Tanjiro Kamado with Dragon #873 hits stock at Funko.com ($14.99) and BoxLunch ($16.90)",
-      "url": "https://x.com/FunkoPOPsNews/status/2136011756195496117",
-      "source": "X / @FunkoPOPsNews",
-      "publishedAt": "2026-12-24T08:11:02.000Z",
-      "image": null,
-      "cover": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "summary": "Demon Slayer BoxLunch-exclusive Sumi Deco Pop! Tanjiro Kamado with Dragon #873 is now in stock at Funko.com for $14.99 and BoxLunch for $16.90.",
-      "verified_by": [
-        "https://funko.com/pop-tanjiro-kamado-with-dragon-sumi-deco/94906.html",
-        "https://www.boxlunch.com/product/funko-pop-animation-demon-slayer-kimetsu-no-yaiba-tanjiro-kamado-vinyl-figure---boxlunch-exclusive/36660632.html"
-      ],
-      "origin": "x"
-    },
-    {
       "id": "c03ae903918c",
       "title": "Solo Leveling 2025 Anime of the Year web-exclusive Pop! Sung Jinwoo (Gold) with Pop! Protector ($24.99) gets a brief Funko.com restock",
       "url": "https://x.com/FunkoPOPsNews/status/2136008418288963659",
@@ -103,23 +170,6 @@
       "summary": "The web-exclusive gold-deco Pop! Sung Jinwoo with UV Premium Plastic Pop! Protector ($24.99) briefly restocked on Funko.com.",
       "verified_by": [
         "https://funko.com/pop-sung-jinwoo-gold/93156.html"
-      ],
-      "origin": "x"
-    },
-    {
-      "id": "d4a0a1fc2901",
-      "title": "Ice Age: Boiling Point 5.9-inch Pop! Super Manny opens for pre-order on Funko.com at $24.99 (estimated ship date Jan. 8, 2027)",
-      "url": "https://x.com/ToysTracker/status/2135895865889829243",
-      "source": "X / @ToysTracker",
-      "publishedAt": "2026-12-24T00:30:32.000Z",
-      "image": null,
-      "cover": null,
-      "kind": "drop",
-      "detail": null,
-      "popId": null,
-      "summary": "Funko's 5.9-inch Ice Age: Boiling Point Pop! Super Manny is open for pre-order on Funko.com for $24.99 with an estimated Jan. 8, 2027 ship date.",
-      "verified_by": [
-        "https://funko.com/pop-super-manny-boiling-point/94793.html"
       ],
       "origin": "x"
     },
@@ -247,27 +297,6 @@
       "verified_by": [
         "https://funko.com/pop-baba-chops/96856.html",
         "https://x.com/FunkoEurope/status/2135420264284410139"
-      ],
-      "origin": "x"
-    },
-    {
-      "id": "c74d7496fadf",
-      "title": "Funko's Pop! Flora Plants lineup hits Funko.com, led by web-exclusive 6-inch Pop! Super Aloe Vera ($24.99) alongside $14.99 Aloe Vera, Jade Plant, Spider Plant, and Flocked African Violet",
-      "url": "https://x.com/DisTrackers/status/2135057767446843523",
-      "source": "@DisTrackers (X)",
-      "publishedAt": "2026-12-21T17:00:13.000Z",
-      "image": null,
-      "cover": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "summary": "Funko launched its standalone Pop! Plants (Flora) lineup on Funko.com, led by the web-exclusive 6-inch Pop! Super Aloe Vera (#18, $24.99) plus four $14.99 figures: Pop! Aloe Vera, Pop! Jade Plant (#16), Pop! Spider Plant (#17), and Flocked Pop! African Violet.",
-      "verified_by": [
-        "https://funko.com/pop-super-aloe-vera/97801.html",
-        "https://funko.com/pop-aloe-vera/95471.html",
-        "https://funko.com/pop-jade-plant/95472.html",
-        "https://funko.com/pop-spider-plant/95473.html",
-        "https://funko.com/pop-african-violet-flocked/95470.html"
       ],
       "origin": "x"
     },
@@ -1439,94 +1468,6 @@
       "verified_by": [
         "https://funko.com/pop-rides-super-deluxe-dom-with-charger/97140.html",
         "https://www.funkopop.cl/post/funko-pop-rapidos-y-furiosos-rides-dom-letty-chile-2026"
-      ],
-      "origin": "web"
-    },
-    {
-      "id": "2f270bdc8ea8",
-      "title": "Black Torch gets its first Funko Pop! wave: Jiro Azuma (with chase), Rago, Ichika and Reiji, plus a Funko Shop-exclusive Amagi",
-      "url": "https://www.funkopop.cl/post/funko-pop-black-torch-jiro-azuma-rago-amagi-chile-2026",
-      "source": "Funko Pop Chile",
-      "publishedAt": "2026-11-25T17:00:00.000Z",
-      "image": null,
-      "cover": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "summary": "First Pop! figures for Tsuyoshi Takaki's Black Torch manga: Jiro Azuma #2650 with a chase variant, the black cat Rago #2651, Ichika Kishimojin #2652, Reiji Kirihara #2653, and villain Amagi #2654 as a Funko.com web exclusive at $14.99. Pre-orders opened Nov. 25.",
-      "verified_by": [
-        "https://funko.com/pop-amagi/97003.html",
-        "https://funko.com/pop-rago/97001.html"
-      ],
-      "origin": "web"
-    },
-    {
-      "id": "dee0f5c0cc4f",
-      "title": "Bluey joins Funko's Bitty Pop! line with Chef and Dress-Up 4-packs, singles and a Heeler House Bitty Box playset",
-      "url": "https://www.bsckids.com/2026/11/bluey-goes-funko-bring-home-a-little-bit-of-the-heeler-familys-world/",
-      "source": "BSCkids",
-      "publishedAt": "2026-11-25T17:00:00.000Z",
-      "image": null,
-      "cover": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "summary": "Bluey comes to Funko's Bitty Pop! collection: Bitty Pop! singles (display case of 24), a Bluey Chef 4-pack, a Bluey Dress-Up 4-pack, and the Bitty Box Bluey's House playset, an acrylic Pop!-box-shaped case that opens to rooms of the Heeler house and includes Bitty Bluey and Bingo, listed as coming soon at $24.99 on Funko.com.",
-      "verified_by": [
-        "https://funko.com/bitty-pop-bitty-box-blueys-house/96269.html"
-      ],
-      "origin": "web"
-    },
-    {
-      "id": "1d1ec8e7734f",
-      "title": "Crunchyroll Store launches an exclusive Frieren & Fern Funko Pop! 2-pack for Black Friday at $29.99",
-      "url": "https://www.crunchyroll.com/news/latest/2026/11/25/frieren-beyond-journeys-end-funko-pop-two-pack-black-friday-crunchyroll-store-exclusive-fern-frieren",
-      "source": "Crunchyroll News",
-      "publishedAt": "2026-11-25T17:00:00.000Z",
-      "image": null,
-      "cover": null,
-      "kind": "exclusive",
-      "detail": null,
-      "popId": null,
-      "summary": "A Crunchyroll Store-exclusive Pop! 2-pack of Frieren and her apprentice Fern from Frieren: Beyond Journey's End is now available to order for $29.99.",
-      "verified_by": [
-        "https://funko.com/pop-frieren-fern-2-pack/93975.html",
-        "https://animemojo.com/crunchyroll/frieren-beyond-journeys-end-funko-two-pack-hits-the-crunchyroll-store-as-premium-subscription-drops-to-599-a21306"
-      ],
-      "origin": "web"
-    },
-    {
-      "id": "a81d7a8eee2d",
-      "title": "Disney's Hexed opens in theaters with a Pop! of Beef Roger Crummchuk, #1843",
-      "url": "https://wdwnt.com/2026/11/disneys-hexed-hair-color-kits-nail-polish-funko-pop-and-more-now-available/",
-      "source": "WDW News Today",
-      "publishedAt": "2026-11-25T17:00:00.000Z",
-      "image": null,
-      "cover": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "summary": "Funko's Pop! Disney Beef Roger Crummchuk from Disney Animation's Hexed, box #1843, about 3.3 inches tall, $14.99 and listed as Coming Soon on Funko.com. Hexed opened in theaters Nov. 25.",
-      "verified_by": [
-        "https://funko.com/pop-beef-roger-crummchuk/94728.html",
-        "https://x.com/OriginalFunko/status/2125635844606247258"
-      ],
-      "origin": "x"
-    },
-    {
-      "id": "41a2f09ee061",
-      "title": "Voltron's five lions get their own Pop! Television figures, #1994–#1998",
-      "url": "https://www.funkopop.cl/post/funko-pop-voltron-cinco-leones-black-lion-chile-2026",
-      "source": "Funko Pop Chile",
-      "publishedAt": "2026-11-25T17:00:00.000Z",
-      "image": null,
-      "cover": null,
-      "kind": "news",
-      "detail": null,
-      "popId": null,
-      "summary": "Classic Voltron: Defender of the Universe lions as single Pops: Blue Lion #1994, Black Lion #1995, Red Lion #1996, Green Lion #1997 and Yellow Lion #1998, $14.99 each, US pre-orders from Nov. 25 at retailers like Entertainment Earth and Amazon, arriving about January 2027.",
-      "verified_by": [
-        "https://www.toysarmy1999.it/2026/11/24/voltron-in-arrivo-in-nuovi-funko-pop-dei-cinque-leoni/"
       ],
       "origin": "web"
     }
